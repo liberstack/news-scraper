@@ -1,0 +1,20 @@
+{
+  "keywords": [
+    "frontend",
+    "front-end",
+    "javascript",
+    "desenvolvedor web",
+    "html",
+    "css"
+  ],
+  "locations": [
+    "belo horizonte",
+    "minas gerais",
+    "brasil"
+  ],
+  "include_remote": true,
+  "sources": {
+    "arbeitnow": true,
+    "remotive": true
+  }
+}
