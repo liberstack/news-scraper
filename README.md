@@ -1,6 +1,17 @@
-# Job Scraper
+# DevNews Scraper
 
-Agregador simples de vagas públicas, com filtros configuráveis e exportação CSV/TXT.
+Coleta notícias de desenvolvimento em APIs públicas, filtra por palavra-chave e exporta um digest em Markdown, CSV e JSON.
+
+## Fontes
+
+| Fonte | Endpoint | Observação |
+|---|---|---|
+| Hacker News | API do Algolia (`hn.algolia.com`) | Notícias de tech em geral |
+| dev.to | `dev.to/api/articles` | Filtra por tags (`devto_tags`) |
+| TabNews | `tabnews.com.br/api/v1/contents` | Conteúdo em português |
+| Lobsters | `lobste.rs/hottest.json` | Menos ruído que o HN |
+
+Todas são APIs públicas, sem chave. Pontuação não é comparável entre fontes (pontos do HN, reações do dev.to, tabcoins do TabNews), por isso `min_score` é configurado por fonte.
 
 ## Requisitos
 
@@ -9,83 +20,46 @@ Agregador simples de vagas públicas, com filtros configuráveis e exportação 
 
 ## Instalação
 
-No terminal, dentro da pasta do projeto:
-
-```bash
-python -m venv .venv
-```
-
-Ative o ambiente virtual:
-
-**Windows (PowerShell):**
 ```powershell
+python -m venv .venv
 .venv\Scripts\Activate.ps1
-```
-
-**Windows (CMD):**
-```bat
-.venv\Scripts\activate.bat
-```
-
-Instale a dependência:
-
-```bash
 pip install -r requirements.txt
 ```
 
 ## Executar
 
-Gera CSV e TXT:
-
-```bash
+```powershell
 python main.py
 ```
 
-Somente CSV:
+Gera `news.md`, `news.csv` e `news.json`.
 
-```bash
-python main.py --format csv
+```powershell
+python main.py --format md
+python main.py --output digest-hoje
+python main.py --accumulate
 ```
 
-Somente TXT:
+`--accumulate` mescla o resultado com o `news.json` existente, sem duplicar URLs. Rodando todo dia, o arquivo vira um acervo.
 
-```bash
-python main.py --format txt
-```
+## Configuração (`config.json`)
 
-Escolher o nome dos arquivos:
+- `keywords`: termos procurados (palavra inteira).
+- `search_in`: campos onde procurar: `title`, `tags`.
+- `max_age_days`: descarta itens mais antigos que isso.
+- `sort_by`: `date` ou `score`.
+- `max_items`: limite total depois do filtro.
+- `devto_tags`: tags consultadas no dev.to.
+- `sources.<fonte>.enabled`: liga/desliga a fonte.
+- `sources.<fonte>.min_score`: pontuação mínima.
+- `sources.<fonte>.filter_keywords`: se `false`, a fonte ignora `keywords` (útil pra dev.to e TabNews, que já são temáticos).
 
-```bash
-python main.py --output vagas-bh
-```
+## Adicionar uma fonte
 
-Os resultados serão gravados em `results.csv` e `results.txt` por padrão.
+1. Crie `fetch_xxx(session, config)` em `scraper.py` que retorne uma lista de `make_item(...)`.
+2. Registre em `FETCHERS` e em `SOURCE_NAMES`.
+3. Adicione `"xxx": { "enabled": true, "min_score": 0 }` em `sources`.
 
-## Personalizar a pesquisa
+## Limitações
 
-Edite `config.json`:
-
-- `keywords`: termos procurados no título e na descrição.
-- `locations`: localidades aceitas.
-- `include_remote`: inclui vagas remotas mesmo que a localidade não corresponda.
-- `sources`: ativa ou desativa cada fonte.
-
-Exemplo:
-
-```json
-{
-  "keywords": ["javascript", "frontend", "html", "css"],
-  "locations": ["belo horizonte", "minas gerais"],
-  "include_remote": true,
-  "sources": {
-    "arbeitnow": true,
-    "remotive": true
-  }
-}
-```
-
-## Fontes e limitações
-
-A versão inicial consulta as APIs públicas do Arbeitnow e da Remotive. A Remotive é voltada a vagas remotas; o Arbeitnow agrega vagas internacionais. Portanto, a cobertura de vagas presenciais em Belo Horizonte pode ser limitada.
-
-Este projeto não acessa contas, não contorna autenticação, CAPTCHA ou bloqueios e não garante que todas as vagas estejam ativas. Confira a publicação e os requisitos no site de origem antes de se candidatar. Respeite os termos de uso e limites de cada fonte.
+Os projetos usam apenas endpoints públicos e respeitam um intervalo entre requisições. Não rode em loop. Confira os termos de uso de cada fonte antes de republicar conteúdo.

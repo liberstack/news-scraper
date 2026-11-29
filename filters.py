@@ -1,58 +1,70 @@
-
 import re
+from datetime import datetime, timedelta, timezone
+
+TAG_RE = re.compile(r"<[^>]+>")
 
 
 def normalize(value: str) -> str:
-    return re.sub(r"\s+", " ", (value or "").lower()).strip()
+    """Minúsculas, sem tags HTML e com espaços colapsados."""
+    text = TAG_RE.sub(" ", value or "")
+    return re.sub(r"\s+", " ", text.lower()).strip()
 
 
-def filter_jobs(jobs: list[dict], config: dict) -> list[dict]:
-    keywords = [
-        normalize(word)
-        for word in config.get("keywords", [])
-        if word.strip()
-    ]
+def compile_keywords(keywords: list[str]) -> list[re.Pattern]:
+    """Cada palavra-chave vira busca por palavra inteira."""
+    patterns = []
+    for word in keywords:
+        word = normalize(word)
+        if word:
+            patterns.append(re.compile(rf"(?<!\w){re.escape(word)}(?!\w)"))
+    return patterns
 
-    locations = [
-        normalize(place)
-        for place in config.get("locations", [])
-        if place.strip()
-    ]
 
-    include_remote = config.get("include_remote", True)
+def searchable_text(item: dict, search_in: list[str]) -> str:
+    parts = []
+    for field in search_in:
+        value = item.get(field, "")
+        if isinstance(value, list):
+            value = " ".join(value)
+        parts.append(normalize(str(value)))
+    return " ".join(parts)
+
+
+def filter_news(items: list[dict], config: dict) -> list[dict]:
+    patterns = compile_keywords(config.get("keywords", []))
+    search_in = config.get("search_in", ["title", "tags"])
+    sources_cfg = config.get("sources", {})
+
+    cutoff = ""
+    max_age = config.get("max_age_days")
+    if max_age:
+        limit = datetime.now(timezone.utc) - timedelta(days=int(max_age))
+        cutoff = limit.strftime("%Y-%m-%dT%H:%M:%SZ")
 
     selected = []
+    for item in items:
+        source_cfg = sources_cfg.get(item.get("source_key"), {})
+        if not isinstance(source_cfg, dict):
+            source_cfg = {}
 
-    for job in jobs:
-        title = normalize(job.get("title", ""))
-        location = normalize(job.get("location", ""))
-        description = normalize(job.get("description", ""))
-
-        searchable = f"{title} {description}"
-
-        if keywords and not any(
-            keyword in searchable for keyword in keywords
-        ):
+        if item.get("score", 0) < source_cfg.get("min_score", 0):
             continue
 
-        if locations:
-            location_match = any(
-                place in location for place in locations
-            )
+        created = item.get("created_at", "")
+        if cutoff and created and created < cutoff:
+            continue
 
-            remote_match = (
-                include_remote and job.get("remote", False)
-            )
-
-            if not (location_match or remote_match):
+        if patterns and source_cfg.get("filter_keywords", True):
+            text = searchable_text(item, search_in)
+            if not any(p.search(text) for p in patterns):
                 continue
 
-        selected.append(job)
+        selected.append(item)
 
-    # Converte os valores para texto antes de ordenar.
-    selected.sort(
-        key=lambda item: str(item.get("created_at") or ""),
-        reverse=True
-    )
+    if config.get("sort_by", "date") == "score":
+        selected.sort(key=lambda i: i.get("score", 0), reverse=True)
+    else:
+        selected.sort(key=lambda i: i.get("created_at", ""), reverse=True)
 
-    return selected
+    max_items = config.get("max_items")
+    return selected[:int(max_items)] if max_items else selected

@@ -1,0 +1,753 @@
+[
+  {
+    "title": "Would you reconsider your Tufte CSS sidenotes?",
+    "url": "https://kyo.iroiro.party/en/posts/why-not-tufte-css/",
+    "source_key": "lobsters",
+    "source": "Lobsters",
+    "created_at": "2026-11-29T16:39:03Z",
+    "score": 22,
+    "comments": 2,
+    "tags": [
+      "a11y",
+      "css",
+      "design"
+    ],
+    "author": "kana",
+    "discussion_url": "https://lobste.rs/s/i4igjb/would_you_reconsider_your_tufte_css"
+  },
+  {
+    "title": "BeeLadybug: born from a daydream",
+    "url": "https://dev.to/necoz/beeladybug-born-from-a-daydream-59j7",
+    "source_key": "devto",
+    "source": "dev.to",
+    "created_at": "2026-11-29T16:33:02Z",
+    "score": 15,
+    "comments": 2,
+    "tags": [
+      "javascript",
+      "css",
+      "opensource",
+      "webdev"
+    ],
+    "author": "Antonio ",
+    "discussion_url": ""
+  },
+  {
+    "title": "AT Protocol Spaces: A Field Guide",
+    "url": "https://atproto.how/atproto-spaces-field-guide",
+    "source_key": "lobsters",
+    "source": "Lobsters",
+    "created_at": "2026-11-29T07:49:03Z",
+    "score": 5,
+    "comments": 0,
+    "tags": [
+      "api",
+      "book"
+    ],
+    "author": "diktomat",
+    "discussion_url": "https://lobste.rs/s/eyiwej/at_protocol_spaces_field_guide"
+  },
+  {
+    "title": "I built a 3D Formula-style racing game in the browser (with online multiplayer) and the bugs nearly broke me",
+    "url": "https://dev.to/nandan_das_369/i-built-a-3d-formula-style-racing-game-in-the-browser-with-online-multiplayer-and-the-bugs-nearly-21c",
+    "source_key": "devto",
+    "source": "dev.to",
+    "created_at": "2026-11-29T05:57:31Z",
+    "score": 10,
+    "comments": 2,
+    "tags": [
+      "webdev",
+      "javascript",
+      "gamedev",
+      "threejs"
+    ],
+    "author": "Nandan Das",
+    "discussion_url": ""
+  },
+  {
+    "title": "BugStage - Git web server and discussions board for single-maintainers",
+    "url": "https://bugstage.dev",
+    "source_key": "lobsters",
+    "source": "Lobsters",
+    "created_at": "2026-11-29T03:00:00Z",
+    "score": 42,
+    "comments": 5,
+    "tags": [
+      "vcs"
+    ],
+    "author": "telemachus",
+    "discussion_url": "https://lobste.rs/s/eri4yk/bugstage_git_web_server_discussions"
+  },
+  {
+    "title": "PocketBase has moved off GitHub",
+    "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+    "source_key": "hackernews",
+    "source": "Hacker News",
+    "created_at": "2026-11-28T22:12:15Z",
+    "score": 385,
+    "comments": 223,
+    "tags": [],
+    "author": "p2detar",
+    "discussion_url": "https://news.ycombinator.com/item?id=50682659"
+  },
+  {
+    "title": "Native WebMCP or a Polyfill? Build a Comparison You Can Trust",
+    "url": "https://dev.to/gde/native-webmcp-or-a-polyfill-build-a-comparison-you-can-trust-577n",
+    "source_key": "devto",
+    "source": "dev.to",
+    "created_at": "2026-11-28T15:09:00Z",
+    "score": 10,
+    "comments": 10,
+    "tags": [
+      "mcp",
+      "react",
+      "typescript",
+      "webdev"
+    ],
+    "author": "Raju Dandigam",
+    "discussion_url": ""
+  },
+  {
+    "title": "Optimistic Update vs. Immediate Intent",
+    "url": "https://romshark.github.io/ux-immediate-intent/",
+    "source_key": "lobsters",
+    "source": "Lobsters",
+    "created_at": "2026-11-28T14:14:55Z",
+    "score": 28,
+    "comments": 5,
+    "tags": [
+      "web"
+    ],
+    "author": "henvic",
+    "discussion_url": "https://lobste.rs/s/brcqm7/optimistic_update_vs_immediate_intent"
+  },
+  {
+    "title": "What If Every AI Model Was a Pokémon? I Built It.",
+    "url": "https://dev.to/ihssmaheel/what-if-every-ai-model-was-a-pokemon-i-built-it-48fl",
+    "source_key": "devto",
+    "source": "dev.to",
+    "created_at": "2026-11-28T10:30:51Z",
+    "score": 29,
+    "comments": 11,
+    "tags": [
+      "ai",
+      "showdev",
+      "nextjs",
+      "webdev"
+    ],
+    "author": "Mohamed Ismail",
+    "discussion_url": ""
+  },
+  {
+    "title": "One Developer, Five Roles",
+    "url": "https://dev.to/thethirdcup/one-developer-five-roles-43id",
+    "source_key": "devto",
+    "source": "dev.to",
+    "created_at": "2026-11-28T07:56:39Z",
+    "score": 40,
+    "comments": 14,
+    "tags": [
+      "discuss",
+      "webdev",
+      "career",
+      "freelance"
+    ],
+    "author": "Hanzla Baig",
+    "discussion_url": ""
+  },
+  {
+    "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+    "url": "https://unkernel.dev",
+    "source_key": "hackernews",
+    "source": "Hacker News",
+    "created_at": "2026-11-28T03:19:20Z",
+    "score": 605,
+    "comments": 167,
+    "tags": [],
+    "author": "nreece",
+    "discussion_url": "https://news.ycombinator.com/item?id=50674218"
+  },
+  {
+    "title": "Uma página que otimiza EPUB no navegador, com um motor em Rust compilado pra WebAssembly",
+    "url": "https://www.tabnews.com.br/salinas/uma-pagina-que-otimiza-epub-no-navegador-com-um-motor-em-rust-compilado-pra-webassembly",
+    "source_key": "tabnews",
+    "source": "TabNews",
+    "created_at": "2026-11-27T21:41:44Z",
+    "score": 9,
+    "comments": 2,
+    "tags": [],
+    "author": "salinas",
+    "discussion_url": ""
+  },
+  {
+    "title": "Precisa de modelos sem censura (abliterated, para cibersegurança e NSFW) ? Conheça a Venice.ai",
+    "url": "https://www.tabnews.com.br/Oletros/precisa-de-modelos-sem-censura-abliterated-para-ciberseguranca-e-nsfw-conheca-a-venice-ai",
+    "source_key": "tabnews",
+    "source": "TabNews",
+    "created_at": "2026-11-27T18:19:59Z",
+    "score": 5,
+    "comments": 1,
+    "tags": [],
+    "author": "Oletros",
+    "discussion_url": ""
+  },
+  {
+    "title": "Your On-Device AI Works Offline. Does Your Web App?",
+    "url": "https://dev.to/gde/your-on-device-ai-works-offline-does-your-web-app-38kj",
+    "source_key": "devto",
+    "source": "dev.to",
+    "created_at": "2026-11-27T15:09:00Z",
+    "score": 16,
+    "comments": 20,
+    "tags": [
+      "pwa",
+      "ai",
+      "webdev",
+      "javascript"
+    ],
+    "author": "Raju Dandigam",
+    "discussion_url": ""
+  },
+  {
+    "title": "The Best Café in Town Turns People Away. Your System Should Too",
+    "url": "https://dev.to/thethirdcup/the-best-cafe-in-town-turns-people-away-your-system-should-too-5ehh",
+    "source_key": "devto",
+    "source": "dev.to",
+    "created_at": "2026-11-27T14:38:10Z",
+    "score": 47,
+    "comments": 19,
+    "tags": [
+      "discuss",
+      "api",
+      "backend",
+      "webdev"
+    ],
+    "author": "Shubhra Pokhariya",
+    "discussion_url": ""
+  },
+  {
+    "title": "Introducing a Website That Absolutely Nobody Asked For",
+    "url": "https://dev.to/gnomeman4201/introducing-a-website-that-absolutely-nobody-asked-for-3bng",
+    "source_key": "devto",
+    "source": "dev.to",
+    "created_at": "2026-11-27T11:07:00Z",
+    "score": 11,
+    "comments": 7,
+    "tags": [
+      "showdev",
+      "cybersecurity",
+      "webdev",
+      "sideprojects"
+    ],
+    "author": "GnomeMan4201",
+    "discussion_url": ""
+  },
+  {
+    "title": "I Got Two AI Agents Talking. Then I Found Out They Weren't Hearing Each Other.",
+    "url": "https://dev.to/kenielzep97/i-got-two-ai-agents-talking-then-i-found-out-they-werent-hearing-each-other-1fn6",
+    "source_key": "devto",
+    "source": "dev.to",
+    "created_at": "2026-11-27T01:27:42Z",
+    "score": 43,
+    "comments": 40,
+    "tags": [
+      "ai",
+      "agents",
+      "discord",
+      "python"
+    ],
+    "author": "Self-Correcting Systems",
+    "discussion_url": ""
+  },
+  {
+    "title": "Pitch: O que aprendi criando um sistema de publicação e login com salt:hash no Cloudflare Workers + D1 sem ser programador",
+    "url": "https://www.tabnews.com.br/Dream/pitch-o-que-aprendi-criando-um-sistema-de-publicacao-e-login-com-salthash-no-cloudflare-workers-d1-sem-ser-programador",
+    "source_key": "tabnews",
+    "source": "TabNews",
+    "created_at": "2026-11-26T23:10:06Z",
+    "score": 5,
+    "comments": 2,
+    "tags": [],
+    "author": "Dream",
+    "discussion_url": ""
+  },
+  {
+    "title": "From a feed full of Fable 5.2 demos to a 20-episode Indian epic: how I built \"The Eighteen Days\"",
+    "url": "https://dev.to/amananandrai/from-a-feed-full-of-fable-52-demos-to-a-20-episode-indian-epic-how-i-built-the-eighteen-days-14mm",
+    "source_key": "devto",
+    "source": "dev.to",
+    "created_at": "2026-11-26T12:46:19Z",
+    "score": 19,
+    "comments": 12,
+    "tags": [
+      "python",
+      "ai",
+      "animation",
+      "showdev"
+    ],
+    "author": "amananandrai",
+    "discussion_url": ""
+  },
+  {
+    "title": "My Benchmark Said 3 for 3. The Real Sweep Said 70%.",
+    "url": "https://dev.to/debashish_ghosal/my-benchmark-said-3-for-3-the-real-sweep-said-70-34hd",
+    "source_key": "devto",
+    "source": "dev.to",
+    "created_at": "2026-11-26T07:00:00Z",
+    "score": 15,
+    "comments": 16,
+    "tags": [
+      "discuss",
+      "ai",
+      "python",
+      "showdev"
+    ],
+    "author": "Debashish Ghosal",
+    "discussion_url": ""
+  },
+  {
+    "title": "Which OpenAPI Codegen Should You Choose in 2026? 🤔 openapi-typescript vs Hey API vs Orval vs Kubb v5 🔥",
+    "url": "https://dev.to/necoz/which-openapi-codegen-should-you-choose-in-2026-openapi-typescript-vs-hey-api-vs-orval-vs-kubb-m8c",
+    "source_key": "devto",
+    "source": "dev.to",
+    "created_at": "2026-11-25T17:15:25Z",
+    "score": 97,
+    "comments": 44,
+    "tags": [
+      "typescript",
+      "frontend",
+      "backend",
+      "webdev"
+    ],
+    "author": "nyaomaru",
+    "discussion_url": ""
+  },
+  {
+    "title": "As a Python Developer, Here's the Best Web Scraping Tool I've Used",
+    "url": "https://dev.to/arpitaraval/as-a-python-developer-heres-the-best-web-scraping-tool-ive-used-4do",
+    "source_key": "devto",
+    "source": "dev.to",
+    "created_at": "2026-11-25T16:17:19Z",
+    "score": 22,
+    "comments": 20,
+    "tags": [
+      "python",
+      "webscraping",
+      "productivity",
+      "discuss"
+    ],
+    "author": "Arpita Raval",
+    "discussion_url": ""
+  },
+  {
+    "title": "🚫A Crom acabou? Pausei os servidores, segurei o domínio e vou continuar construindo aberto -",
+    "url": "https://www.tabnews.com.br/MrJ/a-crom-acabou-pausei-os-servidores-segurei-o-dominio-e-vou-continuar-construindo-aberto",
+    "source_key": "tabnews",
+    "source": "TabNews",
+    "created_at": "2026-11-25T12:33:13Z",
+    "score": 8,
+    "comments": 1,
+    "tags": [],
+    "author": "MrJ",
+    "discussion_url": ""
+  },
+  {
+    "title": "I Know It's You, But I Can't Prove It",
+    "url": "https://dev.to/codingwithjiro/i-know-its-you-but-i-cant-prove-it-39i2",
+    "source_key": "devto",
+    "source": "dev.to",
+    "created_at": "2026-11-25T12:24:08Z",
+    "score": 36,
+    "comments": 21,
+    "tags": [
+      "jwt",
+      "security",
+      "backend",
+      "webdev"
+    ],
+    "author": "Elmar Chavez",
+    "discussion_url": ""
+  },
+  {
+    "title": "Ser proativo é algo ruim. Foi isso que escutei",
+    "url": "https://www.tabnews.com.br/UsuarioM/ser-proativo-e-algo-ruim-foi-isso-que-escutei",
+    "source_key": "tabnews",
+    "source": "TabNews",
+    "created_at": "2026-11-25T11:50:41Z",
+    "score": 7,
+    "comments": 11,
+    "tags": [],
+    "author": "UsuarioM",
+    "discussion_url": ""
+  },
+  {
+    "title": "Inside APIC: The Full Engineering Teardown of a Free Photo Editor & Background Remover That Runs 100% On Your Device",
+    "url": "https://dev.to/akhouri-systems/inside-apic-the-full-engineering-teardown-of-a-free-photo-editor-background-remover-that-runs-5h33",
+    "source_key": "devto",
+    "source": "dev.to",
+    "created_at": "2026-11-25T10:34:42Z",
+    "score": 28,
+    "comments": 43,
+    "tags": [
+      "webdev",
+      "ai",
+      "html",
+      "opensource"
+    ],
+    "author": "Akhouri Anmol Kumar",
+    "discussion_url": ""
+  },
+  {
+    "title": "Manifestos que Encontrei pela Web: No AI Slop + HUMAN.md",
+    "url": "https://www.tabnews.com.br/teknolista/manifestos-que-encontrei-pela-web-no-ai-slop-human-md-faster-dev",
+    "source_key": "tabnews",
+    "source": "TabNews",
+    "created_at": "2026-11-25T08:23:38Z",
+    "score": 5,
+    "comments": 2,
+    "tags": [],
+    "author": "teknolista",
+    "discussion_url": ""
+  },
+  {
+    "title": "The Third Cup: You Don't Have to Fly That High",
+    "url": "https://dev.to/thethirdcup/the-third-cup-you-dont-have-to-fly-that-high-3ehd",
+    "source_key": "devto",
+    "source": "dev.to",
+    "created_at": "2026-11-25T06:41:32Z",
+    "score": 85,
+    "comments": 53,
+    "tags": [
+      "discuss",
+      "career",
+      "programming",
+      "webdev"
+    ],
+    "author": "xulingfeng",
+    "discussion_url": ""
+  },
+  {
+    "title": "Show HN: Old Nvidia and ATI tech demos, running again in the browser",
+    "url": "https://gpu-demo-gallery.pages.dev/",
+    "source_key": "hackernews",
+    "source": "Hacker News",
+    "created_at": "2026-11-25T04:31:48Z",
+    "score": 358,
+    "comments": 80,
+    "tags": [],
+    "author": "arkits",
+    "discussion_url": "https://news.ycombinator.com/item?id=50638503"
+  },
+  {
+    "title": "Lazy Senior Dev Mode Made My App Smaller. Was It Better?",
+    "url": "https://dev.to/necoz/lazy-senior-dev-mode-made-my-app-smaller-was-it-better-90i",
+    "source_key": "devto",
+    "source": "dev.to",
+    "created_at": "2026-11-25T04:03:43Z",
+    "score": 87,
+    "comments": 32,
+    "tags": [
+      "ai",
+      "webdev",
+      "claude",
+      "necoz"
+    ],
+    "author": "Earl Grey",
+    "discussion_url": ""
+  },
+  {
+    "title": "Bypassing iOS Safari's 60 FPS Limit to Build Web Applications That Feel Native",
+    "url": "https://rida.dev/blog/bypassing-ios-safari-60-fps-limit",
+    "source_key": "hackernews",
+    "source": "Hacker News",
+    "created_at": "2026-11-25T03:04:37Z",
+    "score": 468,
+    "comments": 149,
+    "tags": [],
+    "author": "vinhnx",
+    "discussion_url": "https://news.ycombinator.com/item?id=50637890"
+  },
+  {
+    "title": "Updating Google's Multi-Agent Codelab for ADK 2.0 and A2A 1.x",
+    "url": "https://dev.to/gde/updating-googles-multi-agent-codelab-for-adk-20-and-a2a-1x-4cpg",
+    "source_key": "devto",
+    "source": "dev.to",
+    "created_at": "2026-11-24T20:34:20Z",
+    "score": 20,
+    "comments": 1,
+    "tags": [
+      "adk",
+      "a2a",
+      "googlecloud",
+      "python"
+    ],
+    "author": "xbill",
+    "discussion_url": ""
+  },
+  {
+    "title": "Local Means Local: Test Firebase AI Logic Fallback Before Dispatch",
+    "url": "https://dev.to/gde/local-means-local-test-firebase-ai-logic-fallback-before-dispatch-5fbh",
+    "source_key": "devto",
+    "source": "dev.to",
+    "created_at": "2026-11-24T15:22:00Z",
+    "score": 17,
+    "comments": 8,
+    "tags": [
+      "firebase",
+      "ai",
+      "typescript",
+      "webdev"
+    ],
+    "author": "Raju Dandigam",
+    "discussion_url": ""
+  },
+  {
+    "title": "Announcing AnalogJS 3.0 ⚡️",
+    "url": "https://dev.to/analogjs/announcing-analogjs-30-146n",
+    "source_key": "devto",
+    "source": "dev.to",
+    "created_at": "2026-11-24T14:27:45Z",
+    "score": 10,
+    "comments": 2,
+    "tags": [
+      "angular",
+      "webdev"
+    ],
+    "author": "Brandon Roberts",
+    "discussion_url": ""
+  },
+  {
+    "title": "One Script, Four Documents",
+    "url": "https://dev.to/kenwalger/one-script-four-documents-2lb",
+    "source_key": "devto",
+    "source": "dev.to",
+    "created_at": "2026-11-24T14:03:00Z",
+    "score": 21,
+    "comments": 9,
+    "tags": [
+      "javascript",
+      "automation",
+      "showdev",
+      "devrel"
+    ],
+    "author": "Ken W Alger",
+    "discussion_url": ""
+  },
+  {
+    "title": "The Third Cup: After Everything Has a Name",
+    "url": "https://dev.to/thethirdcup/the-third-cup-after-everything-has-a-name-2b14",
+    "source_key": "devto",
+    "source": "dev.to",
+    "created_at": "2026-11-24T07:31:20Z",
+    "score": 89,
+    "comments": 48,
+    "tags": [
+      "discuss",
+      "career",
+      "programming",
+      "webdev"
+    ],
+    "author": "xulingfeng",
+    "discussion_url": ""
+  },
+  {
+    "title": "Crowdwide Day 33: I Tried Building Crowdwide AI... And It Went Wrong 😭",
+    "url": "https://dev.to/puneetkumar2010/crowdwide-day-33-i-tried-building-crowdwide-ai-and-it-went-wrong-5d6i",
+    "source_key": "devto",
+    "source": "dev.to",
+    "created_at": "2026-11-24T03:42:59Z",
+    "score": 22,
+    "comments": 9,
+    "tags": [
+      "buildinpublic",
+      "ai",
+      "opensource",
+      "webdev"
+    ],
+    "author": "Puneet Kumar Mishra",
+    "discussion_url": ""
+  },
+  {
+    "title": "GTA 6 Recomp (Leonida) banned from GitHub while lead dev was in school",
+    "url": "https://github.com/ItsNotRexed/Leonida/issues",
+    "source_key": "hackernews",
+    "source": "Hacker News",
+    "created_at": "2026-11-24T02:08:09Z",
+    "score": 402,
+    "comments": 751,
+    "tags": [],
+    "author": "smuhakg",
+    "discussion_url": "https://news.ycombinator.com/item?id=50622638"
+  },
+  {
+    "title": "Three hours, one small extension, and Firefox Add-ons",
+    "url": "https://dev.to/necoz/three-hours-one-small-extension-and-firefox-add-ons-27d4",
+    "source_key": "devto",
+    "source": "dev.to",
+    "created_at": "2026-11-23T22:25:24Z",
+    "score": 42,
+    "comments": 14,
+    "tags": [
+      "necoz",
+      "javascript",
+      "webdev",
+      "showdev"
+    ],
+    "author": "Antonio ",
+    "discussion_url": ""
+  },
+  {
+    "title": "We Automated the Software Factory. Why Am I Still Clicking Approve on Typo Fixes?",
+    "url": "https://dev.to/therealmrmumba/we-automated-the-software-factory-why-am-i-still-clicking-approve-on-typo-fixes-1fc1",
+    "source_key": "devto",
+    "source": "dev.to",
+    "created_at": "2026-11-23T17:21:51Z",
+    "score": 35,
+    "comments": 15,
+    "tags": [
+      "ai",
+      "webdev",
+      "programming",
+      "productivity"
+    ],
+    "author": "Emmanuel Mumba",
+    "discussion_url": ""
+  },
+  {
+    "title": "Pitch: Como colocamos um cliente de MMORPG em C++ para rodar no navegador (e no iPhone) com WebAssembly",
+    "url": "https://www.tabnews.com.br/tibia2ot/como-colocamos-um-cliente-de-mmorpg-em-c-para-rodar-no-navegador-e-no-iphone-com-webassembly",
+    "source_key": "tabnews",
+    "source": "TabNews",
+    "created_at": "2026-11-23T16:48:59Z",
+    "score": 8,
+    "comments": 0,
+    "tags": [],
+    "author": "tibia2ot",
+    "discussion_url": ""
+  },
+  {
+    "title": "Proofreader vs. Rewriter vs. Prompt API: Test the Task, Not the Demo",
+    "url": "https://dev.to/gde/proofreader-vs-rewriter-vs-prompt-api-test-the-task-not-the-demo-pi9",
+    "source_key": "devto",
+    "source": "dev.to",
+    "created_at": "2026-11-23T15:10:00Z",
+    "score": 43,
+    "comments": 62,
+    "tags": [
+      "webdev",
+      "ai",
+      "typescript",
+      "testing"
+    ],
+    "author": "Raju Dandigam",
+    "discussion_url": ""
+  },
+  {
+    "title": "8 Best MCP Gateways",
+    "url": "https://dev.to/varshithvhegde/8-best-mcp-gateways-4ddf",
+    "source_key": "devto",
+    "source": "dev.to",
+    "created_at": "2026-11-23T13:19:07Z",
+    "score": 50,
+    "comments": 26,
+    "tags": [
+      "ai",
+      "programming",
+      "productivity",
+      "webdev"
+    ],
+    "author": "Varshith V Hegde",
+    "discussion_url": ""
+  },
+  {
+    "title": "🎨 NECOZ Art Class: The Day 35 Cats Painted a Portrait of the King 👑 | How Pixels Work",
+    "url": "https://dev.to/necoz/necoz-art-class-the-day-35-cats-painted-a-portrait-of-the-king-how-pixels-work-10en",
+    "source_key": "devto",
+    "source": "dev.to",
+    "created_at": "2026-11-23T10:57:06Z",
+    "score": 58,
+    "comments": 16,
+    "tags": [
+      "python",
+      "beginners",
+      "discuss"
+    ],
+    "author": "Akhouri Anmol Kumar",
+    "discussion_url": ""
+  },
+  {
+    "title": "Netlify Isn't Just a Static CDN: How Atomic Deploys, Edge Isolates, and Content-Addressed Storage Actually Work Under the Hood",
+    "url": "https://dev.to/smtahosin/netlify-isnt-just-a-static-cdn-how-atomic-deploys-edge-isolates-and-content-addressed-storage-5136",
+    "source_key": "devto",
+    "source": "dev.to",
+    "created_at": "2026-11-23T10:34:02Z",
+    "score": 24,
+    "comments": 3,
+    "tags": [
+      "netlify",
+      "webdev",
+      "architecture",
+      "devops"
+    ],
+    "author": "S M Tahosin",
+    "discussion_url": ""
+  },
+  {
+    "title": "I fault-injected 60 live MCP tool failures: LLMs lied, my verifier hit a 38% false-positive wall, and here is what fixed both",
+    "url": "https://dev.to/rollsolo/i-fault-injected-60-live-mcp-tool-failures-llms-lied-my-verifier-hit-a-38-false-positive-wall-4iac",
+    "source_key": "devto",
+    "source": "dev.to",
+    "created_at": "2026-11-23T06:11:14Z",
+    "score": 12,
+    "comments": 98,
+    "tags": [
+      "ai",
+      "security",
+      "python",
+      "mcp"
+    ],
+    "author": "Sean Maxwell",
+    "discussion_url": ""
+  },
+  {
+    "title": "The Learner’s Point #01: Pydantic — Bringing TypeScript-Like Validation to Python",
+    "url": "https://dev.to/_yourbrainbuffer_/the-learners-point-01-pydantic-bringing-typescript-like-validation-to-python-458g",
+    "source_key": "devto",
+    "source": "dev.to",
+    "created_at": "2026-11-23T05:29:59Z",
+    "score": 38,
+    "comments": 21,
+    "tags": [
+      "python",
+      "tutorial",
+      "beginners",
+      "discuss"
+    ],
+    "author": "Prasoon  Jadon ",
+    "discussion_url": ""
+  },
+  {
+    "title": "XNU Linux: Full OS X GUI Userspace on Linux",
+    "url": "https://github.com/AFK-surf/xnulinux",
+    "source_key": "hackernews",
+    "source": "Hacker News",
+    "created_at": "2026-11-23T03:49:24Z",
+    "score": 630,
+    "comments": 268,
+    "tags": [],
+    "author": "mmastrac",
+    "discussion_url": "https://news.ycombinator.com/item?id=50607261"
+  },
+  {
+    "title": "Divulgue seu projeto Open Source aqui.",
+    "url": "https://www.tabnews.com.br/GermanSparrow/divulgue-seu-projeto-open-source-aqui",
+    "source_key": "tabnews",
+    "source": "TabNews",
+    "created_at": "2026-11-22T23:04:48Z",
+    "score": 9,
+    "comments": 14,
+    "tags": [],
+    "author": "GermanSparrow",
+    "discussion_url": ""
+  }
+]

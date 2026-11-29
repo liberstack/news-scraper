@@ -1,20 +1,18 @@
 {
   "keywords": [
-    "frontend",
-    "front-end",
-    "javascript",
-    "desenvolvedor web",
-    "html",
-    "css"
+    "javascript", "typescript", "node", "react", "vue", "css", "html",
+    "frontend", "front-end", "python", "web", "browser", "api",
+    "github", "git", "vscode", "linux", "open source"
   ],
-  "locations": [
-    "belo horizonte",
-    "minas gerais",
-    "brasil"
-  ],
-  "include_remote": true,
+  "search_in": ["title", "tags"],
+  "max_age_days": 7,
+  "sort_by": "date",
+  "max_items": 100,
+  "devto_tags": ["javascript", "python", "webdev"],
   "sources": {
-    "arbeitnow": true,
-    "remotive": true
+    "hackernews": { "enabled": true, "min_score": 50, "filter_keywords": true },
+    "devto":      { "enabled": true, "min_score": 10, "filter_keywords": false },
+    "tabnews":    { "enabled": true, "min_score": 5,  "filter_keywords": false },
+    "lobsters":   { "enabled": true, "min_score": 5,  "filter_keywords": true }
   }
 }
