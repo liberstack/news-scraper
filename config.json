@@ -1,18 +1,387 @@
 {
   "keywords": [
-    "javascript", "typescript", "node", "react", "vue", "css", "html",
-    "frontend", "front-end", "python", "web", "browser", "api",
-    "github", "git", "vscode", "linux", "open source"
+    "javascript",
+    "js",
+    "typescript",
+    "node",
+    "nodejs",
+    "node.js",
+    "deno",
+    "bun",
+    "react",
+    "vue",
+    "svelte",
+    "angular",
+    "nextjs",
+    "next.js",
+    "css",
+    "html",
+    "frontend",
+    "front-end",
+    "backend",
+    "back-end",
+    "fullstack",
+    "web",
+    "browser",
+    "webassembly",
+    "wasm",
+    "api",
+    "rest",
+    "graphql",
+    "python",
+    "rust",
+    "golang",
+    "java",
+    "kotlin",
+    "swift",
+    "c++",
+    "php",
+    "ruby",
+    "sql",
+    "sqlite",
+    "postgres",
+    "postgresql",
+    "database",
+    "docker",
+    "kubernetes",
+    "devops",
+    "linux",
+    "git",
+    "github",
+    "gitlab",
+    "vscode",
+    "neovim",
+    "open source",
+    "open-source",
+    "opensource",
+    "programming",
+    "programmer",
+    "developer",
+    "software",
+    "compiler",
+    "framework",
+    "library",
+    "cli",
+    "security",
+    "vulnerability",
+    "llm",
+    "mcp",
+    "copilot",
+    "coding"
   ],
-  "search_in": ["title", "tags"],
+  "exclude_keywords": [
+    "nft",
+    "airdrop",
+    "nsfw",
+    "giveaway",
+    "who is hiring",
+    "who wants to be hired"
+  ],
+  "search_in": [
+    "title",
+    "tags"
+  ],
   "max_age_days": 7,
   "sort_by": "date",
-  "max_items": 100,
-  "devto_tags": ["javascript", "python", "webdev"],
+  "max_items": 250,
+  "max_per_source": 25,
+  "max_per_author": 2,
+  "blocked_authors": [],
+  "categories": [],
+  "request_delay_seconds": 1,
+  "archive_max_age_days": null,
+  "markdown_group_by_category": true,
   "sources": {
-    "hackernews": { "enabled": true, "min_score": 50, "filter_keywords": true },
-    "devto":      { "enabled": true, "min_score": 10, "filter_keywords": false },
-    "tabnews":    { "enabled": true, "min_score": 5,  "filter_keywords": false },
-    "lobsters":   { "enabled": true, "min_score": 5,  "filter_keywords": true }
+    "hackernews": {
+      "enabled": true,
+      "min_score": 40,
+      "filter_keywords": true,
+      "feeds": [
+        {
+          "tag": "show_hn",
+          "category": "projeto",
+          "pages": 1
+        },
+        {
+          "tag": "ask_hn",
+          "category": "discussao",
+          "pages": 1
+        },
+        {
+          "tag": "story",
+          "category": "noticia",
+          "pages": 3
+        }
+      ]
+    },
+    "devto": {
+      "enabled": true,
+      "min_score": 20,
+      "filter_keywords": false,
+      "category": "tutorial",
+      "tags": [
+        "javascript",
+        "python",
+        "webdev",
+        "typescript",
+        "react",
+        "node",
+        "programming",
+        "devops",
+        "opensource",
+        "career"
+      ],
+      "per_page": 30,
+      "max_per_source": 30
+    },
+    "tabnews": {
+      "enabled": true,
+      "min_score": 5,
+      "filter_keywords": false,
+      "category": "noticia",
+      "strategies": [
+        "relevant",
+        "new"
+      ],
+      "pages": 2,
+      "per_page": 30
+    },
+    "lobsters": {
+      "enabled": true,
+      "min_score": 5,
+      "filter_keywords": true,
+      "category": "noticia",
+      "feeds": [
+        "hottest",
+        "newest"
+      ],
+      "pages": 2
+    },
+    "github": {
+      "enabled": true,
+      "min_score": 100,
+      "filter_keywords": false,
+      "category": "repositorio",
+      "per_page": 30,
+      "queries": [
+        "created:>{since} stars:>100",
+        "created:>{since} language:python stars:>50",
+        "created:>{since} language:typescript stars:>50",
+        "created:>{since} language:javascript stars:>50",
+        "created:>{since} language:rust stars:>50"
+      ]
+    },
+    "stackoverflow": {
+      "enabled": true,
+      "min_score": 3,
+      "filter_keywords": false,
+      "category": "pergunta",
+      "site": "stackoverflow",
+      "sort": "votes",
+      "pagesize": 15,
+      "tags": [
+        "javascript",
+        "python",
+        "typescript",
+        "reactjs",
+        "node.js",
+        "git"
+      ],
+      "max_per_source": 15
+    },
+    "hashnode": {
+      "enabled": false,
+      "min_score": 10,
+      "filter_keywords": false,
+      "category": "tutorial",
+      "feeds": [
+        "RELEVANT",
+        "FEATURED"
+      ],
+      "per_feed": 20
+    },
+    "reddit": {
+      "enabled": false,
+      "min_score": 100,
+      "filter_keywords": false,
+      "category": "discussao",
+      "limit": 50,
+      "subreddits": [
+        "programming",
+        "webdev",
+        "javascript",
+        "Python",
+        "reactjs",
+        "node",
+        "rust",
+        "devops",
+        "brdev",
+        "learnprogramming",
+        {
+          "name": "ExperiencedDevs",
+          "category": "carreira"
+        },
+        {
+          "name": "cscareerquestions",
+          "category": "carreira"
+        }
+      ]
+    },
+    "rss": {
+      "enabled": true,
+      "min_score": 0,
+      "filter_keywords": false,
+      "category": "engenharia",
+      "per_feed_limit": 15,
+      "max_per_source": 3,
+      "feeds": [
+        {
+          "name": "GitHub Blog",
+          "url": "https://github.blog/feed/",
+          "category": "noticia"
+        },
+        {
+          "name": "Node.js Blog",
+          "url": "https://nodejs.org/en/feed/blog.xml",
+          "category": "noticia"
+        },
+        {
+          "name": "TypeScript Blog",
+          "url": "https://devblogs.microsoft.com/typescript/feed/",
+          "category": "noticia"
+        },
+        {
+          "name": "Python Insider",
+          "url": "https://blog.python.org/feeds/posts/default",
+          "category": "noticia"
+        },
+        {
+          "name": "Rust Blog",
+          "url": "https://blog.rust-lang.org/feed.xml",
+          "category": "noticia"
+        },
+        {
+          "name": "Go Blog",
+          "url": "https://go.dev/blog/feed.atom",
+          "category": "noticia"
+        },
+        {
+          "name": "Deno Blog",
+          "url": "https://deno.com/feed",
+          "category": "noticia"
+        },
+        {
+          "name": "web.dev",
+          "url": "https://web.dev/feed.xml",
+          "category": "noticia"
+        },
+        {
+          "name": "Chrome for Developers",
+          "url": "https://developer.chrome.com/static/blog/feed.xml",
+          "category": "noticia"
+        },
+        {
+          "name": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/rss/"
+        },
+        {
+          "name": "Netflix TechBlog",
+          "url": "https://netflixtechblog.com/feed"
+        },
+        {
+          "name": "Martin Fowler",
+          "url": "https://martinfowler.com/feed.atom"
+        },
+        {
+          "name": "Simon Willison",
+          "url": "https://simonwillison.net/atom/everything/"
+        },
+        {
+          "name": "Julia Evans",
+          "url": "https://jvns.ca/atom.xml"
+        },
+        {
+          "name": "Overreacted",
+          "url": "https://overreacted.io/rss.xml"
+        },
+        {
+          "name": "CSS-Tricks",
+          "url": "https://css-tricks.com/feed/",
+          "category": "tutorial"
+        },
+        {
+          "name": "Smashing Magazine",
+          "url": "https://www.smashingmagazine.com/feed/",
+          "category": "tutorial"
+        },
+        {
+          "name": "Real Python",
+          "url": "https://realpython.com/atom.xml",
+          "category": "tutorial"
+        },
+        {
+          "name": "freeCodeCamp",
+          "url": "https://www.freecodecamp.org/news/rss/",
+          "category": "tutorial"
+        },
+        {
+          "name": "InfoQ",
+          "url": "https://feed.infoq.com/",
+          "category": "noticia"
+        },
+        {
+          "name": "The Changelog",
+          "url": "https://changelog.com/feed",
+          "category": "noticia"
+        },
+        {
+          "name": "The Pragmatic Engineer",
+          "url": "https://newsletter.pragmaticengineer.com/feed",
+          "category": "carreira"
+        },
+        {
+          "name": "Release: Node.js",
+          "url": "https://github.com/nodejs/node/releases.atom",
+          "category": "release",
+          "prefix_title": true
+        },
+        {
+          "name": "Release: React",
+          "url": "https://github.com/facebook/react/releases.atom",
+          "category": "release",
+          "prefix_title": true
+        },
+        {
+          "name": "Release: TypeScript",
+          "url": "https://github.com/microsoft/TypeScript/releases.atom",
+          "category": "release",
+          "prefix_title": true
+        },
+        {
+          "name": "Release: VS Code",
+          "url": "https://github.com/microsoft/vscode/releases.atom",
+          "category": "release",
+          "prefix_title": true
+        },
+        {
+          "name": "Release: Vite",
+          "url": "https://github.com/vitejs/vite/releases.atom",
+          "category": "release",
+          "prefix_title": true
+        },
+        {
+          "name": "Release: Deno",
+          "url": "https://github.com/denoland/deno/releases.atom",
+          "category": "release",
+          "prefix_title": true
+        },
+        {
+          "name": "Release: Bun",
+          "url": "https://github.com/oven-sh/bun/releases.atom",
+          "category": "release",
+          "prefix_title": true
+        }
+      ]
+    }
   }
 }

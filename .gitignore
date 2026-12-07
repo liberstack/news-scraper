@@ -1,0 +1,23 @@
+# Ambiente virtual e cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Segredos
+.env
+.env.*
+
+# Saídas geradas (remova estas linhas se quiser versionar o acervo news.json de propósito)
+news.md
+news.csv
+news.json
+digest-*
+*.tmp
+
+# Editor e sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
