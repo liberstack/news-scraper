@@ -89,7 +89,7 @@
   "blocked_authors": [],
   "categories": [],
   "request_delay_seconds": 1,
-  "archive_max_age_days": null,
+  "archive_max_age_days": 30,
   "markdown_group_by_category": true,
   "sources": {
     "hackernews": {
@@ -188,44 +188,6 @@
         "git"
       ],
       "max_per_source": 15
-    },
-    "hashnode": {
-      "enabled": false,
-      "min_score": 10,
-      "filter_keywords": false,
-      "category": "tutorial",
-      "feeds": [
-        "RELEVANT",
-        "FEATURED"
-      ],
-      "per_feed": 20
-    },
-    "reddit": {
-      "enabled": false,
-      "min_score": 100,
-      "filter_keywords": false,
-      "category": "discussao",
-      "limit": 50,
-      "subreddits": [
-        "programming",
-        "webdev",
-        "javascript",
-        "Python",
-        "reactjs",
-        "node",
-        "rust",
-        "devops",
-        "brdev",
-        "learnprogramming",
-        {
-          "name": "ExperiencedDevs",
-          "category": "carreira"
-        },
-        {
-          "name": "cscareerquestions",
-          "category": "carreira"
-        }
-      ]
     },
     "rss": {
       "enabled": true,

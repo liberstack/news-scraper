@@ -9,12 +9,9 @@ __pycache__/
 .env
 .env.*
 
-# Saídas geradas (remova estas linhas se quiser versionar o acervo news.json de propósito)
-news.md
-news.csv
-news.json
-digest-*
+# Temporários (data/ é versionada de propósito)
 *.tmp
+~$*
 
 # Editor e sistema
 .vscode/
