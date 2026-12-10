@@ -29,7 +29,7 @@
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-10T19:51:39Z",
-    "score": 5,
+    "score": 6,
     "comments": 0,
     "tags": [
       "security"
@@ -100,7 +100,7 @@
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-10T15:16:49Z",
-    "score": 23,
+    "score": 24,
     "comments": 1,
     "tags": [
       "python",
@@ -211,7 +211,7 @@
     "category": "noticia",
     "created_at": "2026-12-10T13:45:45Z",
     "score": 43,
-    "comments": 4,
+    "comments": 5,
     "tags": [
       "security"
     ],
@@ -250,8 +250,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-10T12:11:35Z",
-    "score": 2689,
-    "comments": 727,
+    "score": 2695,
+    "comments": 730,
     "tags": [],
     "author": "hyperknot",
     "discussion_url": "https://news.ycombinator.com/item?id=50837118",
@@ -624,7 +624,7 @@
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-09T22:11:29Z",
-    "score": 11,
+    "score": 12,
     "comments": 3,
     "tags": [
       "databases",
@@ -642,7 +642,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-09T22:03:13Z",
-    "score": 2955,
+    "score": 2962,
     "comments": 0,
     "tags": [
       "algorithmic-trading",
@@ -664,7 +664,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-09T21:29:44Z",
-    "score": 574,
+    "score": 575,
     "comments": 288,
     "tags": [],
     "author": "akka47",
@@ -936,7 +936,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-09T12:52:57Z",
-    "score": 4496,
+    "score": 4511,
     "comments": 0,
     "tags": [
       "android",
@@ -956,7 +956,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-09T12:17:22Z",
-    "score": 1536,
+    "score": 1540,
     "comments": 0,
     "tags": [
       "2d-animation",
@@ -1057,7 +1057,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-09T09:17:43Z",
-    "score": 1067,
+    "score": 1069,
     "comments": 0,
     "tags": [
       "jupyter notebook"
@@ -1391,7 +1391,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-08T14:10:15Z",
-    "score": 1217,
+    "score": 1220,
     "comments": 0,
     "tags": [],
     "author": "QwenLM",
@@ -1564,7 +1564,7 @@
     "category": "carreira",
     "created_at": "2026-12-08T06:24:53Z",
     "score": 144,
-    "comments": 187,
+    "comments": 188,
     "tags": [
       "discuss",
       "ai",
@@ -1928,7 +1928,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-07T06:58:03Z",
-    "score": 2110,
+    "score": 2115,
     "comments": 0,
     "tags": [
       "rust"
@@ -2080,7 +2080,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-06T21:12:44Z",
-    "score": 1028,
+    "score": 1029,
     "comments": 0,
     "tags": [
       "hlsl"
@@ -2333,7 +2333,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-06T10:15:16Z",
-    "score": 1848,
+    "score": 1849,
     "comments": 0,
     "tags": [
       "rust"
@@ -2368,7 +2368,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-06T06:16:11Z",
-    "score": 1143,
+    "score": 1144,
     "comments": 0,
     "tags": [
       "android",
@@ -2423,7 +2423,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-06T05:12:35Z",
-    "score": 5730,
+    "score": 5732,
     "comments": 0,
     "tags": [
       "agentic-ai",
@@ -2885,7 +2885,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-05T11:09:19Z",
-    "score": 15509,
+    "score": 15515,
     "comments": 0,
     "tags": [
       "hlsl"
@@ -2977,7 +2977,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-05T08:21:46Z",
-    "score": 1112,
+    "score": 1113,
     "comments": 0,
     "tags": [
       "typescript"
@@ -3199,7 +3199,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-04T16:03:58Z",
-    "score": 844,
+    "score": 845,
     "comments": 0,
     "tags": [
       "ai-agents",

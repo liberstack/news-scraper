@@ -8,7 +8,7 @@
     InfoQ · 2026-12-10 · linkedin, kubernetes, infrastructure, platform engineering, devops, architecture & design
 
 2. [God Mode at the Border: Compromising Global Passport, Visa, and Immigration Systems](https://eaton-works.com/2026/12/10/god-mode-at-the-border/)
-    Lobsters · 5 pts · 2026-12-10 · security · [discussão](https://lobste.rs/s/bxl8wi/god_mode_at_border_compromising_global)
+    Lobsters · 6 pts · 2026-12-10 · security · [discussão](https://lobste.rs/s/bxl8wi/god_mode_at_border_compromising_global)
 
 3. [Anthropic Urges Developers to Strip Outdated Structure from Agent Harnesses](https://www.infoq.com/news/2026/12/anthropic-agent-harnesses/)
     InfoQ · 2026-12-10 · ai harness, claude, agents, ai, ml & data engineering, development, news
@@ -17,19 +17,19 @@
     Lobsters · 5 pts · 2026-12-10 · databases · [discussão](https://lobste.rs/s/v4zlpd/better_description_lsm_trees)
 
 5. [Unpatched critical vulnerabilities in orjson](https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/)
-    Lobsters · 23 pts · 1 comentário · 2026-12-10 · python, security · [discussão](https://lobste.rs/s/ovxbaa/unpatched_critical_vulnerabilities)
+    Lobsters · 24 pts · 1 comentário · 2026-12-10 · python, security · [discussão](https://lobste.rs/s/ovxbaa/unpatched_critical_vulnerabilities)
 
 6. [Pure CSS Windows Solitaire (no JavaScript)](https://codepen.io/editor/alowpoly/pen/01a232a7-0734-77bf-910e-63958135b9fa)
     Lobsters · 5 pts · 2026-12-10 · css · [discussão](https://lobste.rs/s/mqurj7/pure_css_windows_solitaire_no_javascript)
 
 7. [libexpat and Sorona.xyz are not on the same team](https://blog.hartwork.org/posts/libexpat-and-soronaxyz-are-not-on-the-same-team/)
-    Lobsters · 43 pts · 4 comentários · 2026-12-10 · security · [discussão](https://lobste.rs/s/dybvkn/libexpat_sorona_xyz_are_not_on_same_team)
+    Lobsters · 43 pts · 5 comentários · 2026-12-10 · security · [discussão](https://lobste.rs/s/dybvkn/libexpat_sorona_xyz_are_not_on_same_team)
 
 8. [Preact 11 Reaches Stable with Finalised Migration Path and Expanded preact/compat Surface](https://www.infoq.com/news/2026/12/preact-11-stable/)
     InfoQ · 2026-12-10 · react, javascript libraries, javascript, web development, typescript, development
 
 9. [GitHub Sponsors took a $1k fee on a $1k donation](https://hyperknot.com/blog/github-sponsors-fee-bug/)
-    Hacker News · 2689 pts · 727 comentários · 2026-12-10 · [discussão](https://news.ycombinator.com/item?id=50837118)
+    Hacker News · 2695 pts · 730 comentários · 2026-12-10 · [discussão](https://news.ycombinator.com/item?id=50837118)
 
 10. [GPUI Has Its Own Repository](https://zed.dev/blog/gpui-own-repository)
     Lobsters · 8 pts · 9 comentários · 2026-12-10 · rust · [discussão](https://lobste.rs/s/qk4vuv/gpui_has_its_own_repository)
@@ -50,10 +50,10 @@
     Lobsters · 17 pts · 4 comentários · 2026-12-09 · security · [discussão](https://lobste.rs/s/ficuzz/why_uuids_won_t_protect_your_secrets)
 
 16. [What type of UUID should I use? (2025)](https://owl.billpg.com/what-type-of-uuid-should-i-use/)
-    Lobsters · 11 pts · 3 comentários · 2026-12-09 · databases, distributed · [discussão](https://lobste.rs/s/qvajns/what_type_uuid_should_i_use_2025)
+    Lobsters · 12 pts · 3 comentários · 2026-12-09 · databases, distributed · [discussão](https://lobste.rs/s/qvajns/what_type_uuid_should_i_use_2025)
 
 17. [Olo – A whole desktop for Linux, in the spirit of BeOS](https://olo-desktop.com/)
-    Hacker News · 574 pts · 288 comentários · 2026-12-09 · [discussão](https://news.ycombinator.com/item?id=50829167)
+    Hacker News · 575 pts · 288 comentários · 2026-12-09 · [discussão](https://news.ycombinator.com/item?id=50829167)
 
 18. [.NET Framework flaw lets unauthenticated attackers run code](https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce)
     Hacker News · 332 pts · 135 comentários · 2026-12-09 · [discussão](https://news.ycombinator.com/item?id=50828804)
@@ -221,22 +221,22 @@
 ## Repositórios em alta (25)
 
 71. [51bodila/quant-trading-math: The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.](https://github.com/51bodila/quant-trading-math)
-    GitHub · 2955 pts · 2026-12-09 · algorithmic-trading, black-scholes, python, quant, quant-interview, quantitative-finance
+    GitHub · 2962 pts · 2026-12-09 · algorithmic-trading, black-scholes, python, quant, quant-interview, quantitative-finance
 
 72. [tiann/iDroid: Open an app. You're in iOS.](https://github.com/tiann/iDroid)
-    GitHub · 4496 pts · 2026-12-09 · android, ios, virtual-machine, c++
+    GitHub · 4511 pts · 2026-12-09 · android, ios, virtual-machine, c++
 
 73. [Misakago/langcore-live2d-studio: Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile](https://github.com/Misakago/langcore-live2d-studio)
-    GitHub · 1536 pts · 2026-12-09 · 2d-animation, agent-skills, ai-agent, anime, arkit, avatar
+    GitHub · 1540 pts · 2026-12-09 · 2d-animation, agent-skills, ai-agent, anime, arkit, avatar
 
 74. [facebookresearch/universal-brain: Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS](https://github.com/facebookresearch/universal-brain)
-    GitHub · 1067 pts · 2026-12-09 · jupyter notebook
+    GitHub · 1069 pts · 2026-12-09 · jupyter notebook
 
 75. [bunnymarcus/nano-banana-3-api: 🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers, SVG, 8K.](https://github.com/bunnymarcus/nano-banana-3-api)
     GitHub · 803 pts · 2026-12-08 · python
 
 76. [QwenLM/Qwen-SVG](https://github.com/QwenLM/Qwen-SVG)
-    GitHub · 1217 pts · 2026-12-08
+    GitHub · 1220 pts · 2026-12-08
 
 77. [RitOnchain/awesome-claude-trading: Curated list of awesome Claude trading resources.](https://github.com/RitOnchain/awesome-claude-trading)
     GitHub · 4182 pts · 2026-12-08 · algorithmic-trading, claude, python
@@ -245,22 +245,22 @@
     GitHub · 1215 pts · 2026-12-07 · python
 
 79. [sai2fast/zword: The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.](https://github.com/sai2fast/zword)
-    GitHub · 2110 pts · 2026-12-07 · rust
+    GitHub · 2115 pts · 2026-12-07 · rust
 
 80. [liebridunin1973/meshmuse: AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI cli](https://github.com/liebridunin1973/meshmuse)
     GitHub · 1427 pts · 2026-12-07 · 3d-modeling, ai-3d, ai-assistant, automation, blender, blender-addon
 
 81. [skuza-oss/vodka: VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9](https://github.com/skuza-oss/vodka)
-    GitHub · 1028 pts · 2026-12-06 · hlsl
+    GitHub · 1029 pts · 2026-12-06 · hlsl
 
 82. [QwinkleTee/fastsh: Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe](https://github.com/QwinkleTee/fastsh)
-    GitHub · 1848 pts · 2026-12-06 · rust
+    GitHub · 1849 pts · 2026-12-06 · rust
 
 83. [Aditya1404Sal/wasmdroid: 📱 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: open the page, d](https://github.com/Aditya1404Sal/wasmdroid)
-    GitHub · 1143 pts · 2026-12-06 · android, android-emulator, apk, arm64, browser, jit
+    GitHub · 1144 pts · 2026-12-06 · android, android-emulator, apk, arm64, browser, jit
 
 84. [HKUDS/Game-Anything: Game-Anything: Play Games. Learn Anything](https://github.com/HKUDS/Game-Anything)
-    GitHub · 5730 pts · 2026-12-06 · agentic-ai, ai-agents, browser-games, edtech, game-based-learning, game-development
+    GitHub · 5732 pts · 2026-12-06 · agentic-ai, ai-agents, browser-games, edtech, game-based-learning, game-development
 
 85. [atomsprout/vphone-windows: Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.](https://github.com/atomsprout/vphone-windows)
     GitHub · 1760 pts · 2026-12-06 · arm64, emulator, ios, iphone, metal, qemu
@@ -269,10 +269,10 @@
     GitHub · 2919 pts · 2026-12-05 · python
 
 87. [larpcity/larp: Mirror (read-only). LarpCity development moved to https://git.larpcity.xyz/larpcity/larp — open issues and PRs there.](https://github.com/larpcity/larp)
-    GitHub · 15509 pts · 2026-12-05 · hlsl
+    GitHub · 15515 pts · 2026-12-05 · hlsl
 
 88. [BilibiliSponsorBlock/plugin: 小电视空降助手（Re 复活版？）](https://github.com/BilibiliSponsorBlock/plugin)
-    GitHub · 1112 pts · 2026-12-05 · typescript
+    GitHub · 1113 pts · 2026-12-05 · typescript
 
 89. [MiniMax-AI/MFlashKV](https://github.com/MiniMax-AI/MFlashKV)
     GitHub · 2841 pts · 2026-12-05 · c++
@@ -281,7 +281,7 @@
     GitHub · 1510 pts · 2026-12-04 · lean
 
 91. [NVlabs/nanolize: Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors. Discord: https://discord.com/invite/dfVuTAB4GD](https://github.com/NVlabs/nanolize)
-    GitHub · 844 pts · 2026-12-04 · ai-agents, claude-code, codex, coding-agents, llm, mcp
+    GitHub · 845 pts · 2026-12-04 · ai-agents, claude-code, codex, coding-agents, llm, mcp
 
 92. [datawhalechina/how-agentic: 📚 《从零开始设计智能体》](https://github.com/datawhalechina/how-agentic)
     GitHub · 1486 pts · 2026-12-04 · python
@@ -449,7 +449,7 @@
     dev.to · 44 pts · 70 comentários · 2026-12-08 · discuss, ai, programming, career
 
 145. [Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)](https://dev.to/maame-codes/be-honest-how-much-of-your-code-did-ai-write-in-2026-i-asked-a-room-full-of-developers-first-58n1)
-    dev.to · 144 pts · 187 comentários · 2026-12-08 · discuss, ai, career, watercooler
+    dev.to · 144 pts · 188 comentários · 2026-12-08 · discuss, ai, career, watercooler
 
 146. [Is a Remote Job Really Worth It? 🐕](https://dev.to/thethirdcup/is-a-remote-job-really-worth-it-54k3)
     dev.to · 33 pts · 12 comentários · 2026-12-05 · career, discuss
