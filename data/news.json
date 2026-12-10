@@ -101,7 +101,7 @@
     "category": "noticia",
     "created_at": "2026-12-10T15:16:49Z",
     "score": 24,
-    "comments": 1,
+    "comments": 2,
     "tags": [
       "python",
       "security"
@@ -250,8 +250,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-10T12:11:35Z",
-    "score": 2695,
-    "comments": 730,
+    "score": 2697,
+    "comments": 732,
     "tags": [],
     "author": "hyperknot",
     "discussion_url": "https://news.ycombinator.com/item?id=50837118",
@@ -642,7 +642,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-09T22:03:13Z",
-    "score": 2962,
+    "score": 2966,
     "comments": 0,
     "tags": [
       "algorithmic-trading",
@@ -936,7 +936,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-09T12:52:57Z",
-    "score": 4511,
+    "score": 4520,
     "comments": 0,
     "tags": [
       "android",
@@ -956,7 +956,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-09T12:17:22Z",
-    "score": 1540,
+    "score": 1541,
     "comments": 0,
     "tags": [
       "2d-animation",
@@ -1057,7 +1057,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-09T09:17:43Z",
-    "score": 1069,
+    "score": 1071,
     "comments": 0,
     "tags": [
       "jupyter notebook"
@@ -1391,7 +1391,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-08T14:10:15Z",
-    "score": 1220,
+    "score": 1227,
     "comments": 0,
     "tags": [],
     "author": "QwenLM",
@@ -1511,7 +1511,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-08T10:52:45Z",
-    "score": 4182,
+    "score": 4184,
     "comments": 0,
     "tags": [
       "algorithmic-trading",
@@ -2080,7 +2080,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-06T21:12:44Z",
-    "score": 1029,
+    "score": 1037,
     "comments": 0,
     "tags": [
       "hlsl"
@@ -2333,7 +2333,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-06T10:15:16Z",
-    "score": 1849,
+    "score": 1851,
     "comments": 0,
     "tags": [
       "rust"
@@ -2885,7 +2885,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-05T11:09:19Z",
-    "score": 15515,
+    "score": 15517,
     "comments": 0,
     "tags": [
       "hlsl"
