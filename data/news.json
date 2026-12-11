@@ -1,5 +1,248 @@
 [
   {
+    "title": "Presentation: Not Just I/O: Using Async/Await for Computational Scheduling",
+    "url": "https://www.infoq.com/presentations/async-rust-polars/",
+    "source_key": "rss",
+    "source": "InfoQ",
+    "category": "noticia",
+    "created_at": "2026-12-11T11:00:00Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [
+      "qcon london 2026",
+      "performance",
+      "transcripts",
+      "rust",
+      "runtimes",
+      "async-await",
+      "concurrency",
+      "database",
+      "architecture & design",
+      "development",
+      "ai, ml & data engineering",
+      "presentation"
+    ],
+    "author": "Orson Peters",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Orson Peters shares how Polars challenges standard systems dogma by applying async/await to compute-heavy workloads. He discusses isolating CPU and I/O into two distinct executors, implementing custom user-space scheduling primitives, and leveraging morsel-driven parallelism with LIFO task queues to"
+  },
+  {
+    "title": "Article: Architecture as Code for the Agentic AI Era: Lessons from FINOS CALM",
+    "url": "https://www.infoq.com/articles/architecture-as-code-finos-calm/",
+    "source_key": "rss",
+    "source": "InfoQ",
+    "category": "noticia",
+    "created_at": "2026-12-11T09:00:00Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [
+      "documentation",
+      "distributed systems",
+      "architecture as code",
+      "microservices",
+      "json",
+      "continuous integration",
+      "ai coding agents",
+      "agentic ai architecture",
+      "large language models",
+      "ai assisted coding",
+      "fintech",
+      "architecture & design",
+      "devops",
+      "article"
+    ],
+    "author": "Akshar Prabhu Desai",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "FINOS CALM treats software architecture as versioned JSON validated by JSON Schema and Spectral rules, instead of hand-drawn diagrams that go stale. This lets AI coding agents check changes against organizational patterns and controls. Current limitations include schema authoring effort, experimenta"
+  },
+  {
+    "title": "1.111B Class .xyz domains",
+    "url": "https://gowtham.dev/blog/1-111-class.html",
+    "source_key": "lobsters",
+    "source": "Lobsters",
+    "category": "noticia",
+    "created_at": "2026-12-11T08:36:33Z",
+    "score": 9,
+    "comments": 0,
+    "tags": [
+      "networking",
+      "web"
+    ],
+    "author": "gowthamgts",
+    "discussion_url": "https://lobste.rs/s/w2b0wx/1_111b_class_xyz_domains",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "Unpatched critical vulnerabilities in orjson",
+    "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+    "source_key": "rss",
+    "source": "Simon Willison",
+    "category": "engenharia",
+    "created_at": "2026-12-11T08:30:19Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [
+      "json",
+      "python",
+      "security"
+    ],
+    "author": "",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a very common use case for that library) you"
+  },
+  {
+    "title": "TypeScript Is Not Your Friend: The Illusion of Safety",
+    "url": "https://dev.to/sylwia-lask/typescript-is-not-your-friend-the-illusion-of-safety-5d58",
+    "source_key": "devto",
+    "source": "dev.to",
+    "category": "tutorial",
+    "created_at": "2026-12-11T07:08:23Z",
+    "score": 62,
+    "comments": 23,
+    "tags": [
+      "typescript",
+      "javascript",
+      "webdev",
+      "beginners"
+    ],
+    "author": "Sylwia Laskowska",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Is TypeScript really a reliable tool that will protect us from all the evil in the universe? Let's..."
+  },
+  {
+    "title": "Breaking HDCP 2.x - Keys in the Firmware",
+    "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+    "source_key": "lobsters",
+    "source": "Lobsters",
+    "category": "noticia",
+    "created_at": "2026-12-11T06:28:21Z",
+    "score": 6,
+    "comments": 2,
+    "tags": [
+      "reversing",
+      "security"
+    ],
+    "author": "videah",
+    "discussion_url": "https://lobste.rs/s/tzufw2/breaking_hdcp_2_x_keys_firmware",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "Is your son an open source AI hacker?",
+    "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+    "source_key": "hackernews",
+    "source": "Hacker News",
+    "category": "noticia",
+    "created_at": "2026-12-11T05:00:21Z",
+    "score": 520,
+    "comments": 111,
+    "tags": [],
+    "author": "lxe",
+    "discussion_url": "https://news.ycombinator.com/item?id=50848787",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+    "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+    "source_key": "rss",
+    "source": "Simon Willison",
+    "category": "engenharia",
+    "created_at": "2026-12-10T23:29:13Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [
+      "schema-migrations",
+      "sqlite",
+      "sqlite-utils"
+    ],
+    "author": "",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3 . Today's video shows how you can use the C"
+  },
+  {
+    "title": "sqlite-utils 4.3",
+    "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+    "source_key": "rss",
+    "source": "Simon Willison",
+    "category": "engenharia",
+    "created_at": "2026-12-10T23:17:18Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [
+      "sqlite-utils",
+      "schema-migrations",
+      "sqlite"
+    ],
+    "author": "",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI . Here's an example: sqlite-utils create-table creatures.db \\ creatures"
+  },
+  {
+    "title": "Update on the May 2026 GitHub security incident",
+    "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+    "source_key": "rss",
+    "source": "GitHub Blog",
+    "category": "noticia",
+    "created_at": "2026-12-10T22:01:44Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [
+      "security"
+    ],
+    "author": "Alexis Wales",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog ."
+  },
+  {
+    "title": "A 10x faster Hebrew Date algorithm",
+    "url": "https://www.benjoffe.com/fast-hebrew-date",
+    "source_key": "lobsters",
+    "source": "Lobsters",
+    "category": "noticia",
+    "created_at": "2026-12-10T21:14:46Z",
+    "score": 35,
+    "comments": 9,
+    "tags": [
+      "c++",
+      "performance"
+    ],
+    "author": "benjoffe",
+    "discussion_url": "https://lobste.rs/s/kv2avv/10x_faster_hebrew_date_algorithm",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "GitLab pushes a prompt injection to every instance",
+    "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+    "source_key": "hackernews",
+    "source": "Hacker News",
+    "category": "noticia",
+    "created_at": "2026-12-10T20:13:06Z",
+    "score": 660,
+    "comments": 361,
+    "tags": [
+      "security"
+    ],
+    "author": "gwehrli",
+    "discussion_url": "https://news.ycombinator.com/item?id=50843712",
+    "also_in": [
+      {
+        "source": "Lobsters",
+        "url": "https://lobste.rs/s/ujrfur/gitlab_pushes_prompt_injection_every"
+      }
+    ],
+    "summary": ""
+  },
+  {
     "title": "LinkedIn Runs Self-Managed Kubernetes Across 500,000 Bare-Metal Servers",
     "url": "https://www.infoq.com/news/2026/12/linkedin-kubernetes-bare-metal/",
     "source_key": "rss",
@@ -9,10 +252,10 @@
     "score": 0,
     "comments": 0,
     "tags": [
-      "linkedin",
-      "kubernetes",
       "infrastructure",
       "platform engineering",
+      "kubernetes",
+      "linkedin",
       "devops",
       "architecture & design",
       "news"
@@ -29,13 +272,63 @@
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-10T19:51:39Z",
-    "score": 6,
-    "comments": 0,
+    "score": 41,
+    "comments": 2,
     "tags": [
       "security"
     ],
     "author": "unlobito",
     "discussion_url": "https://lobste.rs/s/bxl8wi/god_mode_at_border_compromising_global",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "The vulnerability flood is 40 years of technical debt [pdf]",
+    "url": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf",
+    "source_key": "hackernews",
+    "source": "Hacker News",
+    "category": "noticia",
+    "created_at": "2026-12-10T19:17:07Z",
+    "score": 351,
+    "comments": 221,
+    "tags": [],
+    "author": "u1hcw9nx",
+    "discussion_url": "https://news.ycombinator.com/item?id=50842801",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "Importing MTEX object from `.mat` file with SciPy does not load data",
+    "url": "https://stackoverflow.com/questions/80022396/importing-mtex-object-from-mat-file-with-scipy-does-not-load-data",
+    "source_key": "stackoverflow",
+    "source": "Stack Overflow",
+    "category": "pergunta",
+    "created_at": "2026-12-10T19:16:23Z",
+    "score": 4,
+    "comments": 0,
+    "tags": [
+      "python",
+      "matlab"
+    ],
+    "author": "Someone",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "Rust Tokio Mutex vs Std Mutex: It's not about performance",
+    "url": "https://pdiffley.dev/blog/rust_tokio_vs_std_mutex",
+    "source_key": "lobsters",
+    "source": "Lobsters",
+    "category": "noticia",
+    "created_at": "2026-12-10T19:08:39Z",
+    "score": 9,
+    "comments": 4,
+    "tags": [
+      "rust"
+    ],
+    "author": "smoores",
+    "discussion_url": "https://lobste.rs/s/fkkro7/rust_tokio_mutex_vs_std_mutex_it_s_not_about",
     "also_in": [],
     "summary": ""
   },
@@ -77,13 +370,59 @@
     "summary": "Open models pose a threat to the business models of leading closed AI companies, which are now lobbying for tough regulation. Also: software factory follow-up, and more"
   },
   {
+    "title": "anomalyco/tear: Deterministic simulation and model-based testing. Verify your code.",
+    "url": "https://github.com/anomalyco/tear",
+    "source_key": "github",
+    "source": "GitHub",
+    "category": "repositorio",
+    "created_at": "2026-12-10T17:27:35Z",
+    "score": 1219,
+    "comments": 0,
+    "tags": [
+      "typescript"
+    ],
+    "author": "anomalyco",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Deterministic simulation and model-based testing. Verify your code."
+  },
+  {
+    "title": "51bodila/all-uncensored-ai: Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, of",
+    "url": "https://github.com/51bodila/all-uncensored-ai",
+    "source_key": "github",
+    "source": "GitHub",
+    "category": "repositorio",
+    "created_at": "2026-12-10T16:25:28Z",
+    "score": 3112,
+    "comments": 0,
+    "tags": [
+      "abliterated",
+      "cli",
+      "gguf",
+      "llm",
+      "local-ai",
+      "local-llm",
+      "offline-ai",
+      "ollama",
+      "privacy",
+      "python",
+      "self-hosted",
+      "uncensored",
+      "uncensored-ai"
+    ],
+    "author": "51bodila",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private."
+  },
+  {
     "title": "A better description of lsm trees",
     "url": "https://www.scattered-thoughts.net/writing/a-better-description-of-lsm-trees/",
     "source_key": "lobsters",
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-10T15:52:39Z",
-    "score": 5,
+    "score": 8,
     "comments": 0,
     "tags": [
       "databases"
@@ -94,14 +433,48 @@
     "summary": ""
   },
   {
+    "title": "Dei memória a uma rede neural de truco para ela ler o adversário. Ela ficou mais forte por outro motivo",
+    "url": "https://www.tabnews.com.br/rfoel/dei-memoria-a-uma-rede-neural-de-truco-para-ela-ler-o-adversario-ela-ficou-mais-forte-por-outro-motivo",
+    "source_key": "tabnews",
+    "source": "TabNews",
+    "category": "noticia",
+    "created_at": "2026-12-10T15:24:31Z",
+    "score": 5,
+    "comments": 2,
+    "tags": [],
+    "author": "rfoel",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "RitOnchain/awesome-free-ai-apis: Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+    "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+    "source_key": "github",
+    "source": "GitHub",
+    "category": "repositorio",
+    "created_at": "2026-12-10T15:21:20Z",
+    "score": 823,
+    "comments": 0,
+    "tags": [
+      "awesome-list",
+      "free-llm-api",
+      "python"
+    ],
+    "author": "RitOnchain",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month."
+  },
+  {
     "title": "Unpatched critical vulnerabilities in orjson",
     "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
     "source_key": "lobsters",
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-10T15:16:49Z",
-    "score": 24,
-    "comments": 2,
+    "score": 49,
+    "comments": 12,
     "tags": [
       "python",
       "security"
@@ -136,8 +509,8 @@
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-10T15:06:24Z",
-    "score": 5,
-    "comments": 0,
+    "score": 14,
+    "comments": 3,
     "tags": [
       "css"
     ],
@@ -210,8 +583,8 @@
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-10T13:45:45Z",
-    "score": 43,
-    "comments": 5,
+    "score": 66,
+    "comments": 13,
     "tags": [
       "security"
     ],
@@ -250,8 +623,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-10T12:11:35Z",
-    "score": 2697,
-    "comments": 732,
+    "score": 3031,
+    "comments": 845,
     "tags": [],
     "author": "hyperknot",
     "discussion_url": "https://news.ycombinator.com/item?id=50837118",
@@ -295,8 +668,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-10T11:04:48Z",
-    "score": 47,
-    "comments": 11,
+    "score": 50,
+    "comments": 17,
     "tags": [
       "discuss",
       "programming"
@@ -328,8 +701,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-10T10:39:05Z",
-    "score": 53,
-    "comments": 90,
+    "score": 62,
+    "comments": 96,
     "tags": [
       "cpp",
       "showdev",
@@ -384,8 +757,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-10T09:36:13Z",
-    "score": 91,
-    "comments": 31,
+    "score": 100,
+    "comments": 43,
     "tags": [
       "discuss",
       "programming",
@@ -438,8 +811,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-10T08:02:14Z",
-    "score": 62,
-    "comments": 47,
+    "score": 81,
+    "comments": 75,
     "tags": [
       "ai",
       "testing",
@@ -480,7 +853,7 @@
     "category": "tutorial",
     "created_at": "2026-12-10T04:28:35Z",
     "score": 41,
-    "comments": 5,
+    "comments": 7,
     "tags": [
       "discuss",
       "community",
@@ -499,8 +872,8 @@
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-10T04:19:40Z",
-    "score": 26,
-    "comments": 12,
+    "score": 27,
+    "comments": 13,
     "tags": [
       "osdev",
       "rust"
@@ -642,7 +1015,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-09T22:03:13Z",
-    "score": 2966,
+    "score": 3134,
     "comments": 0,
     "tags": [
       "algorithmic-trading",
@@ -664,8 +1037,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-09T21:29:44Z",
-    "score": 575,
-    "comments": 288,
+    "score": 592,
+    "comments": 295,
     "tags": [],
     "author": "akka47",
     "discussion_url": "https://news.ycombinator.com/item?id=50829167",
@@ -679,8 +1052,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-09T21:11:18Z",
-    "score": 65,
-    "comments": 43,
+    "score": 67,
+    "comments": 48,
     "tags": [
       "wordpress",
       "opensource",
@@ -699,8 +1072,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-09T21:03:04Z",
-    "score": 332,
-    "comments": 135,
+    "score": 339,
+    "comments": 138,
     "tags": [],
     "author": "testemailfordg2",
     "discussion_url": "https://news.ycombinator.com/item?id=50828804",
@@ -714,8 +1087,8 @@
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-09T18:36:16Z",
-    "score": 69,
-    "comments": 39,
+    "score": 75,
+    "comments": 45,
     "tags": [
       "editors"
     ],
@@ -768,7 +1141,7 @@
     "source": "Stack Overflow",
     "category": "pergunta",
     "created_at": "2026-12-09T17:32:21Z",
-    "score": 3,
+    "score": 4,
     "comments": 1,
     "tags": [
       "python",
@@ -842,8 +1215,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-09T15:39:30Z",
-    "score": 51,
-    "comments": 23,
+    "score": 54,
+    "comments": 30,
     "tags": [
       "react",
       "javascript",
@@ -862,8 +1235,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-09T15:24:26Z",
-    "score": 96,
-    "comments": 30,
+    "score": 99,
+    "comments": 36,
     "tags": [
       "rust",
       "learning",
@@ -936,7 +1309,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-09T12:52:57Z",
-    "score": 4520,
+    "score": 6558,
     "comments": 0,
     "tags": [
       "android",
@@ -956,7 +1329,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-09T12:17:22Z",
-    "score": 1541,
+    "score": 2323,
     "comments": 0,
     "tags": [
       "2d-animation",
@@ -1057,7 +1430,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-09T09:17:43Z",
-    "score": 1071,
+    "score": 1256,
     "comments": 0,
     "tags": [
       "jupyter notebook"
@@ -1074,8 +1447,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-09T09:06:38Z",
-    "score": 54,
-    "comments": 37,
+    "score": 56,
+    "comments": 39,
     "tags": [
       "ai",
       "llm",
@@ -1130,7 +1503,7 @@
     "author": "aduh95",
     "discussion_url": "",
     "also_in": [],
-    "summary": "This is a security release. Notable Changes (CVE-2026-143941) http2: keep FileHandle alive during in-flight reads (Paolo Insogna) – High (CVE-2026-143942) tls: reset authorized when renegotiating (Tim Perry) – High (CVE-2026-143943) tls: handle bracketed IPv6 server identities (Paolo Insogna) – High"
+    "summary": "This is a security release. Notable Changes ( CVE-2026-143941 ) http2: keep FileHandle alive during in-flight reads (Paolo Insogna) – High ( CVE-2026-143942 ) tls: reset authorized when renegotiating (Tim Perry) – High ( CVE-2026-143943 ) tls: handle bracketed IPv6 server identities (Paolo Insogna)"
   },
   {
     "title": "Why does `pd.col(\"date\").max() - pd.col(\"date\")` return `NotImplemented` in `DataFrame.assign()`?",
@@ -1157,8 +1530,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-09T03:30:24Z",
-    "score": 769,
-    "comments": 218,
+    "score": 770,
+    "comments": 221,
     "tags": [],
     "author": "droidjj",
     "discussion_url": "https://news.ycombinator.com/item?id=50818064",
@@ -1172,7 +1545,7 @@
     "source": "dev.to",
     "category": "carreira",
     "created_at": "2026-12-09T03:01:29Z",
-    "score": 93,
+    "score": 94,
     "comments": 52,
     "tags": [
       "discuss",
@@ -1222,7 +1595,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-08T20:39:37Z",
-    "score": 280,
+    "score": 284,
     "comments": 83,
     "tags": [],
     "author": "qainsights",
@@ -1237,7 +1610,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-08T20:33:54Z",
-    "score": 803,
+    "score": 804,
     "comments": 0,
     "tags": [
       "python"
@@ -1254,7 +1627,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-08T19:57:30Z",
-    "score": 504,
+    "score": 507,
     "comments": 207,
     "tags": [],
     "author": "tptacek",
@@ -1346,7 +1719,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-08T14:48:53Z",
-    "score": 1101,
+    "score": 1108,
     "comments": 677,
     "tags": [],
     "author": "encyclopedism",
@@ -1391,7 +1764,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-08T14:10:15Z",
-    "score": 1227,
+    "score": 2212,
     "comments": 0,
     "tags": [],
     "author": "QwenLM",
@@ -1406,8 +1779,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-08T13:18:55Z",
-    "score": 318,
-    "comments": 100,
+    "score": 335,
+    "comments": 106,
     "tags": [],
     "author": "LaurensBER",
     "discussion_url": "https://news.ycombinator.com/item?id=50807851",
@@ -1456,8 +1829,8 @@
     "source": "dev.to",
     "category": "carreira",
     "created_at": "2026-12-08T12:07:35Z",
-    "score": 44,
-    "comments": 70,
+    "score": 45,
+    "comments": 72,
     "tags": [
       "discuss",
       "ai",
@@ -1470,14 +1843,43 @@
     "summary": "Let's play a game. 🎮 Imagine your AI assistant has full access to your repo. It's fast, it's..."
   },
   {
+    "title": "anshpay/simbox: Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
+    "url": "https://github.com/anshpay/simbox",
+    "source_key": "github",
+    "source": "GitHub",
+    "category": "repositorio",
+    "created_at": "2026-12-08T11:49:20Z",
+    "score": 1299,
+    "comments": 0,
+    "tags": [
+      "apple",
+      "devtools",
+      "ios-simulator",
+      "kvm",
+      "linux",
+      "macos",
+      "qemu",
+      "swift",
+      "swiftui",
+      "vulkan",
+      "x86sim",
+      "xcode",
+      "python"
+    ],
+    "author": "anshpay",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM."
+  },
+  {
     "title": "Local LLM development is here?",
     "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
     "source_key": "hackernews",
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-08T11:43:29Z",
-    "score": 507,
-    "comments": 424,
+    "score": 509,
+    "comments": 425,
     "tags": [],
     "author": "mpweiher",
     "discussion_url": "https://news.ycombinator.com/item?id=50806994",
@@ -1505,13 +1907,43 @@
     "summary": "A few months ago I started The Startup Café as an organization here on DEV. I wanted a friendly..."
   },
   {
+    "title": "erkamyaman/sleepytoken: Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+    "url": "https://github.com/erkamyaman/sleepytoken",
+    "source_key": "github",
+    "source": "GitHub",
+    "category": "repositorio",
+    "created_at": "2026-12-08T11:07:44Z",
+    "score": 778,
+    "comments": 0,
+    "tags": [
+      "ai",
+      "ai-agents",
+      "automation",
+      "claude-code",
+      "cli",
+      "codex",
+      "coding-agents",
+      "gemini-cli",
+      "grok",
+      "llm",
+      "overnight",
+      "productivity",
+      "rust",
+      "tokens"
+    ],
+    "author": "erkamyaman",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects."
+  },
+  {
     "title": "RitOnchain/awesome-claude-trading: Curated list of awesome Claude trading resources.",
     "url": "https://github.com/RitOnchain/awesome-claude-trading",
     "source_key": "github",
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-08T10:52:45Z",
-    "score": 4184,
+    "score": 4284,
     "comments": 0,
     "tags": [
       "algorithmic-trading",
@@ -1563,8 +1995,8 @@
     "source": "dev.to",
     "category": "carreira",
     "created_at": "2026-12-08T06:24:53Z",
-    "score": 144,
-    "comments": 188,
+    "score": 155,
+    "comments": 211,
     "tags": [
       "discuss",
       "ai",
@@ -1652,7 +2084,7 @@
     "category": "noticia",
     "created_at": "2026-12-07T21:20:41Z",
     "score": 364,
-    "comments": 133,
+    "comments": 135,
     "tags": [],
     "author": "talboren",
     "discussion_url": "https://news.ycombinator.com/item?id=50800830",
@@ -1667,7 +2099,7 @@
     "category": "noticia",
     "created_at": "2026-12-07T21:06:26Z",
     "score": 763,
-    "comments": 177,
+    "comments": 180,
     "tags": [],
     "author": "acossta",
     "discussion_url": "https://news.ycombinator.com/item?id=50800677",
@@ -1681,7 +2113,7 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-07T20:52:40Z",
-    "score": 51,
+    "score": 52,
     "comments": 16,
     "tags": [
       "testing",
@@ -1716,13 +2148,33 @@
     "summary": "By Colin Gray , Qianwei Shen , Yan Yang Opening Scene The Netflix ads tier is a large and growing platform for advertisers, reaching over 250 million monthly active viewers worldwide as of mid-2026. Advertisers know that Netflix provides a unique opportunity to reach a diverse and engaged member bas"
   },
   {
+    "title": "Reuse, Recreate, or Clone? Give Each Browser AI Task the Right Session",
+    "url": "https://dev.to/gde/reuse-recreate-or-clone-give-each-browser-ai-task-the-right-session-5a5k",
+    "source_key": "devto",
+    "source": "dev.to",
+    "category": "tutorial",
+    "created_at": "2026-12-07T14:55:00Z",
+    "score": 34,
+    "comments": 37,
+    "tags": [
+      "ai",
+      "webdev",
+      "typescript",
+      "performance"
+    ],
+    "author": "Raju Dandigam",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Two event briefs pass through the same browser AI feature. The first mentions a venue and date. The..."
+  },
+  {
     "title": "Materia-UI: A Final Fantasy VII UI component library",
     "url": "https://www.materia-ui.com/",
     "source_key": "hackernews",
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-07T14:32:15Z",
-    "score": 778,
+    "score": 779,
     "comments": 163,
     "tags": [],
     "author": "harmoni-pet",
@@ -1758,7 +2210,7 @@
     "category": "tutorial",
     "created_at": "2026-12-07T13:05:47Z",
     "score": 47,
-    "comments": 21,
+    "comments": 23,
     "tags": [
       "ai",
       "buildinpublic",
@@ -1777,7 +2229,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-07T12:41:56Z",
-    "score": 1215,
+    "score": 1354,
     "comments": 0,
     "tags": [
       "python"
@@ -1828,8 +2280,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-07T12:10:48Z",
-    "score": 81,
-    "comments": 96,
+    "score": 85,
+    "comments": 101,
     "tags": [
       "opensource",
       "github",
@@ -1839,7 +2291,7 @@
     "author": "EffessDev",
     "discussion_url": "",
     "also_in": [],
-    "summary": "Personally, I'm a much bigger fan of a \"connections\" model, the kind LinkedIn uses, than the..."
+    "summary": "I like the \"connections\" system used by LinkedIn way better than the \"follow\" system used by..."
   },
   {
     "title": "[Filosofia] Como a IA tem afetado sua identidade?",
@@ -1898,7 +2350,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-07T09:06:27Z",
-    "score": 345,
+    "score": 346,
     "comments": 72,
     "tags": [],
     "author": "lucamark",
@@ -1913,7 +2365,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-07T08:43:46Z",
-    "score": 693,
+    "score": 695,
     "comments": 521,
     "tags": [],
     "author": "self",
@@ -1922,13 +2374,33 @@
     "summary": ""
   },
   {
+    "title": "\"Be careful\" is not a permission model. Your coding agent's sandbox is.",
+    "url": "https://dev.to/cyclopt_dimitrisk/be-careful-is-not-a-permission-model-your-coding-agents-sandbox-is-3587",
+    "source_key": "devto",
+    "source": "dev.to",
+    "category": "tutorial",
+    "created_at": "2026-12-07T08:16:46Z",
+    "score": 33,
+    "comments": 45,
+    "tags": [
+      "ai",
+      "security",
+      "devops",
+      "discuss"
+    ],
+    "author": "Dimitris Kyrkos ",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Every system prompt for a coding agent I've seen has some version of the same line: \"Do not modify..."
+  },
+  {
     "title": "sai2fast/zword: The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
     "url": "https://github.com/sai2fast/zword",
     "source_key": "github",
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-07T06:58:03Z",
-    "score": 2115,
+    "score": 2389,
     "comments": 0,
     "tags": [
       "rust"
@@ -1945,7 +2417,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-07T01:16:07Z",
-    "score": 1427,
+    "score": 1430,
     "comments": 0,
     "tags": [
       "3d-modeling",
@@ -2066,7 +2538,7 @@
     "category": "noticia",
     "created_at": "2026-12-06T21:33:36Z",
     "score": 243,
-    "comments": 84,
+    "comments": 85,
     "tags": [],
     "author": "mateusz6768",
     "discussion_url": "https://news.ycombinator.com/item?id=50788025",
@@ -2080,7 +2552,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-06T21:12:44Z",
-    "score": 1037,
+    "score": 2288,
     "comments": 0,
     "tags": [
       "hlsl"
@@ -2278,7 +2750,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-06T13:36:11Z",
-    "score": 1154,
+    "score": 1157,
     "comments": 367,
     "tags": [],
     "author": "supermatt",
@@ -2293,7 +2765,7 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-06T12:30:42Z",
-    "score": 113,
+    "score": 114,
     "comments": 26,
     "tags": [
       "necoz",
@@ -2333,7 +2805,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-06T10:15:16Z",
-    "score": 1851,
+    "score": 1942,
     "comments": 0,
     "tags": [
       "rust"
@@ -2368,7 +2840,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-06T06:16:11Z",
-    "score": 1144,
+    "score": 1266,
     "comments": 0,
     "tags": [
       "android",
@@ -2423,7 +2895,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-06T05:12:35Z",
-    "score": 5732,
+    "score": 6053,
     "comments": 0,
     "tags": [
       "agentic-ai",
@@ -2450,7 +2922,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-06T02:37:02Z",
-    "score": 1760,
+    "score": 1905,
     "comments": 0,
     "tags": [
       "arm64",
@@ -2616,7 +3088,7 @@
     "category": "tutorial",
     "created_at": "2026-12-05T18:13:52Z",
     "score": 52,
-    "comments": 100,
+    "comments": 102,
     "tags": [
       "ai",
       "programming",
@@ -2721,7 +3193,7 @@
     "category": "noticia",
     "created_at": "2026-12-05T15:38:36Z",
     "score": 489,
-    "comments": 170,
+    "comments": 171,
     "tags": [],
     "author": "doener",
     "discussion_url": "https://news.ycombinator.com/item?id=50774578",
@@ -2780,21 +3252,28 @@
     "summary": "I’ve been on vacation for most of the last couple of weeks, enjoying exploring the gardens of Japan. While gazing at the colorful display of Japanese maples, I’ve monitored the growing saga about Jenson Huang and Nvidia and had some thoughts to share. However most of them were excellently expressed"
   },
   {
-    "title": "Covex-Code/covex-neuron",
+    "title": "Covex-Code/covex-neuron: Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
     "url": "https://github.com/Covex-Code/covex-neuron",
     "source_key": "github",
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-05T14:06:06Z",
-    "score": 2919,
+    "score": 3111,
     "comments": 0,
     "tags": [
+      "aws-trainium",
+      "llm-inference",
+      "mixture-of-experts",
+      "neuron-sdk",
+      "nki",
+      "pytorch",
+      "vllm",
       "python"
     ],
     "author": "Covex-Code",
     "discussion_url": "",
     "also_in": [],
-    "summary": ""
+    "summary": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM."
   },
   {
     "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
@@ -2850,7 +3329,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-05T13:19:55Z",
-    "score": 271,
+    "score": 272,
     "comments": 276,
     "tags": [],
     "author": "ksec",
@@ -2866,7 +3345,7 @@
     "category": "tutorial",
     "created_at": "2026-12-05T12:22:36Z",
     "score": 145,
-    "comments": 120,
+    "comments": 121,
     "tags": [
       "ai",
       "buildinpublic",
@@ -2879,13 +3358,13 @@
     "summary": "Yo Developers!!  So, a few days ago, I was thinking about building something using AI.  I didn't want..."
   },
   {
-    "title": "larpcity/larp: Mirror (read-only). LarpCity development moved to https://git.larpcity.xyz/larpcity/larp — open issues and PRs there.",
+    "title": "larpcity/larp: LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
     "url": "https://github.com/larpcity/larp",
     "source_key": "github",
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-05T11:09:19Z",
-    "score": 15517,
+    "score": 15845,
     "comments": 0,
     "tags": [
       "hlsl"
@@ -2893,7 +3372,7 @@
     "author": "larpcity",
     "discussion_url": "",
     "also_in": [],
-    "summary": "Mirror (read-only). LarpCity development moved to https://git.larpcity.xyz/larpcity/larp — open issues and PRs there."
+    "summary": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp"
   },
   {
     "title": "gamingwithhomie/larp: larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
@@ -2920,7 +3399,7 @@
     "category": "tutorial",
     "created_at": "2026-12-05T10:00:00Z",
     "score": 46,
-    "comments": 32,
+    "comments": 33,
     "tags": [
       "devops",
       "terraform",
@@ -2971,13 +3450,13 @@
     "summary": ""
   },
   {
-    "title": "BilibiliSponsorBlock/plugin: 小电视空降助手（Re 复活版？）",
+    "title": "BilibiliSponsorBlock/plugin: 我将如闪电般空降！",
     "url": "https://github.com/BilibiliSponsorBlock/plugin",
     "source_key": "github",
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-05T08:21:46Z",
-    "score": 1113,
+    "score": 1243,
     "comments": 0,
     "tags": [
       "typescript"
@@ -2985,7 +3464,7 @@
     "author": "BilibiliSponsorBlock",
     "discussion_url": "",
     "also_in": [],
-    "summary": "小电视空降助手（Re 复活版？）"
+    "summary": "我将如闪电般空降！"
   },
   {
     "title": "Software purpose built for Nix",
@@ -3029,7 +3508,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-05T06:13:39Z",
-    "score": 2841,
+    "score": 2952,
     "comments": 0,
     "tags": [
       "c++"
@@ -3061,7 +3540,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-05T01:34:25Z",
-    "score": 511,
+    "score": 792,
     "comments": 0,
     "tags": [
       "typescript"
