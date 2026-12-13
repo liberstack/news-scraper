@@ -1,18 +1,118 @@
 [
   {
+    "title": "Amazon CloudFront Saw a 4x Traffic Surge During GTA VI Launch",
+    "url": "https://www.infoq.com/news/2026/12/cloudfront-gta-vi-launch/",
+    "source_key": "rss",
+    "source": "InfoQ",
+    "category": "noticia",
+    "created_at": "2026-12-13T06:31:00Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [
+      "aws",
+      "networking",
+      "performance & scalability",
+      "distributed cache",
+      "cdn",
+      "cloudfront",
+      "caching",
+      "cloud",
+      "architecture & design",
+      "devops",
+      "news"
+    ],
+    "author": "Renato Losio",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "AWS recently reported that CloudFront delivered significant portions of the 200+ GB Grand Theft Auto VI download, peaking at 122 Tbps of game downloads plus video traffic on Twitch and Amazon IVS. CloudFront download traffic peaked at 4.1 times its normal daily maximum, with cache hit ratios of 98.4"
+  },
+  {
+    "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+    "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+    "source_key": "rss",
+    "source": "Simon Willison",
+    "category": "engenharia",
+    "created_at": "2026-12-12T23:54:53Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [
+      "youtube",
+      "datasette",
+      "bluesky"
+    ],
+    "author": "",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike d"
+  },
+  {
+    "title": "datasette-auth-atproto 0.1",
+    "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+    "source_key": "rss",
+    "source": "Simon Willison",
+    "category": "engenharia",
+    "created_at": "2026-12-12T23:35:39Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [
+      "bluesky",
+      "datasette",
+      "openai"
+    ],
+    "author": "",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of usin"
+  },
+  {
+    "title": "Advent of NT 4",
+    "url": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
+    "source_key": "lobsters",
+    "source": "Lobsters",
+    "category": "noticia",
+    "created_at": "2026-12-12T19:49:52Z",
+    "score": 9,
+    "comments": 1,
+    "tags": [
+      "programming"
+    ],
+    "author": "indigo",
+    "discussion_url": "https://lobste.rs/s/rqretg/advent_nt_4",
+    "also_in": [],
+    "summary": ""
+  },
+  {
     "title": "We can do better than realloc",
     "url": "https://belkadan.com/blog/2026/12/realloc/",
     "source_key": "lobsters",
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-12T19:18:59Z",
-    "score": 7,
-    "comments": 1,
+    "score": 24,
+    "comments": 3,
     "tags": [
       "rust"
     ],
     "author": "carlana",
     "discussion_url": "https://lobste.rs/s/6cvngk/we_can_do_better_than_realloc",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "How I compute: an opinionated nerd post for computer nerds",
+    "url": "https://carette.xyz/posts/how_do_i_compute/",
+    "source_key": "lobsters",
+    "source": "Lobsters",
+    "category": "noticia",
+    "created_at": "2026-12-12T18:42:51Z",
+    "score": 13,
+    "comments": 1,
+    "tags": [
+      "culture",
+      "linux"
+    ],
+    "author": "LucidLynx",
+    "discussion_url": "https://lobste.rs/s/gfldx6/how_i_compute_opinionated_nerd_post_for",
     "also_in": [],
     "summary": ""
   },
@@ -23,7 +123,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-12T16:01:55Z",
-    "score": 1354,
+    "score": 1452,
     "comments": 0,
     "tags": [
       "lossless-scal-download",
@@ -42,7 +142,7 @@
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-12T14:54:26Z",
-    "score": 7,
+    "score": 8,
     "comments": 0,
     "tags": [
       "reversing",
@@ -105,8 +205,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-12T10:34:36Z",
-    "score": 55,
-    "comments": 73,
+    "score": 57,
+    "comments": 78,
     "tags": [
       "discuss",
       "beginners",
@@ -130,8 +230,8 @@
     "tags": [
       "artifacts & tools",
       "registry",
-      "ai security",
       "artificial intelligence",
+      "ai security",
       "devops",
       "news"
     ],
@@ -147,8 +247,8 @@
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-12T09:20:25Z",
-    "score": 27,
-    "comments": 15,
+    "score": 40,
+    "comments": 21,
     "tags": [
       "hardware",
       "web"
@@ -165,7 +265,7 @@
     "source": "Stack Overflow",
     "category": "pergunta",
     "created_at": "2026-12-12T09:05:53Z",
-    "score": 3,
+    "score": 4,
     "comments": 1,
     "tags": [
       "javascript",
@@ -211,7 +311,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-12T01:26:58Z",
-    "score": 1007,
+    "score": 1271,
     "comments": 0,
     "tags": [
       "algebraic-effects",
@@ -283,6 +383,26 @@
     "discussion_url": "",
     "also_in": [],
     "summary": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent , so you"
+  },
+  {
+    "title": "Littlewick: the pixel town that lives behind my windows",
+    "url": "https://dev.to/cloudwerx/littlewick-the-pixel-town-that-lives-behind-my-windows-1gpp",
+    "source_key": "devto",
+    "source": "dev.to",
+    "category": "tutorial",
+    "created_at": "2026-12-11T23:22:07Z",
+    "score": 33,
+    "comments": 4,
+    "tags": [
+      "linux",
+      "javascript",
+      "shaders",
+      "pixelart"
+    ],
+    "author": "CLOUDWERX LAB",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Littlewick is one of the pieces of CLOUDWERX OS, the desktop I built for myself.  There's a town..."
   },
   {
     "title": "GPT-6.3 Astra",
@@ -372,7 +492,7 @@
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-11T18:09:58Z",
-    "score": 133,
+    "score": 138,
     "comments": 19,
     "tags": [
       "c++",
@@ -434,8 +554,8 @@
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-11T16:46:39Z",
-    "score": 21,
-    "comments": 5,
+    "score": 24,
+    "comments": 6,
     "tags": [
       "reversing",
       "security"
@@ -444,6 +564,23 @@
     "discussion_url": "https://lobste.rs/s/ziszxd/sony_s_camera_bootrom_backdoor",
     "also_in": [],
     "summary": ""
+  },
+  {
+    "title": "petergpt/cpp-3d-styles: Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+    "url": "https://github.com/petergpt/cpp-3d-styles",
+    "source_key": "github",
+    "source": "GitHub",
+    "category": "repositorio",
+    "created_at": "2026-12-11T16:31:45Z",
+    "score": 794,
+    "comments": 0,
+    "tags": [
+      "c++"
+    ],
+    "author": "petergpt",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene."
   },
   {
     "title": "The Research Colony: Pheromones, Genomes, and Negative Memory",
@@ -566,7 +703,7 @@
     "category": "tutorial",
     "created_at": "2026-12-11T14:40:19Z",
     "score": 43,
-    "comments": 41,
+    "comments": 44,
     "tags": [
       "javascript",
       "webdev",
@@ -638,7 +775,7 @@
     "category": "tutorial",
     "created_at": "2026-12-11T13:07:12Z",
     "score": 52,
-    "comments": 32,
+    "comments": 34,
     "tags": [
       "opensource",
       "testing",
@@ -657,8 +794,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-11T12:28:05Z",
-    "score": 2071,
-    "comments": 1001,
+    "score": 2084,
+    "comments": 1006,
     "tags": [],
     "author": "theorchid",
     "discussion_url": "https://news.ycombinator.com/item?id=50852005",
@@ -817,7 +954,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-11T08:57:01Z",
-    "score": 980,
+    "score": 993,
     "comments": 183,
     "tags": [],
     "author": "RachelF",
@@ -832,7 +969,7 @@
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-11T08:36:33Z",
-    "score": 44,
+    "score": 45,
     "comments": 16,
     "tags": [
       "networking",
@@ -905,8 +1042,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-11T07:08:23Z",
-    "score": 124,
-    "comments": 73,
+    "score": 133,
+    "comments": 76,
     "tags": [
       "typescript",
       "javascript",
@@ -963,7 +1100,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-11T05:00:21Z",
-    "score": 1142,
+    "score": 1150,
     "comments": 200,
     "tags": [],
     "author": "lxe",
@@ -978,7 +1115,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-11T04:21:45Z",
-    "score": 1209,
+    "score": 1535,
     "comments": 0,
     "tags": [
       "llama-cpp",
@@ -1078,7 +1215,7 @@
     "category": "noticia",
     "created_at": "2026-12-10T20:13:06Z",
     "score": 778,
-    "comments": 410,
+    "comments": 413,
     "tags": [],
     "author": "gwehrli",
     "discussion_url": "https://news.ycombinator.com/item?id=50843712",
@@ -1137,7 +1274,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-10T19:17:07Z",
-    "score": 392,
+    "score": 394,
     "comments": 241,
     "tags": [],
     "author": "u1hcw9nx",
@@ -1225,7 +1362,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-10T17:27:35Z",
-    "score": 1652,
+    "score": 1690,
     "comments": 0,
     "tags": [
       "typescript"
@@ -1242,7 +1379,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-10T16:25:28Z",
-    "score": 5736,
+    "score": 5987,
     "comments": 0,
     "tags": [
       "abliterated",
@@ -1303,7 +1440,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-10T15:21:20Z",
-    "score": 2538,
+    "score": 2634,
     "comments": 0,
     "tags": [
       "awesome-list",
@@ -1472,7 +1609,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-10T12:11:35Z",
-    "score": 3100,
+    "score": 3103,
     "comments": 890,
     "tags": [],
     "author": "hyperknot",
@@ -1550,8 +1687,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-10T10:39:05Z",
-    "score": 77,
-    "comments": 99,
+    "score": 79,
+    "comments": 100,
     "tags": [
       "cpp",
       "showdev",
@@ -1660,8 +1797,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-10T08:02:14Z",
-    "score": 106,
-    "comments": 105,
+    "score": 117,
+    "comments": 116,
     "tags": [
       "ai",
       "testing",
@@ -1846,7 +1983,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-09T22:12:08Z",
-    "score": 1051,
+    "score": 1139,
     "comments": 0,
     "tags": [
       "agentic-ai",
@@ -1887,7 +2024,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-09T22:03:13Z",
-    "score": 3659,
+    "score": 3693,
     "comments": 0,
     "tags": [
       "algorithmic-trading",
@@ -1909,7 +2046,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-09T21:29:44Z",
-    "score": 602,
+    "score": 603,
     "comments": 309,
     "tags": [],
     "author": "akka47",
@@ -1925,7 +2062,7 @@
     "category": "tutorial",
     "created_at": "2026-12-09T21:11:18Z",
     "score": 71,
-    "comments": 54,
+    "comments": 55,
     "tags": [
       "wordpress",
       "opensource",
@@ -1945,7 +2082,7 @@
     "category": "noticia",
     "created_at": "2026-12-09T21:03:04Z",
     "score": 343,
-    "comments": 141,
+    "comments": 142,
     "tags": [],
     "author": "testemailfordg2",
     "discussion_url": "https://news.ycombinator.com/item?id=50828804",
@@ -2087,9 +2224,20 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-09T16:31:18Z",
-    "score": 1008,
+    "score": 1040,
     "comments": 0,
     "tags": [
+      "2-5d",
+      "agent-skills",
+      "ai-video",
+      "antigravity",
+      "ffmpeg",
+      "image-to-video",
+      "nano-banana",
+      "nano-banana-3",
+      "opencv",
+      "parallax",
+      "rgba",
       "python"
     ],
     "author": "maobao-ai",
@@ -2139,7 +2287,7 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-09T15:24:26Z",
-    "score": 108,
+    "score": 110,
     "comments": 46,
     "tags": [
       "rust",
@@ -2178,8 +2326,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-09T14:48:54Z",
-    "score": 275,
-    "comments": 161,
+    "score": 279,
+    "comments": 165,
     "tags": [],
     "author": "gjvc",
     "discussion_url": "https://news.ycombinator.com/item?id=50823234",
@@ -2228,7 +2376,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-09T12:52:57Z",
-    "score": 9974,
+    "score": 10715,
     "comments": 0,
     "tags": [
       "android",
@@ -2248,7 +2396,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-09T12:17:22Z",
-    "score": 2890,
+    "score": 3007,
     "comments": 0,
     "tags": [
       "2d-animation",
@@ -2349,7 +2497,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-09T09:17:43Z",
-    "score": 1472,
+    "score": 1503,
     "comments": 0,
     "tags": [
       "jupyter notebook"
@@ -2529,7 +2677,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-08T20:33:54Z",
-    "score": 803,
+    "score": 804,
     "comments": 0,
     "tags": [
       "python"
@@ -2638,8 +2786,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-08T14:48:53Z",
-    "score": 1114,
-    "comments": 682,
+    "score": 1115,
+    "comments": 683,
     "tags": [],
     "author": "encyclopedism",
     "discussion_url": "https://news.ycombinator.com/item?id=50809071",
@@ -2669,7 +2817,7 @@
     "category": "noticia",
     "created_at": "2026-12-08T14:20:59Z",
     "score": 6,
-    "comments": 8,
+    "comments": 10,
     "tags": [],
     "author": "teknolista",
     "discussion_url": "",
@@ -2683,7 +2831,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-08T14:10:15Z",
-    "score": 2912,
+    "score": 3007,
     "comments": 0,
     "tags": [],
     "author": "QwenLM",
@@ -2699,7 +2847,7 @@
     "category": "noticia",
     "created_at": "2026-12-08T13:18:55Z",
     "score": 345,
-    "comments": 111,
+    "comments": 112,
     "tags": [],
     "author": "LaurensBER",
     "discussion_url": "https://news.ycombinator.com/item?id=50807851",
@@ -2762,13 +2910,35 @@
     "summary": "Let's play a game. 🎮 Imagine your AI assistant has full access to your repo. It's fast, it's..."
   },
   {
+    "title": "weightspacelabs/theta: Theta - a foundation model of neural networks",
+    "url": "https://github.com/weightspacelabs/theta",
+    "source_key": "github",
+    "source": "GitHub",
+    "category": "repositorio",
+    "created_at": "2026-12-08T11:59:52Z",
+    "score": 726,
+    "comments": 0,
+    "tags": [
+      "hugginface",
+      "latent-space",
+      "transformers",
+      "weight-space-learning",
+      "weight-space-programming",
+      "python"
+    ],
+    "author": "weightspacelabs",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Theta - a foundation model of neural networks"
+  },
+  {
     "title": "anshpay/simbox: Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
     "url": "https://github.com/anshpay/simbox",
     "source_key": "github",
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-08T11:49:20Z",
-    "score": 2844,
+    "score": 2983,
     "comments": 0,
     "tags": [
       "apple",
@@ -2797,7 +2967,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-08T11:43:29Z",
-    "score": 511,
+    "score": 512,
     "comments": 427,
     "tags": [],
     "author": "mpweiher",
@@ -2832,7 +3002,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-08T11:07:44Z",
-    "score": 1057,
+    "score": 1116,
     "comments": 0,
     "tags": [
       "ai",
@@ -2862,7 +3032,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-08T10:52:45Z",
-    "score": 4428,
+    "score": 4481,
     "comments": 0,
     "tags": [
       "algorithmic-trading",
@@ -2914,8 +3084,8 @@
     "source": "dev.to",
     "category": "carreira",
     "created_at": "2026-12-08T06:24:53Z",
-    "score": 180,
-    "comments": 255,
+    "score": 185,
+    "comments": 258,
     "tags": [
       "discuss",
       "ai",
@@ -2987,7 +3157,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-07T22:52:50Z",
-    "score": 724,
+    "score": 764,
     "comments": 0,
     "tags": [
       "ai",
@@ -3092,6 +3262,29 @@
     "summary": "By Colin Gray , Qianwei Shen , Yan Yang Opening Scene The Netflix ads tier is a large and growing platform for advertisers, reaching over 250 million monthly active viewers worldwide as of mid-2026. Advertisers know that Netflix provides a unique opportunity to reach a diverse and engaged member bas"
   },
   {
+    "title": "papapitufo/atlas: Claude Code plugin: see a codebase as nested boxes, and what changed",
+    "url": "https://github.com/papapitufo/atlas",
+    "source_key": "github",
+    "source": "GitHub",
+    "category": "repositorio",
+    "created_at": "2026-12-07T16:42:54Z",
+    "score": 714,
+    "comments": 0,
+    "tags": [
+      "architecture",
+      "claude-code",
+      "claude-code-plugin",
+      "codebase-map",
+      "git-history",
+      "visualization",
+      "javascript"
+    ],
+    "author": "papapitufo",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Claude Code plugin: see a codebase as nested boxes, and what changed"
+  },
+  {
     "title": "Reuse, Recreate, or Clone? Give Each Browser AI Task the Right Session",
     "url": "https://dev.to/gde/reuse-recreate-or-clone-give-each-browser-ai-task-the-right-session-5a5k",
     "source_key": "devto",
@@ -3118,7 +3311,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-07T14:32:15Z",
-    "score": 782,
+    "score": 783,
     "comments": 163,
     "tags": [],
     "author": "harmoni-pet",
@@ -3154,7 +3347,7 @@
     "category": "tutorial",
     "created_at": "2026-12-07T13:05:47Z",
     "score": 47,
-    "comments": 25,
+    "comments": 27,
     "tags": [
       "ai",
       "buildinpublic",
@@ -3173,7 +3366,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-07T12:41:56Z",
-    "score": 1508,
+    "score": 1535,
     "comments": 0,
     "tags": [
       "python"
@@ -3274,7 +3467,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-07T11:16:52Z",
-    "score": 715,
+    "score": 716,
     "comments": 0,
     "tags": [
       "3d-modeling",
@@ -3329,7 +3522,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-07T09:06:27Z",
-    "score": 349,
+    "score": 350,
     "comments": 74,
     "tags": [],
     "author": "lucamark",
@@ -3379,7 +3572,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-07T06:58:03Z",
-    "score": 2659,
+    "score": 2721,
     "comments": 0,
     "tags": [
       "rust"
@@ -3396,7 +3589,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-07T01:16:07Z",
-    "score": 1436,
+    "score": 1438,
     "comments": 0,
     "tags": [
       "3d-modeling",
@@ -3632,7 +3825,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-06T16:04:41Z",
-    "score": 980,
+    "score": 981,
     "comments": 348,
     "tags": [],
     "author": "iamjs",
@@ -3729,7 +3922,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-06T13:36:11Z",
-    "score": 1160,
+    "score": 1162,
     "comments": 369,
     "tags": [],
     "author": "supermatt",
