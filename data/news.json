@@ -1,5 +1,378 @@
 [
   {
+    "title": "AWS Open-Sources Tokenomics Framework to Control AI Agent Costs",
+    "url": "https://www.infoq.com/news/2026/12/aws-tokenomics-agent/",
+    "source_key": "rss",
+    "source": "InfoQ",
+    "category": "noticia",
+    "created_at": "2026-12-14T17:20:00Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [
+      "aws",
+      "agents",
+      "artificial intelligence",
+      "software development",
+      "open source",
+      "large language models",
+      "ai, ml & data engineering",
+      "news"
+    ],
+    "author": "Daniel Dominguez",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "AWS has open-sourced the Agent Tokenomics Framework, a reference implementation for controlling the token cost of multi-agent applications on Amazon Bedrock AgentCore. By Daniel Dominguez"
+  },
+  {
+    "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+    "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
+    "source_key": "rss",
+    "source": "Cloudflare Blog",
+    "category": "engenharia",
+    "created_at": "2026-12-14T17:16:25Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [
+      "ai",
+      "bots",
+      "legal",
+      "security"
+    ],
+    "author": "Halsey Bertenthal",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "AI-driven attacks now move in minutes. We’ve updated our agreements, including to clarify how we power real-time defenses while keeping our customer privacy commitments intact."
+  },
+  {
+    "title": "Java News Roundup: Yupiik BundleBee, ADK for Kotlin, Spring Tools, Azul Payara, JBang, Hibernate",
+    "url": "https://www.infoq.com/news/2026/12/java-news-roundup-dec07-2026/",
+    "source_key": "rss",
+    "source": "InfoQ",
+    "category": "noticia",
+    "created_at": "2026-12-14T16:00:00Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [
+      "java",
+      "hibernate orm",
+      "spring ai",
+      "yupiik",
+      "jakarta ee",
+      "azul payara",
+      "jdk 29",
+      "jdk 28",
+      "tornadovm",
+      "google adk for kotlin",
+      "jbang",
+      "development",
+      "architecture & design",
+      "news"
+    ],
+    "author": "Michael Redlich",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "This week's Java roundup for December 7th, 2026, features news highlighting: new TornadoVM AI Connector and Spring AI Agent utilities; GA releases of Yupiik BundleBee 2.0 and ADK for Kotlin 2.0; point releases of TornadoVM, Spring Tools, JBang and Yupiik Fusion; the third release candidate of Hibern"
+  },
+  {
+    "title": "Clarifying random() Cache",
+    "url": "https://css-tricks.com/css-random-cache/",
+    "source_key": "rss",
+    "source": "CSS-Tricks",
+    "category": "tutorial",
+    "created_at": "2026-12-14T14:48:55Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [
+      "articles",
+      "css functions",
+      "random"
+    ],
+    "author": "Geoff Graham",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "\"Cache\" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a cached stylesheet. Clarifying random() Cache originally handwritten and published with love on CSS-Tricks . You should rea"
+  },
+  {
+    "title": "Netflix Previews ja, a Terminal Development Environment for Java Modules, Maven, and Gradle",
+    "url": "https://www.infoq.com/news/2026/12/netflix-ja-java-module-toolchain/",
+    "source_key": "rss",
+    "source": "InfoQ",
+    "category": "noticia",
+    "created_at": "2026-12-14T14:42:00Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [
+      "java",
+      "maven",
+      "java 9 modules",
+      "development",
+      "news"
+    ],
+    "author": "A N M Bazlur Rahman",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Netflix previewed ja, a JDK 25+ terminal toolchain for Java that works with module, Maven, and Gradle projects. It bundles standalone tools for resolution, formatting, symbol search, and docs, aimed at developers and coding agents. By A N M Bazlur Rahman"
+  },
+  {
+    "title": "Programmable Flow Protection is now generally available",
+    "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
+    "source_key": "rss",
+    "source": "Cloudflare Blog",
+    "category": "engenharia",
+    "created_at": "2026-12-14T14:00:00Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [
+      "developers",
+      "ebpf",
+      "magic transit",
+      "udp"
+    ],
+    "author": "Massi Gori",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Programmable Flow Protection is now GA for Magic Transit, letting you filter custom UDP traffic with C programs verified via pfp-verifier. Test logic locally, replay PCAPs, and roll out rules safely for gaming, media, QUIC, and VPNs."
+  },
+  {
+    "title": "Build an LLM RAG Chatbot With LangChain",
+    "url": "https://realpython.com/build-llm-rag-chatbot-with-langchain/",
+    "source_key": "rss",
+    "source": "Real Python",
+    "category": "tutorial",
+    "created_at": "2026-12-14T14:00:00Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [],
+    "author": "",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Build an LLM RAG chatbot in Python with LangChain and Neo4j. Retrieve structured and unstructured data and serve it through a FastAPI app."
+  },
+  {
+    "title": "Build an Asteroids Game With Python and Pygame",
+    "url": "https://realpython.com/asteroids-game-python/",
+    "source_key": "rss",
+    "source": "Real Python",
+    "category": "tutorial",
+    "created_at": "2026-12-14T14:00:00Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [],
+    "author": "",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Build a clone of the Asteroids game in Python with Pygame. Step by step, you'll add images, input handling, game logic, sounds, and text."
+  },
+  {
+    "title": "First Steps With PySpark and Big Data Processing",
+    "url": "https://realpython.com/pyspark-intro/",
+    "source_key": "rss",
+    "source": "Real Python",
+    "category": "tutorial",
+    "created_at": "2026-12-14T14:00:00Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [],
+    "author": "",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Take your first steps with Spark, PySpark, and Big Data processing. You'll learn the functional Python ideas behind PySpark and run programs locally."
+  },
+  {
+    "title": "Let's Code Like It's 1995",
+    "url": "https://www.htmhell.dev/adventcalendar/2026/11/",
+    "source_key": "lobsters",
+    "source": "Lobsters",
+    "category": "noticia",
+    "created_at": "2026-12-14T13:15:01Z",
+    "score": 19,
+    "comments": 8,
+    "tags": [
+      "web"
+    ],
+    "author": "FedericoSchonborn",
+    "discussion_url": "https://lobste.rs/s/emrmni/let_s_code_like_it_s_1995",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "Optimizing Top-K Per Group Queries in Apache DataFusion",
+    "url": "https://datafusion.apache.org/blog/2026/12/11/topk-per-partition/",
+    "source_key": "lobsters",
+    "source": "Lobsters",
+    "category": "noticia",
+    "created_at": "2026-12-14T12:57:52Z",
+    "score": 5,
+    "comments": 0,
+    "tags": [
+      "databases"
+    ],
+    "author": "eatonphil",
+    "discussion_url": "https://lobste.rs/s/y2qd5m/optimizing_top_k_per_group_queries_apache",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "philschmidd/veyra-wallet: Veyra — A cryptocurrency wallet prototype featuring post-quantum ML-DSA-65 signatures, AES-256 encryption, and a privacy-focused architecture.",
+    "url": "https://github.com/philschmidd/veyra-wallet",
+    "source_key": "github",
+    "source": "GitHub",
+    "category": "repositorio",
+    "created_at": "2026-12-14T12:56:57Z",
+    "score": 986,
+    "comments": 0,
+    "tags": [
+      "typescript"
+    ],
+    "author": "philschmidd",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Veyra — A cryptocurrency wallet prototype featuring post-quantum ML-DSA-65 signatures, AES-256 encryption, and a privacy-focused architecture."
+  },
+  {
+    "title": "Fiz um sistema de vendas para cantina de igreja. É de graça, e o código é aberto.",
+    "url": "https://www.tabnews.com.br/esmerio/fiz-um-sistema-de-vendas-para-cantina-de-igreja-e-de-graca-e-o-codigo-e-aberto",
+    "source_key": "tabnews",
+    "source": "TabNews",
+    "category": "noticia",
+    "created_at": "2026-12-14T12:23:58Z",
+    "score": 5,
+    "comments": 1,
+    "tags": [],
+    "author": "esmerio",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+    "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+    "source_key": "hackernews",
+    "source": "Hacker News",
+    "category": "noticia",
+    "created_at": "2026-12-14T11:52:31Z",
+    "score": 1311,
+    "comments": 198,
+    "tags": [],
+    "author": "tadhglewis",
+    "discussion_url": "https://news.ycombinator.com/item?id=50888574",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+    "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+    "source_key": "hackernews",
+    "source": "Hacker News",
+    "category": "noticia",
+    "created_at": "2026-12-14T10:40:24Z",
+    "score": 335,
+    "comments": 147,
+    "tags": [],
+    "author": "paulgdp",
+    "discussion_url": "https://news.ycombinator.com/item?id=50888073",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "Release: Vite v8.4.3",
+    "url": "https://github.com/vitejs/vite/releases/tag/v8.4.3",
+    "source_key": "rss",
+    "source": "Release: Vite",
+    "category": "release",
+    "created_at": "2026-12-14T09:25:25Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [],
+    "author": "github-actions[bot]",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Features build: support chunkImportMap.include of Rolldown ( #24124 ) ( 24d9285 ) glob: point parse errors at the offending argument ( #24362 ) ( 6f76348 ) Bug Fixes add PluginContext.markNotCacheable with a dummy implementation to fix type error ( #24383 ) ( 0151fb8 ) build: escape inline chunk imp"
+  },
+  {
+    "title": "Release: Vite create-vite@9.4.1",
+    "url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.4.1",
+    "source_key": "rss",
+    "source": "Release: Vite",
+    "category": "release",
+    "created_at": "2026-12-14T09:25:00Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [],
+    "author": "github-actions[bot]",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Bug Fixes create-vite: type the Svelte JS mount target ( #24351 ) ( 2b68154 ) deps: update all non-major dependencies ( #24252 ) ( 781d558 ) deps: update all non-major dependencies ( #24335 ) ( 98c7103 ) deps: update all non-major dependencies ( #24431 ) ( 694a698 ) deps: update rolldown-related dep"
+  },
+  {
+    "title": "Analyzing the Buildkite incident on Nov 11, 2026",
+    "url": "https://surfingcomplexity.blog/2026/12/13/buildkite-incident-nov-11-2026/",
+    "source_key": "lobsters",
+    "source": "Lobsters",
+    "category": "noticia",
+    "created_at": "2026-12-14T08:23:27Z",
+    "score": 7,
+    "comments": 5,
+    "tags": [
+      "databases",
+      "practices"
+    ],
+    "author": "typesanitizer",
+    "discussion_url": "https://lobste.rs/s/b8yhoi/analyzing_buildkite_incident_on_nov_11",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "goboscript is a text-based programming language that compiles to Scratch",
+    "url": "https://aspiz.uk/goboscript/docs/getting-started/basic-examples.html",
+    "source_key": "lobsters",
+    "source": "Lobsters",
+    "category": "noticia",
+    "created_at": "2026-12-14T06:23:34Z",
+    "score": 14,
+    "comments": 5,
+    "tags": [
+      "compilers"
+    ],
+    "author": "aspizu",
+    "discussion_url": "https://lobste.rs/s/ylj6dt/goboscript_is_text_based_programming",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "Pitch: Brazil Flood Map",
+    "url": "https://www.tabnews.com.br/dirs/brazil-flood-map",
+    "source_key": "tabnews",
+    "source": "TabNews",
+    "category": "noticia",
+    "created_at": "2026-12-14T00:20:22Z",
+    "score": 6,
+    "comments": 2,
+    "tags": [],
+    "author": "dirs",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "Stable ABI for Free-Threaded Builds",
+    "url": "https://blog.python.org/2026/12/abi3t/",
+    "source_key": "rss",
+    "source": "Python Insider",
+    "category": "noticia",
+    "created_at": "2026-12-14T00:00:00Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [
+      "c-api",
+      "free-threading"
+    ],
+    "author": "Petr Viktorin",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": ""
+  },
+  {
     "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
     "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
     "source_key": "rss",
@@ -17,6 +390,39 @@
     "discussion_url": "",
     "also_in": [],
     "summary": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a seq"
+  },
+  {
+    "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+    "url": "https://vurt.org/articles/leaving-canonical/",
+    "source_key": "hackernews",
+    "source": "Hacker News",
+    "category": "noticia",
+    "created_at": "2026-12-13T23:31:19Z",
+    "score": 584,
+    "comments": 154,
+    "tags": [],
+    "author": "lumpa",
+    "discussion_url": "https://news.ycombinator.com/item?id=50882876",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "Swap attribute without using temporary variable, where attribute name is dynamic",
+    "url": "https://stackoverflow.com/questions/80022880/swap-attribute-without-using-temporary-variable-where-attribute-name-is-dynamic",
+    "source_key": "stackoverflow",
+    "source": "Stack Overflow",
+    "category": "pergunta",
+    "created_at": "2026-12-13T22:54:04Z",
+    "score": 7,
+    "comments": 2,
+    "tags": [
+      "python",
+      "attributes"
+    ],
+    "author": "COVFEFE-19",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": ""
   },
   {
     "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
@@ -43,14 +449,29 @@
     "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2"
   },
   {
+    "title": "Pitch: LiWD v0.2.0 Linux in Windows Desktop agora com 6 distros disponíveis para você instalar no Windows",
+    "url": "https://www.tabnews.com.br/TitenQ/liwd-v0-2-0-linux-in-windows-desktop-agora-com-6-distros-disponiveis-para-voce-instalar-no-windows",
+    "source_key": "tabnews",
+    "source": "TabNews",
+    "category": "noticia",
+    "created_at": "2026-12-13T21:09:15Z",
+    "score": 5,
+    "comments": 4,
+    "tags": [],
+    "author": "TitenQ",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": ""
+  },
+  {
     "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
     "url": "https://gravitylinux.org/blog/m4-release/",
     "source_key": "hackernews",
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-13T19:39:58Z",
-    "score": 367,
-    "comments": 169,
+    "score": 640,
+    "comments": 326,
     "tags": [],
     "author": "ADevWithAnIdea",
     "discussion_url": "https://news.ycombinator.com/item?id=50880229",
@@ -80,14 +501,37 @@
     "summary": "DuckLabs has introduced DuckDB Scales, an extension that lets DuckDB run a single analytical query across many nodes while keeping DuckDB’s SQL dialect. It is available as a preview in Amazon Athena, with an open-source release planned for the first half of 2027. By Robert Krzaczyński"
   },
   {
+    "title": "Rust Needs to Decentralize",
+    "url": "https://jyn.dev/rust-needs-to-decentralize/",
+    "source_key": "hackernews",
+    "source": "Hacker News",
+    "category": "noticia",
+    "created_at": "2026-12-13T15:46:35Z",
+    "score": 257,
+    "comments": 178,
+    "tags": [
+      "culture",
+      "rust"
+    ],
+    "author": "emschwartz",
+    "discussion_url": "https://news.ycombinator.com/item?id=50877748",
+    "also_in": [
+      {
+        "source": "Lobsters",
+        "url": "https://lobste.rs/s/y0zb5t/rust_needs_decentralize"
+      }
+    ],
+    "summary": ""
+  },
+  {
     "title": "Our Product Hunt Demo Took Blender, Claude, Four Laptops and a Farm of Strangers",
     "url": "https://dev.to/lovestaco/our-product-hunt-demo-took-blender-claude-four-laptops-and-a-farm-of-strangers-2j30",
     "source_key": "devto",
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-13T14:02:59Z",
-    "score": 37,
-    "comments": 1,
+    "score": 51,
+    "comments": 9,
     "tags": [
       "blender",
       "ai",
@@ -151,8 +595,8 @@
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-13T13:51:44Z",
-    "score": 13,
-    "comments": 4,
+    "score": 19,
+    "comments": 6,
     "tags": [
       "javascript",
       "performance"
@@ -169,8 +613,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-13T13:14:32Z",
-    "score": 80,
-    "comments": 14,
+    "score": 95,
+    "comments": 26,
     "tags": [
       "necoz",
       "opensource",
@@ -189,8 +633,8 @@
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-13T08:37:00Z",
-    "score": 60,
-    "comments": 11,
+    "score": 70,
+    "comments": 23,
     "tags": [
       "release",
       "rust"
@@ -207,7 +651,7 @@
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-13T07:51:39Z",
-    "score": 9,
+    "score": 14,
     "comments": 0,
     "tags": [
       "networking",
@@ -252,8 +696,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-13T05:21:47Z",
-    "score": 340,
-    "comments": 243,
+    "score": 349,
+    "comments": 268,
     "tags": [],
     "author": "rurban",
     "discussion_url": "https://news.ycombinator.com/item?id=50873078",
@@ -267,7 +711,7 @@
     "source": "TabNews",
     "category": "noticia",
     "created_at": "2026-12-13T00:29:36Z",
-    "score": 8,
+    "score": 9,
     "comments": 4,
     "tags": [],
     "author": "prodready",
@@ -320,7 +764,7 @@
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-12T23:29:40Z",
-    "score": 6,
+    "score": 8,
     "comments": 0,
     "tags": [
       "networking",
@@ -374,8 +818,8 @@
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-12T19:18:59Z",
-    "score": 36,
-    "comments": 11,
+    "score": 40,
+    "comments": 12,
     "tags": [
       "rust"
     ],
@@ -409,8 +853,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-12T17:04:55Z",
-    "score": 277,
-    "comments": 179,
+    "score": 284,
+    "comments": 182,
     "tags": [],
     "author": "coryalthoff",
     "discussion_url": "https://news.ycombinator.com/item?id=50867211",
@@ -525,7 +969,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-12T11:38:12Z",
-    "score": 712,
+    "score": 867,
     "comments": 0,
     "tags": [
       "swift"
@@ -542,8 +986,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-12T10:34:36Z",
-    "score": 64,
-    "comments": 82,
+    "score": 66,
+    "comments": 86,
     "tags": [
       "discuss",
       "beginners",
@@ -616,6 +1060,26 @@
     "summary": ""
   },
   {
+    "title": "I Built a Neuroplastic AI from Scratch in Pure Python (No PyTorch). Here’s How It Learns on the Fly.",
+    "url": "https://dev.to/necoz/i-built-a-neuroplastic-ai-from-scratch-in-pure-python-no-pytorch-heres-how-it-learns-on-the-fly-5h26",
+    "source_key": "devto",
+    "source": "dev.to",
+    "category": "tutorial",
+    "created_at": "2026-12-12T09:00:13Z",
+    "score": 32,
+    "comments": 10,
+    "tags": [
+      "machinelearning",
+      "python",
+      "buildinpublic",
+      "hynaweb"
+    ],
+    "author": "M. Harun",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "God morning. 👑  Most AI models are static. You train them on a massive server, freeze the weights,..."
+  },
+  {
     "title": "AWS Launches Elastic Load Balancing for Envoy with Managed Patching and Nitro Isolation",
     "url": "https://www.infoq.com/news/2026/12/elb-envoy-generally-available/",
     "source_key": "rss",
@@ -648,7 +1112,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-12T03:51:51Z",
-    "score": 688,
+    "score": 766,
     "comments": 0,
     "tags": [
       "ai-coding",
@@ -676,7 +1140,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-12T01:26:58Z",
-    "score": 1558,
+    "score": 1785,
     "comments": 0,
     "tags": [
       "algebraic-effects",
@@ -757,7 +1221,7 @@
     "category": "tutorial",
     "created_at": "2026-12-11T23:22:07Z",
     "score": 33,
-    "comments": 4,
+    "comments": 5,
     "tags": [
       "linux",
       "javascript",
@@ -776,7 +1240,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-11T22:53:47Z",
-    "score": 809,
+    "score": 880,
     "comments": 0,
     "tags": [
       "android",
@@ -964,7 +1428,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-11T16:31:45Z",
-    "score": 1298,
+    "score": 1588,
     "comments": 0,
     "tags": [
       "c++"
@@ -981,8 +1445,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-11T16:20:24Z",
-    "score": 39,
-    "comments": 11,
+    "score": 44,
+    "comments": 17,
     "tags": [
       "ai",
       "python",
@@ -1094,8 +1558,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-11T14:40:19Z",
-    "score": 50,
-    "comments": 53,
+    "score": 58,
+    "comments": 55,
     "tags": [
       "javascript",
       "webdev",
@@ -1167,7 +1631,7 @@
     "category": "tutorial",
     "created_at": "2026-12-11T13:07:12Z",
     "score": 53,
-    "comments": 40,
+    "comments": 42,
     "tags": [
       "opensource",
       "testing",
@@ -1186,8 +1650,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-11T12:28:05Z",
-    "score": 2093,
-    "comments": 1012,
+    "score": 2098,
+    "comments": 1017,
     "tags": [],
     "author": "theorchid",
     "discussion_url": "https://news.ycombinator.com/item?id=50852005",
@@ -1327,7 +1791,7 @@
     "category": "carreira",
     "created_at": "2026-12-11T08:58:12Z",
     "score": 46,
-    "comments": 20,
+    "comments": 22,
     "tags": [
       "hackathon",
       "ai",
@@ -1346,8 +1810,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-11T08:57:01Z",
-    "score": 1000,
-    "comments": 183,
+    "score": 1005,
+    "comments": 184,
     "tags": [],
     "author": "RachelF",
     "discussion_url": "https://news.ycombinator.com/item?id=50850418",
@@ -1399,7 +1863,7 @@
     "category": "pergunta",
     "created_at": "2026-12-11T08:02:56Z",
     "score": 3,
-    "comments": 0,
+    "comments": 1,
     "tags": [
       "python",
       "database",
@@ -1411,6 +1875,36 @@
     "discussion_url": "",
     "also_in": [],
     "summary": ""
+  },
+  {
+    "title": "Direct3D 12 video encoding ships in Chrome on Windows",
+    "url": "https://developer.chrome.com/blog/d3d12-video-encoding?hl=en",
+    "source_key": "rss",
+    "source": "Chrome for Developers",
+    "category": "noticia",
+    "created_at": "2026-12-11T08:00:00Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [],
+    "author": "",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Starting in Chrome 158, Chrome on Windows encodes video with Direct3D 12, adding hardware 10-bit, HDR, and 4:4:4 encoding for WebCodecs."
+  },
+  {
+    "title": "Chrome DevTools' first year in the agentic era: How it all fits together",
+    "url": "https://developer.chrome.com/blog/chrome-devtools-agentic-era-2026?hl=en",
+    "source_key": "rss",
+    "source": "Chrome for Developers",
+    "category": "noticia",
+    "created_at": "2026-12-11T08:00:00Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [],
+    "author": "",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "See how Chrome DevTools for agents (MCP and CLI), agent context comments, and rebuilt AI assistance fit together in your workflow."
   },
   {
     "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
@@ -1434,8 +1928,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-11T07:08:23Z",
-    "score": 144,
-    "comments": 82,
+    "score": 161,
+    "comments": 95,
     "tags": [
       "typescript",
       "javascript",
@@ -1454,7 +1948,7 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-11T06:43:57Z",
-    "score": 41,
+    "score": 42,
     "comments": 8,
     "tags": [
       "showdev",
@@ -1492,7 +1986,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-11T05:00:21Z",
-    "score": 1161,
+    "score": 1162,
     "comments": 203,
     "tags": [],
     "author": "lxe",
@@ -1507,7 +2001,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-11T04:21:45Z",
-    "score": 2006,
+    "score": 2336,
     "comments": 0,
     "tags": [
       "llama-cpp",
@@ -1606,8 +2100,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-10T20:13:06Z",
-    "score": 779,
-    "comments": 416,
+    "score": 780,
+    "comments": 417,
     "tags": [],
     "author": "gwehrli",
     "discussion_url": "https://news.ycombinator.com/item?id=50843712",
@@ -1711,6 +2205,21 @@
     "summary": ""
   },
   {
+    "title": "Pitch: IdleKit, várias contas de jogos de navegador em uma janela só",
+    "url": "https://www.tabnews.com.br/peeedroferreira/pitch-idlekit-varias-contas-de-jogos-de-navegador-em-uma-janela-so",
+    "source_key": "tabnews",
+    "source": "TabNews",
+    "category": "noticia",
+    "created_at": "2026-12-10T18:47:08Z",
+    "score": 5,
+    "comments": 0,
+    "tags": [],
+    "author": "peeedroferreira",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": ""
+  },
+  {
     "title": "Anthropic Urges Developers to Strip Outdated Structure from Agent Harnesses",
     "url": "https://www.infoq.com/news/2026/12/anthropic-agent-harnesses/",
     "source_key": "rss",
@@ -1754,7 +2263,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-10T17:27:35Z",
-    "score": 1745,
+    "score": 1778,
     "comments": 0,
     "tags": [
       "typescript"
@@ -1771,7 +2280,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-10T16:25:28Z",
-    "score": 6283,
+    "score": 6597,
     "comments": 0,
     "tags": [
       "abliterated",
@@ -1832,7 +2341,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-10T15:21:20Z",
-    "score": 2733,
+    "score": 2817,
     "comments": 0,
     "tags": [
       "awesome-list",
@@ -2001,8 +2510,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-10T12:11:35Z",
-    "score": 3109,
-    "comments": 892,
+    "score": 3113,
+    "comments": 894,
     "tags": [],
     "author": "hyperknot",
     "discussion_url": "https://news.ycombinator.com/item?id=50837118",
@@ -2079,8 +2588,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-10T10:39:05Z",
-    "score": 83,
-    "comments": 100,
+    "score": 87,
+    "comments": 102,
     "tags": [
       "cpp",
       "showdev",
@@ -2136,7 +2645,7 @@
     "category": "tutorial",
     "created_at": "2026-12-10T09:36:13Z",
     "score": 116,
-    "comments": 50,
+    "comments": 52,
     "tags": [
       "discuss",
       "programming",
@@ -2218,8 +2727,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-10T08:02:14Z",
-    "score": 123,
-    "comments": 130,
+    "score": 135,
+    "comments": 144,
     "tags": [
       "ai",
       "testing",
@@ -2387,7 +2896,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-09T23:07:50Z",
-    "score": 754,
+    "score": 777,
     "comments": 0,
     "tags": [
       "agent-skills",
@@ -2428,7 +2937,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-09T22:12:08Z",
-    "score": 1246,
+    "score": 1306,
     "comments": 0,
     "tags": [
       "agentic-ai",
@@ -2469,7 +2978,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-09T22:03:13Z",
-    "score": 3782,
+    "score": 3878,
     "comments": 0,
     "tags": [
       "algorithmic-trading",
@@ -2506,8 +3015,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-09T21:11:18Z",
-    "score": 71,
-    "comments": 56,
+    "score": 78,
+    "comments": 57,
     "tags": [
       "wordpress",
       "opensource",
@@ -2527,7 +3036,7 @@
     "category": "noticia",
     "created_at": "2026-12-09T21:03:04Z",
     "score": 343,
-    "comments": 142,
+    "comments": 144,
     "tags": [],
     "author": "testemailfordg2",
     "discussion_url": "https://news.ycombinator.com/item?id=50828804",
@@ -2603,7 +3112,7 @@
       "lazy-loading",
       "python-3.15"
     ],
-    "author": "Community",
+    "author": "JadenV15",
     "discussion_url": "",
     "also_in": [],
     "summary": ""
@@ -2669,7 +3178,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-09T16:31:18Z",
-    "score": 1090,
+    "score": 1139,
     "comments": 0,
     "tags": [
       "2-5d",
@@ -2712,8 +3221,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-09T15:39:30Z",
-    "score": 58,
-    "comments": 37,
+    "score": 61,
+    "comments": 41,
     "tags": [
       "react",
       "javascript",
@@ -2732,7 +3241,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-09T15:29:28Z",
-    "score": 793,
+    "score": 859,
     "comments": 0,
     "tags": [
       "python"
@@ -2749,8 +3258,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-09T15:24:26Z",
-    "score": 112,
-    "comments": 48,
+    "score": 116,
+    "comments": 51,
     "tags": [
       "rust",
       "learning",
@@ -2788,8 +3297,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-09T14:48:54Z",
-    "score": 279,
-    "comments": 165,
+    "score": 280,
+    "comments": 169,
     "tags": [],
     "author": "gjvc",
     "discussion_url": "https://news.ycombinator.com/item?id=50823234",
@@ -2838,7 +3347,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-09T12:52:57Z",
-    "score": 11601,
+    "score": 12782,
     "comments": 0,
     "tags": [
       "android",
@@ -2852,13 +3361,13 @@
     "summary": "Open an app. You're in iOS."
   },
   {
-    "title": "Misakago/langcore-live2d-studio: Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile",
+    "title": "Misakago/langcore-live2d-studio: LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
     "url": "https://github.com/Misakago/langcore-live2d-studio",
     "source_key": "github",
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-09T12:17:22Z",
-    "score": 3097,
+    "score": 3272,
     "comments": 0,
     "tags": [
       "2d-animation",
@@ -2883,7 +3392,7 @@
     "author": "Misakago",
     "discussion_url": "",
     "also_in": [],
-    "summary": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)"
+    "summary": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台"
   },
   {
     "title": "How to use tox environment templates (with factors) in a pyproject.toml?",
@@ -2959,7 +3468,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-09T09:17:43Z",
-    "score": 1553,
+    "score": 1595,
     "comments": 0,
     "tags": [
       "jupyter notebook"
@@ -2977,7 +3486,7 @@
     "category": "tutorial",
     "created_at": "2026-12-09T09:06:38Z",
     "score": 58,
-    "comments": 44,
+    "comments": 45,
     "tags": [
       "ai",
       "llm",
@@ -3059,7 +3568,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-09T03:30:24Z",
-    "score": 774,
+    "score": 775,
     "comments": 221,
     "tags": [],
     "author": "droidjj",
@@ -3075,7 +3584,7 @@
     "category": "carreira",
     "created_at": "2026-12-09T03:01:29Z",
     "score": 96,
-    "comments": 54,
+    "comments": 55,
     "tags": [
       "discuss",
       "career",
@@ -3139,7 +3648,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-08T20:33:54Z",
-    "score": 804,
+    "score": 803,
     "comments": 0,
     "tags": [
       "python"
@@ -3148,6 +3657,26 @@
     "discussion_url": "",
     "also_in": [],
     "summary": "🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers, SVG, 8K."
+  },
+  {
+    "title": "🫣️ Losing to the Terminal: Situational Executions 🤣️",
+    "url": "https://dev.to/annavi11arrea1/losing-to-the-terminal-situational-executions-3cd9",
+    "source_key": "devto",
+    "source": "dev.to",
+    "category": "tutorial",
+    "created_at": "2026-12-08T20:14:28Z",
+    "score": 32,
+    "comments": 11,
+    "tags": [
+      "bash",
+      "cli",
+      "php",
+      "python"
+    ],
+    "author": "Anna Villarreal",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "I was working my way through a lab on HTB, and at the very last part of the module, there was a lab..."
   },
   {
     "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
@@ -3207,6 +3736,26 @@
     "summary": "Every Flutter app I have written starts the same way. The first import in almost every file is import 'package:flutter/material.dart';, and I've never thought twice about it. Then the Flutter team ann"
   },
   {
+    "title": "C# 15 Unpacked: Popping the Hood on Extension Indexers and Finding a Static Method",
+    "url": "https://dev.to/georgekobaidze/c-15-unpacked-popping-the-hood-on-extension-indexers-and-finding-a-static-method-4i74",
+    "source_key": "devto",
+    "source": "dev.to",
+    "category": "tutorial",
+    "created_at": "2026-12-08T18:44:19Z",
+    "score": 31,
+    "comments": 5,
+    "tags": [
+      "microsoft",
+      "dotnet",
+      "csharp",
+      "programming"
+    ],
+    "author": "Giorgi Kobaidze",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "This post is part of the 2026 C# Advent calendar: two C# posts a day, December 1–25.      All the..."
+  },
+  {
     "title": "Release: VS Code 1.149.1",
     "url": "https://github.com/microsoft/vscode/releases/tag/1.149.1",
     "source_key": "rss",
@@ -3220,6 +3769,26 @@
     "discussion_url": "",
     "also_in": [],
     "summary": "https://code.visualstudio.com/updates/v1_149"
+  },
+  {
+    "title": "Why Your Date Formatter Will Silently Print 2026 in January 2027",
+    "url": "https://dev.to/johnnylemonny/why-your-date-formatter-will-silently-print-2026-in-january-2027-2dem",
+    "source_key": "devto",
+    "source": "dev.to",
+    "category": "tutorial",
+    "created_at": "2026-12-08T16:30:00Z",
+    "score": 33,
+    "comments": 39,
+    "tags": [
+      "programming",
+      "debugging",
+      "java",
+      "webdev"
+    ],
+    "author": "𝗝𝗼𝗵𝗻",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "From January 1 to January 3, 2027, uppercase YYYY tokens in Java, Swift, and Unicode LDML formatters will quietly output 2026. Here is how to catch and fix it before code freeze."
   },
   {
     "title": "BeeEngine & BeeLadybug now speak English, got a new look, and are looking for contributors 🐝🐞",
@@ -3293,7 +3862,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-08T14:10:15Z",
-    "score": 3113,
+    "score": 3227,
     "comments": 0,
     "tags": [],
     "author": "QwenLM",
@@ -3308,7 +3877,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-08T13:18:55Z",
-    "score": 345,
+    "score": 347,
     "comments": 112,
     "tags": [],
     "author": "LaurensBER",
@@ -3378,7 +3947,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-08T11:59:52Z",
-    "score": 741,
+    "score": 757,
     "comments": 0,
     "tags": [
       "hugginface",
@@ -3400,7 +3969,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-08T11:49:20Z",
-    "score": 3135,
+    "score": 3309,
     "comments": 0,
     "tags": [
       "apple",
@@ -3464,7 +4033,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-08T11:07:44Z",
-    "score": 1222,
+    "score": 1507,
     "comments": 0,
     "tags": [
       "ai",
@@ -3494,7 +4063,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-08T10:52:45Z",
-    "score": 4517,
+    "score": 4559,
     "comments": 0,
     "tags": [
       "algorithmic-trading",
@@ -3546,7 +4115,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-08T08:20:41Z",
-    "score": 694,
+    "score": 1068,
     "comments": 0,
     "tags": [
       "academic-writing",
@@ -3565,14 +4134,29 @@
     "summary": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill."
   },
   {
+    "title": "Steer your coding agent from Chrome DevTools with agent context comments",
+    "url": "https://developer.chrome.com/blog/devtools-agents-context-comments?hl=en",
+    "source_key": "rss",
+    "source": "Chrome for Developers",
+    "category": "noticia",
+    "created_at": "2026-12-08T08:00:00Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [],
+    "author": "",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Comment on elements and network requests in Chrome DevTools, send your feedback to your coding agent, and track when the task is resolved without leaving the browser."
+  },
+  {
     "title": "Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)",
     "url": "https://dev.to/maame-codes/be-honest-how-much-of-your-code-did-ai-write-in-2026-i-asked-a-room-full-of-developers-first-58n1",
     "source_key": "devto",
     "source": "dev.to",
     "category": "carreira",
     "created_at": "2026-12-08T06:24:53Z",
-    "score": 185,
-    "comments": 279,
+    "score": 191,
+    "comments": 302,
     "tags": [
       "discuss",
       "ai",
@@ -3714,8 +4298,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-07T20:52:40Z",
-    "score": 52,
-    "comments": 18,
+    "score": 53,
+    "comments": 19,
     "tags": [
       "testing",
       "opensource",
