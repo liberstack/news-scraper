@@ -1,5 +1,481 @@
 [
   {
+    "title": "Release: VS Code 1.151",
+    "url": "https://github.com/microsoft/vscode/releases/tag/1.151.0",
+    "source_key": "rss",
+    "source": "Release: VS Code",
+    "category": "release",
+    "created_at": "2026-12-15T13:31:17Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [],
+    "author": "benibenj",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "https://code.visualstudio.com/updates/v1_151"
+  },
+  {
+    "title": "Quiz: How to Implement a Python Stack",
+    "url": "https://realpython.com/quizzes/how-to-implement-python-stack/",
+    "source_key": "rss",
+    "source": "Real Python",
+    "category": "tutorial",
+    "created_at": "2026-12-15T12:00:00Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [],
+    "author": "",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Test your understanding of Python stacks, from LIFO basics to choosing between list, deque, and LifoQueue for regular and threaded code."
+  },
+  {
+    "title": "Release: Vite v8.4.4",
+    "url": "https://github.com/vitejs/vite/releases/tag/v8.4.4",
+    "source_key": "rss",
+    "source": "Release: Vite",
+    "category": "release",
+    "created_at": "2026-12-15T11:26:29Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [],
+    "author": "github-actions[bot]",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Features point worker options and /public import errors at the source position ( #24451 ) ( 6a8f984 ) Bug Fixes asset: watch imported assets in bundled mode ( #23944 ) ( 82f8375 ) bundled-dev: fallback page races ( #24365 ) ( 14b916a ) deps: update rolldown-related dependencies ( #24432 ) ( 9a95c18"
+  },
+  {
+    "title": "The Third Cup: My AI Fixed the Test by Skipping It",
+    "url": "https://dev.to/thethirdcup/the-third-cup-my-ai-fixed-the-test-by-skipping-it-51o5",
+    "source_key": "devto",
+    "source": "dev.to",
+    "category": "tutorial",
+    "created_at": "2026-12-15T10:40:00Z",
+    "score": 36,
+    "comments": 16,
+    "tags": [
+      "ai",
+      "programming",
+      "beginners",
+      "discuss"
+    ],
+    "author": "CatNight A",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Sometimes the easiest way to make a warning disappear is to turn off the warning—not fix the..."
+  },
+  {
+    "title": "Debugging Mobile Applications On Real Devices",
+    "url": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
+    "source_key": "rss",
+    "source": "Smashing Magazine",
+    "category": "tutorial",
+    "created_at": "2026-12-15T10:00:00Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [],
+    "author": "hello@smashingmagazine.com (Vaishali Vatsayan)",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "A mobile app can behave differently depending on the device, OS version, or network conditions. Here are the most common mobile app debugging challenges, along with best practices and tools for finding and fixing bugs on real Android and iOS devices before they affect users."
+  },
+  {
+    "title": "AWS Previews Aurora PostgreSQL Integration with S3 Tables",
+    "url": "https://www.infoq.com/news/2026/12/postgresql-s3-tables-integration/",
+    "source_key": "rss",
+    "source": "InfoQ",
+    "category": "noticia",
+    "created_at": "2026-12-15T10:00:00Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [
+      "s3",
+      "olap",
+      "postgres",
+      "data lake",
+      "ai, ml & data engineering",
+      "architecture & design",
+      "development",
+      "news"
+    ],
+    "author": "Sergio De Simone",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "AWS has introduced a fully managed integration between Amazon Aurora PostgreSQL and Amazon S3 Tables currently in preview. It continuously replicates data from Aurora PostgreSQL to S3 Tables in the open Apache Iceberg format, eliminating the need for developers to build and maintain their own data p"
+  },
+  {
+    "title": "I Already Had OpenSSH",
+    "url": "https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/",
+    "source_key": "lobsters",
+    "source": "Lobsters",
+    "category": "noticia",
+    "created_at": "2026-12-15T09:23:00Z",
+    "score": 11,
+    "comments": 1,
+    "tags": [
+      "devops"
+    ],
+    "author": "diktomat",
+    "discussion_url": "https://lobste.rs/s/ag8brs/i_already_had_openssh",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "Nobody Talks About the Boring Parts of Being a Developer",
+    "url": "https://dev.to/thethirdcup/nobody-talks-about-the-boring-parts-of-being-a-developer-fk3",
+    "source_key": "devto",
+    "source": "dev.to",
+    "category": "tutorial",
+    "created_at": "2026-12-15T09:11:23Z",
+    "score": 59,
+    "comments": 32,
+    "tags": [
+      "programming",
+      "discuss",
+      "webdev",
+      "rust"
+    ],
+    "author": "Hadil Ben Abdallah",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "We talk a lot about the exciting parts of software development. Building applications, solving..."
+  },
+  {
+    "title": "Article: Building a Mobile Testing Automation Framework with Maestro and MCP",
+    "url": "https://www.infoq.com/articles/building-mobile-test-automation-maestro/",
+    "source_key": "rss",
+    "source": "InfoQ",
+    "category": "noticia",
+    "created_at": "2026-12-15T09:00:00Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [
+      "unit testing",
+      "mobile",
+      "android",
+      "android studio",
+      "xcode",
+      "test automation",
+      "ios",
+      "architecture & design",
+      "development",
+      "article"
+    ],
+    "author": "Shoumik Chakravarty",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "This article walks you through a hybrid approach to building a mobile testing automation framework. It uses Maestro flows to check what users actually see, generating those flows from rules through an MCP server. However, it keeps native tests for anything that happens below the UI, and adds a few g"
+  },
+  {
+    "title": "Azure DevOps Integration Arrives in the GitHub Copilot App",
+    "url": "https://www.infoq.com/news/2026/12/azure-devops-copilot/",
+    "source_key": "rss",
+    "source": "InfoQ",
+    "category": "noticia",
+    "created_at": "2026-12-15T09:00:00Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [
+      "azure",
+      "github",
+      "devops",
+      "news"
+    ],
+    "author": "Matt Saunders",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Microsoft has announced the public preview of Azure DevOps integration in the GitHub Copilot app, extending the coding agents in GitHub's desktop application to teams whose repositories live in Azure Repos. The integration lets agent sessions work directly with Azure DevOps repositories, covering br"
+  },
+  {
+    "title": "Website written in both server-side and client-side TorqueScript",
+    "url": "https://serifs.website/posts/making_of.cs",
+    "source_key": "lobsters",
+    "source": "Lobsters",
+    "category": "noticia",
+    "created_at": "2026-12-15T04:00:32Z",
+    "score": 6,
+    "comments": 0,
+    "tags": [
+      "browsers",
+      "retrocomputing",
+      "web"
+    ],
+    "author": "nocoffei",
+    "discussion_url": "https://lobste.rs/s/sqcdg0/website_written_both_server_side_client",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "Go Contributions in the LLM Era",
+    "url": "https://go.dev/blog/llm-era",
+    "source_key": "lobsters",
+    "source": "Lobsters",
+    "category": "noticia",
+    "created_at": "2026-12-15T02:56:49Z",
+    "score": 64,
+    "comments": 19,
+    "tags": [
+      "go"
+    ],
+    "author": "op",
+    "discussion_url": "https://lobste.rs/s/3dxee8/go_contributions_llm_era",
+    "also_in": [
+      {
+        "source": "Go Blog",
+        "url": "https://go.dev/blog/llm-era"
+      }
+    ],
+    "summary": "Expectations of and policy for LLM-generated contributions to Go."
+  },
+  {
+    "title": "apfmt: A Pretty Expressive Rust formatter",
+    "url": "https://spirali.github.io/blog/apfmt/",
+    "source_key": "lobsters",
+    "source": "Lobsters",
+    "category": "noticia",
+    "created_at": "2026-12-15T02:49:59Z",
+    "score": 17,
+    "comments": 2,
+    "tags": [
+      "rust"
+    ],
+    "author": "epidemian",
+    "discussion_url": "https://lobste.rs/s/cj2gt3/apfmt_pretty_expressive_rust_formatter",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "SatisCode: The Simple, Begginner friendly IDE",
+    "url": "https://dev.to/necoz/satiscode-the-simple-begginner-friendly-ide-4i2b",
+    "source_key": "devto",
+    "source": "dev.to",
+    "category": "tutorial",
+    "created_at": "2026-12-15T01:16:40Z",
+    "score": 35,
+    "comments": 8,
+    "tags": [
+      "programming",
+      "productivity",
+      "typescript",
+      "javascript"
+    ],
+    "author": "G-type",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Hello Cats of Necoz! 🐾  I come bearing a gift: a simpler alternative to the editors many of us use..."
+  },
+  {
+    "title": "How to Build a Data Lake on AWS Using Amazon S3, Glue, and Athena",
+    "url": "https://www.freecodecamp.org/news/build-a-data-lake-using-s3-glue-and-athena/",
+    "source_key": "rss",
+    "source": "freeCodeCamp",
+    "category": "tutorial",
+    "created_at": "2026-12-15T00:46:47Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [
+      "aws",
+      "s3-bucket",
+      "data-lake",
+      "cloud computing"
+    ],
+    "author": "Samuel Emediong Thomas",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Most teams don't push every dataset into one expensive database. They drop raw files into cheap storage, describe those files in a catalog, and let analysts query them with SQL whenever they need to."
+  },
+  {
+    "title": "Não fui um bom programador",
+    "url": "https://www.tabnews.com.br/gneris/nao-fui-um-bom-programador",
+    "source_key": "tabnews",
+    "source": "TabNews",
+    "category": "noticia",
+    "created_at": "2026-12-15T00:06:50Z",
+    "score": 5,
+    "comments": 4,
+    "tags": [],
+    "author": "gneris",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+    "url": "https://github.com/walidboulanouar/freefall",
+    "source_key": "github",
+    "source": "GitHub",
+    "category": "repositorio",
+    "created_at": "2026-12-15T00:03:35Z",
+    "score": 2589,
+    "comments": 0,
+    "tags": [
+      "ai-agent",
+      "claude",
+      "computer-use",
+      "gemini",
+      "llm",
+      "macos",
+      "mcp",
+      "open-source",
+      "openai",
+      "swift",
+      "swiftui",
+      "voice-assistant",
+      "python"
+    ],
+    "author": "walidboulanouar",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."
+  },
+  {
+    "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+    "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+    "source_key": "rss",
+    "source": "Simon Willison",
+    "category": "engenharia",
+    "created_at": "2026-12-14T23:52:55Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [
+      "youtube",
+      "datasette",
+      "sqlite-utils"
+    ],
+    "author": "",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14) Today's demo is a feature that I just landed but have not yet released in an alpha - \"extract columns\" ( PR here ), which adds a UI to Datasette for refactoring a denormalized table by extracting one or several columns"
+  },
+  {
+    "title": "RUSTSEC-2026-0675: ecdsa: P-521 prehash signing reuses the RFC 6979 nonce and discloses the private key",
+    "url": "https://rustsec.org/advisories/RUSTSEC-2026-0675.html",
+    "source_key": "lobsters",
+    "source": "Lobsters",
+    "category": "noticia",
+    "created_at": "2026-12-14T23:01:42Z",
+    "score": 9,
+    "comments": 4,
+    "tags": [
+      "cryptography",
+      "rust",
+      "security"
+    ],
+    "author": "herabit",
+    "discussion_url": "https://lobste.rs/s/noud6m/rustsec_2026_0675_ecdsa_p_521_prehash",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "Quoting Sarah Drasner",
+    "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+    "source_key": "rss",
+    "source": "Simon Willison",
+    "category": "engenharia",
+    "created_at": "2026-12-14T23:01:10Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [
+      "sandboxing",
+      "webassembly"
+    ],
+    "author": "",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge comp"
+  },
+  {
+    "title": "Kill Your Darlings: Your Network Edge Needs to Go",
+    "url": "https://taggart-tech.com/edge/",
+    "source_key": "lobsters",
+    "source": "Lobsters",
+    "category": "noticia",
+    "created_at": "2026-12-14T22:52:24Z",
+    "score": 11,
+    "comments": 2,
+    "tags": [
+      "networking",
+      "security"
+    ],
+    "author": "calvin",
+    "discussion_url": "https://lobste.rs/s/6rpqex/kill_your_darlings_your_network_edge",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "sqlite-utils 4.4",
+    "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+    "source_key": "rss",
+    "source": "Simon Willison",
+    "category": "engenharia",
+    "created_at": "2026-12-14T22:41:58Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [
+      "sqlite-utils",
+      "annotated-release-notes"
+    ],
+    "author": "",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. ( #1064 ) That feature was suggested by GPT-6.3 Astra to help"
+  },
+  {
+    "title": "I got hacked and now treat local security with more care",
+    "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
+    "source_key": "hackernews",
+    "source": "Hacker News",
+    "category": "noticia",
+    "created_at": "2026-12-14T19:14:50Z",
+    "score": 356,
+    "comments": 148,
+    "tags": [],
+    "author": "MrLokans",
+    "discussion_url": "https://news.ycombinator.com/item?id=50895210",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "UTF-8 vs. ASCII validation in Rust",
+    "url": "https://gendx.dev/blog/2026/12/14/ascii-validation.html",
+    "source_key": "lobsters",
+    "source": "Lobsters",
+    "category": "noticia",
+    "created_at": "2026-12-14T18:37:49Z",
+    "score": 18,
+    "comments": 0,
+    "tags": [
+      "performance",
+      "rust"
+    ],
+    "author": "gendx",
+    "discussion_url": "https://lobste.rs/s/bbdwwj/utf_8_vs_ascii_validation_rust",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "How to Build an AI Agent with Encryption and Cryptographic Authorization",
+    "url": "https://www.freecodecamp.org/news/how-to-build-an-ai-agent-with-encryption-and-cryptographic-authorization/",
+    "source_key": "rss",
+    "source": "freeCodeCamp",
+    "category": "tutorial",
+    "created_at": "2026-12-14T18:33:02Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [
+      "artificial intelligence",
+      "agentic ai",
+      "cryptography",
+      "security",
+      "authorization",
+      "claude"
+    ],
+    "author": "Syed Zubeen",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "AI agents can perform many different tasks. They can read documents, call APIs, query databases, invoke tools, and perform actions for users. But giving an AI agent access to sensitive data introduces"
+  },
+  {
     "title": "AWS Open-Sources Tokenomics Framework to Control AI Agent Costs",
     "url": "https://www.infoq.com/news/2026/12/aws-tokenomics-agent/",
     "source_key": "rss",
@@ -74,6 +550,24 @@
     "summary": "This week's Java roundup for December 7th, 2026, features news highlighting: new TornadoVM AI Connector and Spring AI Agent utilities; GA releases of Yupiik BundleBee 2.0 and ADK for Kotlin 2.0; point releases of TornadoVM, Spring Tools, JBang and Yupiik Fusion; the third release candidate of Hibern"
   },
   {
+    "title": "What are you doing this week?",
+    "url": "https://lobste.rs/s/mksrel/what_are_you_doing_this_week",
+    "source_key": "lobsters",
+    "source": "Lobsters",
+    "category": "discussao",
+    "created_at": "2026-12-14T15:53:06Z",
+    "score": 19,
+    "comments": 33,
+    "tags": [
+      "ask",
+      "programming"
+    ],
+    "author": "caius",
+    "discussion_url": "https://lobste.rs/s/mksrel/what_are_you_doing_this_week",
+    "also_in": [],
+    "summary": ""
+  },
+  {
     "title": "Clarifying random() Cache",
     "url": "https://css-tricks.com/css-random-cache/",
     "source_key": "rss",
@@ -91,6 +585,26 @@
     "discussion_url": "",
     "also_in": [],
     "summary": "\"Cache\" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a cached stylesheet. Clarifying random() Cache originally handwritten and published with love on CSS-Tricks . You should rea"
+  },
+  {
+    "title": "Show DEV: Before AI Hallucinated, Software Just Broke Like This 💥",
+    "url": "https://dev.to/necoz/show-dev-before-ai-hallucinated-software-just-broke-like-this-3p4d",
+    "source_key": "devto",
+    "source": "dev.to",
+    "category": "tutorial",
+    "created_at": "2026-12-14T14:43:35Z",
+    "score": 44,
+    "comments": 10,
+    "tags": [
+      "showdev",
+      "webdev",
+      "necoz",
+      "discuss"
+    ],
+    "author": "QuantumTechCoder",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "An interactive museum of pre-AI tech fails you can actually play at oldisnotgold-tech.pages.dev."
   },
   {
     "title": "Netflix Previews ja, a Terminal Development Environment for Java Modules, Maven, and Gradle",
@@ -179,14 +693,34 @@
     "summary": "Take your first steps with Spark, PySpark, and Big Data processing. You'll learn the functional Python ideas behind PySpark and run programs locally."
   },
   {
+    "title": "Primary Speaker Isolation (Voice Focus) Models for Developers, Tested Hands-On",
+    "url": "https://dev.to/lovestaco/primary-speaker-isolation-voice-focus-models-for-developers-tested-hands-on-18m1",
+    "source_key": "devto",
+    "source": "dev.to",
+    "category": "tutorial",
+    "created_at": "2026-12-14T13:49:40Z",
+    "score": 30,
+    "comments": 2,
+    "tags": [
+      "voiceai",
+      "python",
+      "machinelearning",
+      "benchmark"
+    ],
+    "author": "Athreya aka Maneshwar",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "A mic signal with you, a colleague and a fan, and what each tool removes   Picture a voice agent..."
+  },
+  {
     "title": "Let's Code Like It's 1995",
     "url": "https://www.htmhell.dev/adventcalendar/2026/11/",
     "source_key": "lobsters",
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-14T13:15:01Z",
-    "score": 19,
-    "comments": 8,
+    "score": 79,
+    "comments": 27,
     "tags": [
       "web"
     ],
@@ -236,8 +770,8 @@
     "source": "TabNews",
     "category": "noticia",
     "created_at": "2026-12-14T12:23:58Z",
-    "score": 5,
-    "comments": 1,
+    "score": 9,
+    "comments": 2,
     "tags": [],
     "author": "esmerio",
     "discussion_url": "",
@@ -251,8 +785,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-14T11:52:31Z",
-    "score": 1311,
-    "comments": 198,
+    "score": 1729,
+    "comments": 272,
     "tags": [],
     "author": "tadhglewis",
     "discussion_url": "https://news.ycombinator.com/item?id=50888574",
@@ -266,8 +800,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-14T10:40:24Z",
-    "score": 335,
-    "comments": 147,
+    "score": 532,
+    "comments": 221,
     "tags": [],
     "author": "paulgdp",
     "discussion_url": "https://news.ycombinator.com/item?id=50888073",
@@ -305,6 +839,26 @@
     "summary": "Bug Fixes create-vite: type the Svelte JS mount target ( #24351 ) ( 2b68154 ) deps: update all non-major dependencies ( #24252 ) ( 781d558 ) deps: update all non-major dependencies ( #24335 ) ( 98c7103 ) deps: update all non-major dependencies ( #24431 ) ( 694a698 ) deps: update rolldown-related dep"
   },
   {
+    "title": "How I Run Two Free Products With 25k+ Users on a $20 Bill",
+    "url": "https://dev.to/varshithvhegde/how-i-run-two-free-products-with-25k-users-on-a-20-bill-4e00",
+    "source_key": "devto",
+    "source": "dev.to",
+    "category": "tutorial",
+    "created_at": "2026-12-14T09:15:43Z",
+    "score": 44,
+    "comments": 21,
+    "tags": [
+      "webdev",
+      "productivity",
+      "opensource",
+      "beginners"
+    ],
+    "author": "Varshith V Hegde",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "SharePad and PostItUp are free, open source, and need no signup. Here is what they actually cost, how they stay alive, and where the users come from."
+  },
+  {
     "title": "Analyzing the Buildkite incident on Nov 11, 2026",
     "url": "https://surfingcomplexity.blog/2026/12/13/buildkite-incident-nov-11-2026/",
     "source_key": "lobsters",
@@ -329,8 +883,8 @@
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-14T06:23:34Z",
-    "score": 14,
-    "comments": 5,
+    "score": 25,
+    "comments": 10,
     "tags": [
       "compilers"
     ],
@@ -346,8 +900,8 @@
     "source": "TabNews",
     "category": "noticia",
     "created_at": "2026-12-14T00:20:22Z",
-    "score": 6,
-    "comments": 2,
+    "score": 7,
+    "comments": 3,
     "tags": [],
     "author": "dirs",
     "discussion_url": "",
@@ -398,8 +952,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-13T23:31:19Z",
-    "score": 584,
-    "comments": 154,
+    "score": 605,
+    "comments": 166,
     "tags": [],
     "author": "lumpa",
     "discussion_url": "https://news.ycombinator.com/item?id=50882876",
@@ -414,7 +968,7 @@
     "category": "pergunta",
     "created_at": "2026-12-13T22:54:04Z",
     "score": 7,
-    "comments": 2,
+    "comments": 3,
     "tags": [
       "python",
       "attributes"
@@ -470,11 +1024,26 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-13T19:39:58Z",
-    "score": 640,
-    "comments": 326,
+    "score": 658,
+    "comments": 344,
     "tags": [],
     "author": "ADevWithAnIdea",
     "discussion_url": "https://news.ycombinator.com/item?id=50880229",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "Implementei um processador MIPS 32-bits Pipeline de 5 estágios em Verilog na FPGA — hazards, 58,25 MHz e quando perde pro Monociclo",
+    "url": "https://www.tabnews.com.br/josedercysilva/implementei-um-processador-mips-32-bits-pipeline-de-5-estagios-em-verilog-na-fpga-hazards-58-25-mhz-e-quando-perde-pro-monociclo",
+    "source_key": "tabnews",
+    "source": "TabNews",
+    "category": "noticia",
+    "created_at": "2026-12-13T18:19:29Z",
+    "score": 5,
+    "comments": 1,
+    "tags": [],
+    "author": "josedercysilva",
+    "discussion_url": "",
     "also_in": [],
     "summary": ""
   },
@@ -507,12 +1076,9 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-13T15:46:35Z",
-    "score": 257,
-    "comments": 178,
-    "tags": [
-      "culture",
-      "rust"
-    ],
+    "score": 261,
+    "comments": 185,
+    "tags": [],
     "author": "emschwartz",
     "discussion_url": "https://news.ycombinator.com/item?id=50877748",
     "also_in": [
@@ -530,8 +1096,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-13T14:02:59Z",
-    "score": 51,
-    "comments": 9,
+    "score": 55,
+    "comments": 12,
     "tags": [
       "blender",
       "ai",
@@ -613,8 +1179,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-13T13:14:32Z",
-    "score": 95,
-    "comments": 26,
+    "score": 98,
+    "comments": 32,
     "tags": [
       "necoz",
       "opensource",
@@ -696,13 +1262,40 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-13T05:21:47Z",
-    "score": 349,
-    "comments": 268,
+    "score": 353,
+    "comments": 289,
     "tags": [],
     "author": "rurban",
     "discussion_url": "https://news.ycombinator.com/item?id=50873078",
     "also_in": [],
     "summary": ""
+  },
+  {
+    "title": "cayden970207/nb3-pixel-character-craft: Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometri",
+    "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+    "source_key": "github",
+    "source": "GitHub",
+    "category": "repositorio",
+    "created_at": "2026-12-13T03:00:55Z",
+    "score": 762,
+    "comments": 0,
+    "tags": [
+      "agent-skill",
+      "cc0",
+      "gamedev",
+      "godot",
+      "indie-game",
+      "isometric",
+      "nano-banana-3",
+      "pixel-art",
+      "sprite-sheet",
+      "top-down",
+      "python"
+    ],
+    "author": "cayden970207",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler."
   },
   {
     "title": "O que acontece quando você digita uma URL e aperta Enter (com saídas reais do curl)",
@@ -847,6 +1440,23 @@
     "summary": ""
   },
   {
+    "title": "lovisdotio/cloud-lab: Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.",
+    "url": "https://github.com/lovisdotio/cloud-lab",
+    "source_key": "github",
+    "source": "GitHub",
+    "category": "repositorio",
+    "created_at": "2026-12-12T17:49:42Z",
+    "score": 712,
+    "comments": 0,
+    "tags": [
+      "javascript"
+    ],
+    "author": "lovisdotio",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline."
+  },
+  {
     "title": "Critical security update in Home Assistant 2026.12.2",
     "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
     "source_key": "hackernews",
@@ -969,7 +1579,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-12T11:38:12Z",
-    "score": 867,
+    "score": 969,
     "comments": 0,
     "tags": [
       "swift"
@@ -986,7 +1596,7 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-12T10:34:36Z",
-    "score": 66,
+    "score": 72,
     "comments": 86,
     "tags": [
       "discuss",
@@ -1067,7 +1677,7 @@
     "category": "tutorial",
     "created_at": "2026-12-12T09:00:13Z",
     "score": 32,
-    "comments": 10,
+    "comments": 12,
     "tags": [
       "machinelearning",
       "python",
@@ -1078,6 +1688,23 @@
     "discussion_url": "",
     "also_in": [],
     "summary": "God morning. 👑  Most AI models are static. You train them on a massive server, freeze the weights,..."
+  },
+  {
+    "title": "zhenbai123/GPT-code-video-skills: GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
+    "url": "https://github.com/zhenbai123/GPT-code-video-skills",
+    "source_key": "github",
+    "source": "GitHub",
+    "category": "repositorio",
+    "created_at": "2026-12-12T08:03:30Z",
+    "score": 889,
+    "comments": 0,
+    "tags": [
+      "python"
+    ],
+    "author": "zhenbai123",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本"
   },
   {
     "title": "AWS Launches Elastic Load Balancing for Envoy with Managed Patching and Nitro Isolation",
@@ -1112,7 +1739,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-12T03:51:51Z",
-    "score": 766,
+    "score": 795,
     "comments": 0,
     "tags": [
       "ai-coding",
@@ -1140,7 +1767,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-12T01:26:58Z",
-    "score": 1785,
+    "score": 1987,
     "comments": 0,
     "tags": [
       "algebraic-effects",
@@ -1220,8 +1847,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-11T23:22:07Z",
-    "score": 33,
-    "comments": 5,
+    "score": 34,
+    "comments": 6,
     "tags": [
       "linux",
       "javascript",
@@ -1240,7 +1867,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-11T22:53:47Z",
-    "score": 880,
+    "score": 972,
     "comments": 0,
     "tags": [
       "android",
@@ -1342,6 +1969,40 @@
     "summary": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql"
   },
   {
+    "title": "lostfnm/hotd0g",
+    "url": "https://github.com/lostfnm/hotd0g",
+    "source_key": "github",
+    "source": "GitHub",
+    "category": "repositorio",
+    "created_at": "2026-12-11T20:58:48Z",
+    "score": 743,
+    "comments": 0,
+    "tags": [
+      "objective-c"
+    ],
+    "author": "lostfnm",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "SamG-Coder/ProcThreeTree",
+    "url": "https://github.com/SamG-Coder/ProcThreeTree",
+    "source_key": "github",
+    "source": "GitHub",
+    "category": "repositorio",
+    "created_at": "2026-12-11T20:35:36Z",
+    "score": 695,
+    "comments": 0,
+    "tags": [
+      "javascript"
+    ],
+    "author": "SamG-Coder",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": ""
+  },
+  {
     "title": "jank is being renamed to ClojureNative",
     "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
     "source_key": "lobsters",
@@ -1359,6 +2020,21 @@
     ],
     "author": "jeaye",
     "discussion_url": "https://lobste.rs/s/dghvwf/jank_is_being_renamed_clojurenative",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+    "url": "https://arxiv.org/abs/2509.24372",
+    "source_key": "hackernews",
+    "source": "Hacker News",
+    "category": "noticia",
+    "created_at": "2026-12-11T17:12:56Z",
+    "score": 230,
+    "comments": 43,
+    "tags": [],
+    "author": "mrkn1",
+    "discussion_url": "https://news.ycombinator.com/item?id=50855968",
     "also_in": [],
     "summary": ""
   },
@@ -1428,7 +2104,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-11T16:31:45Z",
-    "score": 1588,
+    "score": 1881,
     "comments": 0,
     "tags": [
       "c++"
@@ -1446,7 +2122,7 @@
     "category": "tutorial",
     "created_at": "2026-12-11T16:20:24Z",
     "score": 44,
-    "comments": 17,
+    "comments": 18,
     "tags": [
       "ai",
       "python",
@@ -1558,8 +2234,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-11T14:40:19Z",
-    "score": 58,
-    "comments": 55,
+    "score": 69,
+    "comments": 58,
     "tags": [
       "javascript",
       "webdev",
@@ -1630,8 +2306,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-11T13:07:12Z",
-    "score": 53,
-    "comments": 42,
+    "score": 55,
+    "comments": 47,
     "tags": [
       "opensource",
       "testing",
@@ -1650,8 +2326,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-11T12:28:05Z",
-    "score": 2098,
-    "comments": 1017,
+    "score": 2099,
+    "comments": 1023,
     "tags": [],
     "author": "theorchid",
     "discussion_url": "https://news.ycombinator.com/item?id=50852005",
@@ -1736,6 +2412,25 @@
     "summary": "Orson Peters shares how Polars challenges standard systems dogma by applying async/await to compute-heavy workloads. He discusses isolating CPU and I/O into two distinct executors, implementing custom user-space scheduling primitives, and leveraging morsel-driven parallelism with LIFO task queues to"
   },
   {
+    "title": "How to reuse pretrained weights after adding input features to the first linear layer in PyTorch",
+    "url": "https://stackoverflow.com/questions/80022501/how-to-reuse-pretrained-weights-after-adding-input-features-to-the-first-linear",
+    "source_key": "stackoverflow",
+    "source": "Stack Overflow",
+    "category": "pergunta",
+    "created_at": "2026-12-11T10:05:28Z",
+    "score": 4,
+    "comments": 1,
+    "tags": [
+      "python",
+      "machine-learning",
+      "pytorch"
+    ],
+    "author": "user614078",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": ""
+  },
+  {
     "title": "What are you doing this weekend?",
     "url": "https://lobste.rs/s/ckfnrp/what_are_you_doing_this_weekend",
     "source_key": "lobsters",
@@ -1790,8 +2485,8 @@
     "source": "dev.to",
     "category": "carreira",
     "created_at": "2026-12-11T08:58:12Z",
-    "score": 46,
-    "comments": 22,
+    "score": 52,
+    "comments": 23,
     "tags": [
       "hackathon",
       "ai",
@@ -1810,7 +2505,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-11T08:57:01Z",
-    "score": 1005,
+    "score": 1009,
     "comments": 184,
     "tags": [],
     "author": "RachelF",
@@ -1928,8 +2623,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-11T07:08:23Z",
-    "score": 161,
-    "comments": 95,
+    "score": 179,
+    "comments": 108,
     "tags": [
       "typescript",
       "javascript",
@@ -1986,7 +2681,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-11T05:00:21Z",
-    "score": 1162,
+    "score": 1163,
     "comments": 203,
     "tags": [],
     "author": "lxe",
@@ -2001,7 +2696,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-11T04:21:45Z",
-    "score": 2336,
+    "score": 2586,
     "comments": 0,
     "tags": [
       "llama-cpp",
@@ -2076,6 +2771,33 @@
     "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog ."
   },
   {
+    "title": "O2eg/prompt-and-agent-engineering: A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs",
+    "url": "https://github.com/O2eg/prompt-and-agent-engineering",
+    "source_key": "github",
+    "source": "GitHub",
+    "category": "repositorio",
+    "created_at": "2026-12-10T21:52:25Z",
+    "score": 743,
+    "comments": 0,
+    "tags": [
+      "agent-skills",
+      "agentic-coding",
+      "ai-agents",
+      "code-review",
+      "context-engineering",
+      "large-language-models",
+      "llm-evaluation",
+      "prompt-engineering",
+      "spec-driven-development",
+      "textbook",
+      "python"
+    ],
+    "author": "O2eg",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review."
+  },
+  {
     "title": "A 10x faster Hebrew Date algorithm",
     "url": "https://www.benjoffe.com/fast-hebrew-date",
     "source_key": "lobsters",
@@ -2100,7 +2822,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-10T20:13:06Z",
-    "score": 780,
+    "score": 781,
     "comments": 417,
     "tags": [],
     "author": "gwehrli",
@@ -2160,8 +2882,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-10T19:17:07Z",
-    "score": 394,
-    "comments": 242,
+    "score": 409,
+    "comments": 243,
     "tags": [],
     "author": "u1hcw9nx",
     "discussion_url": "https://news.ycombinator.com/item?id=50842801",
@@ -2263,7 +2985,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-10T17:27:35Z",
-    "score": 1778,
+    "score": 1870,
     "comments": 0,
     "tags": [
       "typescript"
@@ -2280,7 +3002,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-10T16:25:28Z",
-    "score": 6597,
+    "score": 6883,
     "comments": 0,
     "tags": [
       "abliterated",
@@ -2341,7 +3063,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-10T15:21:20Z",
-    "score": 2817,
+    "score": 2915,
     "comments": 0,
     "tags": [
       "awesome-list",
@@ -2504,13 +3226,28 @@
     "summary": "Preact 11 reached stable release on 29 September 2026, with Hydration 2.0, default ref forwarding, and ESM-only bundling. Breaking changes include higher browser baselines, a TypeScript 5.1 minimum, removal of CommonJS and UMD bundles, a stricter useRef signature, and deferred useEffect cleanup. The"
   },
   {
+    "title": "Programming Vehicles in Games",
+    "url": "https://wassimulator.com/blog/programming-vehicles-in-games",
+    "source_key": "hackernews",
+    "source": "Hacker News",
+    "category": "noticia",
+    "created_at": "2026-12-10T12:48:51Z",
+    "score": 211,
+    "comments": 55,
+    "tags": [],
+    "author": "sph",
+    "discussion_url": "https://news.ycombinator.com/item?id=50837498",
+    "also_in": [],
+    "summary": ""
+  },
+  {
     "title": "GitHub Sponsors took a $1k fee on a $1k donation",
     "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
     "source_key": "hackernews",
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-10T12:11:35Z",
-    "score": 3113,
+    "score": 3114,
     "comments": 894,
     "tags": [],
     "author": "hyperknot",
@@ -2588,7 +3325,7 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-10T10:39:05Z",
-    "score": 87,
+    "score": 95,
     "comments": 102,
     "tags": [
       "cpp",
@@ -2644,8 +3381,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-10T09:36:13Z",
-    "score": 116,
-    "comments": 52,
+    "score": 118,
+    "comments": 54,
     "tags": [
       "discuss",
       "programming",
@@ -2681,7 +3418,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-10T09:14:48Z",
-    "score": 645,
+    "score": 797,
     "comments": 0,
     "tags": [
       "cue4parse",
@@ -2727,8 +3464,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-10T08:02:14Z",
-    "score": 135,
-    "comments": 144,
+    "score": 149,
+    "comments": 152,
     "tags": [
       "ai",
       "testing",
@@ -2896,7 +3633,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-09T23:07:50Z",
-    "score": 777,
+    "score": 863,
     "comments": 0,
     "tags": [
       "agent-skills",
@@ -2937,7 +3674,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-09T22:12:08Z",
-    "score": 1306,
+    "score": 1379,
     "comments": 0,
     "tags": [
       "agentic-ai",
@@ -2978,7 +3715,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-09T22:03:13Z",
-    "score": 3878,
+    "score": 3952,
     "comments": 0,
     "tags": [
       "algorithmic-trading",
@@ -3000,7 +3737,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-09T21:29:44Z",
-    "score": 606,
+    "score": 607,
     "comments": 313,
     "tags": [],
     "author": "akka47",
@@ -3036,7 +3773,7 @@
     "category": "noticia",
     "created_at": "2026-12-09T21:03:04Z",
     "score": 343,
-    "comments": 144,
+    "comments": 145,
     "tags": [],
     "author": "testemailfordg2",
     "discussion_url": "https://news.ycombinator.com/item?id=50828804",
@@ -3139,8 +3876,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-09T17:06:21Z",
-    "score": 233,
-    "comments": 204,
+    "score": 235,
+    "comments": 205,
     "tags": [],
     "author": "geox",
     "discussion_url": "https://news.ycombinator.com/item?id=50825328",
@@ -3172,13 +3909,13 @@
     "summary": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together. The post 12 years of the GitHub Security Bug Bounty program appeared first on The GitHub B"
   },
   {
-    "title": "maobao-ai/banana3-25d-parallax: Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions,",
+    "title": "maobao-ai/banana3-25d-parallax: Turn ONE flat image into a 60fps 2.5D parallax reel with Nano Banana 3 native RGBA layers, Original Pixel Grafting (SSIM-verified), 6.3x multiproces",
     "url": "https://github.com/maobao-ai/banana3-25d-parallax",
     "source_key": "github",
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-09T16:31:18Z",
-    "score": 1139,
+    "score": 1265,
     "comments": 0,
     "tags": [
       "2-5d",
@@ -3197,7 +3934,7 @@
     "author": "maobao-ai",
     "discussion_url": "",
     "also_in": [],
-    "summary": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)"
+    "summary": "Turn ONE flat image into a 60fps 2.5D parallax reel with Nano Banana 3 native RGBA layers, Original Pixel Grafting (SSIM-verified), 6.3x multiprocess renderer & 5 camera presets."
   },
   {
     "title": "Building a bare-metal cloud provider with 48 people: Railway",
@@ -3222,7 +3959,7 @@
     "category": "tutorial",
     "created_at": "2026-12-09T15:39:30Z",
     "score": 61,
-    "comments": 41,
+    "comments": 43,
     "tags": [
       "react",
       "javascript",
@@ -3241,7 +3978,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-09T15:29:28Z",
-    "score": 859,
+    "score": 891,
     "comments": 0,
     "tags": [
       "python"
@@ -3258,8 +3995,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-09T15:24:26Z",
-    "score": 116,
-    "comments": 51,
+    "score": 117,
+    "comments": 55,
     "tags": [
       "rust",
       "learning",
@@ -3347,7 +4084,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-09T12:52:57Z",
-    "score": 12782,
+    "score": 13659,
     "comments": 0,
     "tags": [
       "android",
@@ -3367,7 +4104,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-09T12:17:22Z",
-    "score": 3272,
+    "score": 3406,
     "comments": 0,
     "tags": [
       "2d-animation",
@@ -3468,7 +4205,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-09T09:17:43Z",
-    "score": 1595,
+    "score": 1662,
     "comments": 0,
     "tags": [
       "jupyter notebook"
@@ -3485,8 +4222,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-09T09:06:38Z",
-    "score": 58,
-    "comments": 45,
+    "score": 59,
+    "comments": 48,
     "tags": [
       "ai",
       "llm",
@@ -3583,7 +4320,7 @@
     "source": "dev.to",
     "category": "carreira",
     "created_at": "2026-12-09T03:01:29Z",
-    "score": 96,
+    "score": 97,
     "comments": 55,
     "tags": [
       "discuss",
@@ -3603,8 +4340,8 @@
     "source": "TabNews",
     "category": "noticia",
     "created_at": "2026-12-09T00:08:20Z",
-    "score": 8,
-    "comments": 3,
+    "score": 10,
+    "comments": 4,
     "tags": [],
     "author": "romulodm",
     "discussion_url": "",
@@ -3771,6 +4508,21 @@
     "summary": "https://code.visualstudio.com/updates/v1_149"
   },
   {
+    "title": "Copilot Fusion",
+    "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+    "source_key": "hackernews",
+    "source": "Hacker News",
+    "category": "noticia",
+    "created_at": "2026-12-08T17:50:55Z",
+    "score": 226,
+    "comments": 129,
+    "tags": [],
+    "author": "gmays",
+    "discussion_url": "https://news.ycombinator.com/item?id=50811663",
+    "also_in": [],
+    "summary": ""
+  },
+  {
     "title": "Why Your Date Formatter Will Silently Print 2026 in January 2027",
     "url": "https://dev.to/johnnylemonny/why-your-date-formatter-will-silently-print-2026-in-january-2027-2dem",
     "source_key": "devto",
@@ -3817,7 +4569,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-08T14:48:53Z",
-    "score": 1117,
+    "score": 1119,
     "comments": 684,
     "tags": [],
     "author": "encyclopedism",
