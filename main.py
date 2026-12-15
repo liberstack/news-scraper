@@ -1,9 +1,9 @@
 """DevNews: coleta notícias de programação e carreira dev, filtra e exporta.
 
 Uso:
-    python main.py                      # gera data/news.{md,csv,xlsx,json}
+    python main.py                      # gera data/news.{md,json}
     python main.py --accumulate         # mantém o histórico no JSON
-    python main.py --format xlsx
+    python main.py --format md
     python main.py --sources hackernews,github
     python main.py --categories release,projeto
 
@@ -12,7 +12,6 @@ Saída: 0 ok | 1 config inválida ou nada coletado | 2 nada passou nos filtros |
 """
 
 import argparse
-import csv
 import html
 import json
 import os
@@ -22,7 +21,7 @@ import time
 from collections import Counter
 from contextlib import contextmanager
 from dataclasses import dataclass, field
-from datetime import date, datetime, timedelta, timezone
+from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from html import unescape
 from pathlib import Path
@@ -31,10 +30,6 @@ from xml.etree.ElementTree import ParseError
 
 import requests
 from defusedxml import ElementTree as ET
-from openpyxl import Workbook
-from openpyxl.cell.cell import ILLEGAL_CHARACTERS_RE
-from openpyxl.styles import Font
-from openpyxl.utils import get_column_letter
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 
@@ -222,6 +217,8 @@ class FetchContext:
         self.delay = float(config.get("request_delay_seconds", 1))
         self.days = max(1, int(config.get("max_age_days") or 7))
         self.errors: list[str] = []
+        self.failures: list[dict] = []  # {label, url, error}: alimenta o rodapé do Markdown
+        self.last_url = ""
         self._last = 0.0
 
     def cutoff(self) -> datetime:
@@ -233,6 +230,7 @@ class FetchContext:
             time.sleep(wait)
         kwargs.setdefault("timeout", TIMEOUT)
         headers = {**HEADERS, **kwargs.pop("headers", {})}
+        self.last_url = url
         try:
             response = self.session.request(method, url, headers=headers, **kwargs)
         finally:
@@ -256,15 +254,21 @@ class FetchContext:
     def json(self, url: str, **kwargs):
         return self.parse_json(self.request("GET", url, **kwargs))
 
+    def fail(self, label: str, error: Exception, url: str = "") -> str:
+        """Registra uma falha (texto para o log e dados para o rodapé do Markdown)."""
+        detail = f"{type(error).__name__}: {error}"
+        self.errors.append(f"{label}: {detail}")
+        self.failures.append({"label": label, "url": url, "error": detail})
+        return f"{label}: {detail}"
+
     def attempt(self, label: str, func, *args, **kwargs):
         """Executa uma requisição (+ parse). Falha isolada não derruba o resto da fonte."""
+        self.last_url = ""
         try:
             return func(*args, **kwargs)
         except (requests.RequestException, ValueError, KeyError, TypeError,
                 AttributeError, ParseError) as error:
-            message = f"{label}: {type(error).__name__}: {error}"
-            print(f"  Falha em {message}")
-            self.errors.append(message)
+            print(f"  Falha em {self.fail(label, error, self.last_url)}")
             return None
 
 
@@ -272,12 +276,13 @@ class FetchContext:
 class FetchReport:
     items: list = field(default_factory=list)
     errors: list = field(default_factory=list)
+    failures: list = field(default_factory=list)
     per_source: dict = field(default_factory=dict)
 
 
 def split_tags(value) -> list:
     if isinstance(value, str):
-        return value.split(",")
+        return [tag.strip() for tag in value.split(",")]
     return list(value or [])
 
 
@@ -656,9 +661,7 @@ def fetch_all_news(config: dict, session: requests.Session | None = None) -> Fet
             try:
                 results = fetcher(ctx, cfg)
             except Exception as error:  # limite de orquestração: uma fonte nunca derruba as outras
-                message = f"{source_name}: {type(error).__name__}: {error}"
-                print(f"  Falha inesperada em {message}")
-                ctx.errors.append(message)
+                print(f"  Falha inesperada em {ctx.fail(source_name, error)}")
                 results = []
             report.items.extend(results)
             report.per_source[source_name] = len(results)
@@ -668,6 +671,7 @@ def fetch_all_news(config: dict, session: requests.Session | None = None) -> Fet
             session.close()
 
     report.errors = ctx.errors
+    report.failures = ctx.failures
     return report
 
 
@@ -706,16 +710,21 @@ def apply_limits(candidates: list[dict], config: dict, sources_cfg: dict) -> lis
 
     for item in ordered:
         source_cfg = sources_cfg.get(item.get("source_key"), {})
-        cap = source_cfg.get("max_per_source", default_cap) if isinstance(source_cfg, dict) else default_cap
+        if not isinstance(source_cfg, dict):
+            source_cfg = {}
+        cap = source_cfg.get("max_per_source", default_cap)
+        # Fontes com ignore_author_limit (ex.: releases, cujo "autor" é um bot) não entram na conta.
+        by_author_limit = bool(max_author) and not source_cfg.get("ignore_author_limit", False)
         author = (item.get("author") or "").lower()
         source = item.get("source", "")
 
-        if max_author and author and by_author.get(author, 0) >= int(max_author):
+        if by_author_limit and author and by_author.get(author, 0) >= int(max_author):
             continue
         if cap and by_source.get(source, 0) >= int(cap):
             continue
 
-        by_author[author] = by_author.get(author, 0) + 1
+        if by_author_limit and author:
+            by_author[author] = by_author.get(author, 0) + 1
         by_source[source] = by_source.get(source, 0) + 1
         kept.append(item)
     return kept
@@ -737,7 +746,7 @@ def filter_news(items: list[dict], config: dict) -> list[dict]:
 
     candidates = []
     for item in items:
-        if not item.get("title"):
+        if not item.get("title") or not item.get("url"):
             continue
 
         source_cfg = sources_cfg.get(item.get("source_key"), {})
@@ -752,7 +761,9 @@ def filter_news(items: list[dict], config: dict) -> list[dict]:
             continue
 
         created = item.get("created_at", "")
-        if cutoff and created and created < cutoff:
+        if not created:  # sem data não há como aplicar o corte de idade nem podar o acervo
+            continue
+        if cutoff and created < cutoff:
             continue
 
         text = searchable_text(item, search_in) if (exclude or include) else ""
@@ -778,72 +789,8 @@ def filter_news(items: list[dict], config: dict) -> list[dict]:
 
 
 # ==========================================================================
-# Exportação: Markdown, CSV, Excel e JSON
+# Exportação: Markdown e JSON
 # ==========================================================================
-
-CSV_FIELDS = ["title", "source", "category", "score", "comments", "created_at",
-              "author", "url", "discussion_url", "also_in", "tags"]
-FORMULA_PREFIXES = ("=", "+", "-", "@", "\t", "\r")
-
-
-def csv_safe(value):
-    """Neutraliza injeção de fórmula (Excel/Sheets) em texto vindo de terceiros."""
-    if isinstance(value, str) and value.startswith(FORMULA_PREFIXES):
-        return "'" + value
-    return value
-
-
-def flat_row(item: dict) -> dict:
-    """Item em formato de planilha: listas viram texto."""
-    row = {key: item.get(key, "") for key in CSV_FIELDS}
-    row["tags"] = ";".join(item.get("tags", []))
-    row["also_in"] = " | ".join(
-        f"{a.get('source', '')}: {a.get('url', '')}" for a in item.get("also_in", []))
-    return row
-
-
-def export_xlsx(items: list[dict], path: Path) -> None:
-    """Planilha Excel com cabeçalho fixo, filtro e links clicáveis."""
-    book = Workbook()
-    sheet = book.active
-    sheet.title = "Noticias"
-    sheet.append(CSV_FIELDS)
-    for cell in sheet[1]:
-        cell.font = Font(bold=True)
-
-    for number, item in enumerate(items, start=2):
-        for column, (key, value) in enumerate(flat_row(item).items(), start=1):
-            if isinstance(value, str):
-                value = ILLEGAL_CHARACTERS_RE.sub("", value)[:32767]
-            cell = sheet.cell(row=number, column=column, value=value)
-            if isinstance(value, str):
-                cell.data_type = "s"  # texto de terceiros nunca vira fórmula
-                if key in ("url", "discussion_url") and value.startswith("http") and len(value) <= 2000:
-                    cell.hyperlink = value
-                    cell.style = "Hyperlink"
-
-    widths = [70, 22, 14, 8, 10, 22, 20, 60, 45, 30, 40]
-    for index, width in enumerate(widths, start=1):
-        sheet.column_dimensions[get_column_letter(index)].width = width
-    sheet.freeze_panes = "A2"
-    sheet.auto_filter.ref = sheet.dimensions
-
-    path.parent.mkdir(parents=True, exist_ok=True)
-    tmp = path.with_name(path.name + ".tmp")
-    try:
-        book.save(tmp)
-        os.replace(tmp, path)
-    finally:
-        tmp.unlink(missing_ok=True)
-
-
-def export_csv(items: list[dict], path: Path) -> None:
-    with atomic_open(path, newline="", encoding="utf-8-sig") as file:
-        writer = csv.DictWriter(file, fieldnames=CSV_FIELDS)
-        writer.writeheader()
-        for item in items:
-            writer.writerow({key: csv_safe(value) for key, value in flat_row(item).items()})
-
 
 def md_text(value: str) -> str:
     """Escapa o que quebra texto de link em Markdown."""
@@ -883,41 +830,58 @@ def _item_lines(index: int, item: dict) -> str:
     return out + f"    {line}\n\n"
 
 
-def export_markdown(items: list[dict], path: Path, group_by_category: bool = True) -> None:
-    """Digest legível, agrupado por categoria (notícias, releases, projetos, tutoriais, carreira...)."""
+def _failure_lines(failures: list[dict]) -> str:
+    """Rodapé com as fontes/feeds que falharam na coleta, com o link de cada um."""
+    out = f"\n---\n\n## Fontes com falha ({len(failures)})\n\n"
+    for failure in failures:
+        label = md_text(failure.get("label") or "?")
+        url = failure.get("url") or ""
+        error = md_text(failure.get("error") or "")
+        if len(error) > 160:
+            error = error[:157] + "..."
+        target = f"[{label}]({md_url(url)})" if url else label
+        out += f"- {target}: {error}\n"
+    return out
+
+
+def export_markdown(items: list[dict], path: Path, group_by_category: bool = True,
+                    failures: list[dict] | None = None) -> None:
+    """Digest legível, agrupado por categoria, com rodapé das fontes que falharam."""
     with atomic_open(path, encoding="utf-8", newline="\n") as file:
-        file.write(f"# DevNews — {date.today().isoformat()}\n\n")
+        file.write(f"# DevNews — {datetime.now(timezone.utc).date().isoformat()}\n\n")
+
         if not items:
             file.write("Nenhuma notícia encontrada.\n")
-            return
+        else:
+            sources = sorted({item.get("source", "") for item in items})
+            file.write(f"{len(items)} itens · {len(sources)} fontes: {', '.join(sources)}\n\n")
 
-        sources = sorted({item.get("source", "") for item in items})
-        file.write(f"{len(items)} itens · {len(sources)} fontes: {', '.join(sources)}\n\n")
+            if not group_by_category:
+                for index, item in enumerate(items, start=1):
+                    file.write(_item_lines(index, item))
+            else:
+                groups = {}
+                for item in items:
+                    groups.setdefault(item.get("category") or "noticia", []).append(item)
+                ordered = [c for c in CATEGORY_LABELS if c in groups] + sorted(
+                    c for c in groups if c not in CATEGORY_LABELS)
 
-        if not group_by_category:
-            for index, item in enumerate(items, start=1):
-                file.write(_item_lines(index, item))
-            return
+                index = 1
+                for category in ordered:
+                    label = CATEGORY_LABELS.get(category, category.capitalize())
+                    file.write(f"## {label} ({len(groups[category])})\n\n")
+                    for item in groups[category]:
+                        file.write(_item_lines(index, item))
+                        index += 1
 
-        groups = {}
-        for item in items:
-            groups.setdefault(item.get("category") or "noticia", []).append(item)
-        ordered = [c for c in CATEGORY_LABELS if c in groups] + sorted(
-            c for c in groups if c not in CATEGORY_LABELS)
-
-        index = 1
-        for category in ordered:
-            label = CATEGORY_LABELS.get(category, category.capitalize())
-            file.write(f"## {label} ({len(groups[category])})\n\n")
-            for item in groups[category]:
-                file.write(_item_lines(index, item))
-                index += 1
+        if failures:
+            file.write(_failure_lines(failures))
 
 
 def export_json(items: list[dict], path: Path, accumulate: bool = False,
                 max_age_days: int | None = None) -> int:
     """Grava JSON de forma atômica. Com accumulate=True mescla com o arquivo existente,
-    deduplicando pela mesma chave do scraper. max_age_days poda itens velhos do acervo."""
+    deduplicando pela mesma chave do scraper. max_age_days poda itens velhos (e sem data) do acervo."""
     merged = {item_key(item): item for item in items}
 
     if accumulate and path.exists():
@@ -944,7 +908,7 @@ def export_json(items: list[dict], path: Path, accumulate: bool = False,
     result = list(merged.values())
     if max_age_days:
         limit = (datetime.now(timezone.utc) - timedelta(days=int(max_age_days))).strftime("%Y-%m-%dT%H:%M:%SZ")
-        result = [i for i in result if not i.get("created_at") or i["created_at"] >= limit]
+        result = [i for i in result if i.get("created_at") and i["created_at"] >= limit]
 
     result.sort(key=lambda i: i.get("created_at", ""), reverse=True)
     with atomic_open(path, encoding="utf-8") as file:
@@ -957,7 +921,7 @@ def export_json(items: list[dict], path: Path, accumulate: bool = False,
 # ==========================================================================
 
 BASE_DIR = Path(__file__).resolve().parent
-KNOWN_EXTS = {".md", ".csv", ".json", ".xlsx"}
+KNOWN_EXTS = {".md", ".json"}
 KNOWN_KEYS = {
     "keywords", "exclude_keywords", "search_in", "max_age_days", "sort_by", "max_items",
     "max_per_source", "max_per_author", "blocked_authors", "categories",
@@ -977,16 +941,54 @@ def load_config(path: str) -> dict:
         return json.load(file)
 
 
+COMMON_SOURCE_KEYS = {"enabled", "min_score", "filter_keywords", "category",
+                      "max_per_source", "ignore_author_limit"}
+SOURCE_KEYS = {
+    "hackernews": {"feeds"},
+    "devto": {"tags", "per_page"},
+    "tabnews": {"strategies", "pages", "per_page"},
+    "lobsters": {"feeds", "pages"},
+    "github": {"per_page", "queries"},
+    "stackoverflow": {"site", "sort", "pagesize", "tags"},
+    "rss": {"per_feed_limit", "feeds"},
+}
+FEED_KEYS = {  # fontes cujos feeds são objetos (no Lobsters, são só nomes)
+    "hackernews": {"tag", "category", "pages"},
+    "rss": {"name", "url", "category", "prefix_title"},
+}
+SEARCH_FIELDS = {"title", "tags", "summary"}
+
+
 def validate_config(config: dict) -> None:
     if not isinstance(config, dict) or not isinstance(config.get("sources"), dict):
         raise ValueError("config.json precisa ser um objeto com a chave 'sources'.")
     for key in sorted(set(config) - KNOWN_KEYS):
         print(f"Aviso: chave desconhecida no config: {key}")
-    for name in config["sources"]:
-        if name not in FETCHERS:
-            print(f"Aviso: fonte sem implementação: {name}")
+
+    max_age = config.get("max_age_days")
+    if isinstance(max_age, bool) or not isinstance(max_age, int) or max_age < 1:
+        raise ValueError("max_age_days deve ser um número inteiro maior que zero.")
     if config.get("sort_by", "date") not in ("date", "score"):
         raise ValueError("sort_by deve ser 'date' ou 'score'.")
+    for name in sorted(set(config.get("search_in", [])) - SEARCH_FIELDS):
+        print(f"Aviso: campo desconhecido em search_in: {name}")
+
+    for name, cfg in config["sources"].items():
+        if name not in FETCHERS:
+            print(f"Aviso: fonte sem implementação: {name}")
+            continue
+        if not isinstance(cfg, dict):
+            continue
+        for key in sorted(set(cfg) - COMMON_SOURCE_KEYS - SOURCE_KEYS.get(name, set())):
+            print(f"Aviso: chave desconhecida em sources.{name}: {key}")
+        if name in FEED_KEYS:
+            for feed in cfg.get("feeds") or []:
+                if not isinstance(feed, dict):
+                    raise ValueError(f"sources.{name}.feeds: cada feed deve ser um objeto.")
+                for key in sorted(set(feed) - FEED_KEYS[name]):
+                    print(f"Aviso: chave desconhecida em sources.{name}.feeds: {key}")
+                if name == "rss" and not (feed.get("name") and feed.get("url")):
+                    raise ValueError("sources.rss.feeds: todo feed precisa de 'name' e 'url'.")
 
 
 def output_path(base: str, ext: str) -> Path:
@@ -1025,7 +1027,7 @@ def main() -> int:
         description="Coleta notícias de programação e carreira dev em várias fontes e exporta."
     )
     parser.add_argument("--config", default=str(BASE_DIR / "config.json"), help="Caminho do arquivo JSON de configuração.")
-    parser.add_argument("--format", choices=["all", "md", "csv", "xlsx", "json"], default="all",
+    parser.add_argument("--format", choices=["all", "md", "json"], default="all",
                         help="Formato de saída. Padrão: all.")
     parser.add_argument("--output", default=str(BASE_DIR / "data" / "news"),
                         help="Nome-base dos arquivos gerados. Padrão: data/news.")
@@ -1063,18 +1065,9 @@ def main() -> int:
     try:
         if args.format in ("all", "md"):
             path = output_path(args.output, ".md")
-            export_markdown(filtered, path, config.get("markdown_group_by_category", True))
+            export_markdown(filtered, path, config.get("markdown_group_by_category", True),
+                            report.failures)
             print(f"Markdown salvo em: {path.resolve()}")
-
-        if args.format in ("all", "csv"):
-            path = output_path(args.output, ".csv")
-            export_csv(filtered, path)
-            print(f"CSV salvo em: {path.resolve()}")
-
-        if args.format in ("all", "xlsx"):
-            path = output_path(args.output, ".xlsx")
-            export_xlsx(filtered, path)
-            print(f"Excel salvo em: {path.resolve()}")
 
         if args.format in ("all", "json"):
             path = output_path(args.output, ".json")
@@ -1083,7 +1076,7 @@ def main() -> int:
             print(f"JSON salvo em: {path.resolve()} ({total} itens no arquivo)")
     except (OSError, RuntimeError) as error:
         print(f"Erro ao gravar: {error}")
-        print("Se o arquivo estiver aberto no Excel ou editor, feche e rode de novo.")
+        print("Se o arquivo estiver aberto em um editor, feche e rode de novo.")
         return EXIT_WRITE_ERROR
 
     if report.errors:

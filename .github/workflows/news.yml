@@ -30,7 +30,10 @@ jobs:
       - run: pip install -r requirements.txt
 
       - name: Testes
-        run: pytest -q
+        if: github.event_name != 'schedule'   # no cron só coleta; testes rodam no push e no botão
+        run: |
+          pip install pytest
+          pytest -q
 
       - name: Coletar notícias
         run: python main.py --accumulate
