@@ -1,5 +1,254 @@
 [
   {
+    "title": "T+973 by p01",
+    "url": "http://www.p01.org/T%2B973/",
+    "source_key": "lobsters",
+    "source": "Lobsters",
+    "category": "noticia",
+    "created_at": "2026-12-15T18:09:15Z",
+    "score": 5,
+    "comments": 1,
+    "tags": [
+      "graphics",
+      "javascript",
+      "web"
+    ],
+    "author": "HugoDaniel",
+    "discussion_url": "https://lobste.rs/s/dm2el7/t_973_by_p01",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "Isolating, observing and controlling AI agents",
+    "url": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4",
+    "source_key": "rss",
+    "source": "Netflix TechBlog",
+    "category": "engenharia",
+    "created_at": "2026-12-15T18:05:53Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [
+      "agent-sandbox"
+    ],
+    "author": "Netflix Technology Blog",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "How Netflix sandboxed agents without slowing developers down Alex Burnos , Ian Haken , Josh Leder , Justice Cassel , Scott Behrens At Netflix we embrace AI agents for tasks ranging from internal productivity to member-facing workflows. Our infrastructure trusts developers. When agents act on a devel"
+  },
+  {
+    "title": "How Netflix Sees Inside GenAI Requests",
+    "url": "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4",
+    "source_key": "rss",
+    "source": "Netflix TechBlog",
+    "category": "engenharia",
+    "created_at": "2026-12-15T18:05:43Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [
+      "distributed-systems",
+      "artificial-intelligence",
+      "observability",
+      "data-analysis",
+      "genai"
+    ],
+    "author": "Netflix Technology Blog",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "By Dharamendra Kumar , Luis Pollo and David Leen . Introduction At Netflix, understanding a GenAI interaction requires more than its latency or status code. Engineers need to inspect what an application sent to a model or tool and what came back. Our centralized gateways provide a common place to ob"
+  },
+  {
+    "title": "One dev, a new language, three months: the story of Exact",
+    "url": "https://newsletter.pragmaticengineer.com/p/exact-deepdive",
+    "source_key": "rss",
+    "source": "The Pragmatic Engineer",
+    "category": "carreira",
+    "created_at": "2026-12-15T17:37:25Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [],
+    "author": "Gergely Orosz",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "The creator of Expo built a new “AI-native” language and framework to address issues with React Native. A near-impossible project only last year, it has been pulled off (almost) solo in just 3 months."
+  },
+  {
+    "title": "building a query system",
+    "url": "https://bal-e.org/speed/krabby/2026/building-a-query-system/",
+    "source_key": "lobsters",
+    "source": "Lobsters",
+    "category": "noticia",
+    "created_at": "2026-12-15T17:05:19Z",
+    "score": 14,
+    "comments": 0,
+    "tags": [
+      "compilers",
+      "rust"
+    ],
+    "author": "mrnossiom",
+    "discussion_url": "https://lobste.rs/s/yoxodf/building_query_system",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+    "source_key": "rss",
+    "source": "GitHub Blog",
+    "category": "noticia",
+    "created_at": "2026-12-15T16:00:00Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [
+      "ai & ml",
+      "github copilot",
+      "sustainability"
+    ],
+    "author": "Paull Young",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog ."
+  },
+  {
+    "title": "Ask HN: How do I stop getting dumber",
+    "url": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
+    "source_key": "rss",
+    "source": "Simon Willison",
+    "category": "engenharia",
+    "created_at": "2026-12-15T15:58:40Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [
+      "joel-spolsky",
+      "brad-fitzpatrick",
+      "ai",
+      "hacker-news",
+      "careers"
+    ],
+    "author": "",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "My comment on Ask HN: How do I stop getting dumber — Hacker News. Stay curious. One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more). In an interview in the \"Coders at Work\" book he said (paraphrasing)"
+  },
+  {
+    "title": "Go Contributions in the LLM Era",
+    "url": "https://go.dev/blog/llm-era",
+    "source_key": "hackernews",
+    "source": "Hacker News",
+    "category": "noticia",
+    "created_at": "2026-12-15T14:53:47Z",
+    "score": 178,
+    "comments": 39,
+    "tags": [
+      "go"
+    ],
+    "author": "technics256",
+    "discussion_url": "https://news.ycombinator.com/item?id=50905666",
+    "also_in": [
+      {
+        "source": "Lobsters",
+        "url": "https://lobste.rs/s/3dxee8/go_contributions_llm_era"
+      },
+      {
+        "source": "Go Blog",
+        "url": "https://go.dev/blog/llm-era"
+      }
+    ],
+    "summary": "Expectations of and policy for LLM-generated contributions to Go."
+  },
+  {
+    "title": "frame-sizing",
+    "url": "https://css-tricks.com/almanac/properties/f/frame-sizing/",
+    "source_key": "rss",
+    "source": "CSS-Tricks",
+    "category": "tutorial",
+    "created_at": "2026-12-15T14:50:05Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [],
+    "author": "Daniel Schwarz",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "The frame-sizing CSS property makes the horizontal or vertical size of an <iframe< that of its embedded document. frame-sizing originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well."
+  },
+  {
+    "title": "Fragments: December 15",
+    "url": "https://martinfowler.com/fragments/2026-12-15.html",
+    "source_key": "rss",
+    "source": "Martin Fowler",
+    "category": "engenharia",
+    "created_at": "2026-12-15T14:29:00Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [],
+    "author": "Martin Fowler",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Last week, we held another Thoughtworks Future of Software Development Retreat event, this time in Rishikesh, India. I was particularly happy to attend an event like this in India, since I haven’t heard enough Indian perspectives on the rise of agentic engineering . India is a major center of enterp"
+  },
+  {
+    "title": "Better Software Conference 2026",
+    "url": "https://bettersoftwareconference.com",
+    "source_key": "lobsters",
+    "source": "Lobsters",
+    "category": "noticia",
+    "created_at": "2026-12-15T14:28:57Z",
+    "score": 5,
+    "comments": 3,
+    "tags": [
+      "event",
+      "programming"
+    ],
+    "author": "makishimu",
+    "discussion_url": "https://lobste.rs/s/0cbxbg/better_software_conference_2026",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "Sentiment Analysis: First Steps With Python's NLTK Library",
+    "url": "https://realpython.com/python-nltk-sentiment-analysis/",
+    "source_key": "rss",
+    "source": "Real Python",
+    "category": "tutorial",
+    "created_at": "2026-12-15T14:00:00Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [],
+    "author": "",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Learn how to use Python's NLTK for sentiment analysis. You'll process and analyze text, then classify it with built-in and custom classifiers."
+  },
+  {
+    "title": "OrderedDict vs dict in Python: The Right Tool for the Job",
+    "url": "https://realpython.com/python-ordereddict/",
+    "source_key": "rss",
+    "source": "Real Python",
+    "category": "tutorial",
+    "created_at": "2026-12-15T14:00:00Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [],
+    "author": "",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Learn what Python's OrderedDict is, how it differs from a regular dict, and when its order-aware features still make it the right tool."
+  },
+  {
+    "title": "The k-Nearest Neighbors (kNN) Algorithm in Python",
+    "url": "https://realpython.com/knn-python/",
+    "source_key": "rss",
+    "source": "Real Python",
+    "category": "tutorial",
+    "created_at": "2026-12-15T14:00:00Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [],
+    "author": "",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Learn the k-Nearest Neighbors (kNN) algorithm in Python: implement kNN from scratch, tune its hyperparameters, and improve performance with bagging."
+  },
+  {
     "title": "Release: VS Code 1.151",
     "url": "https://github.com/microsoft/vscode/releases/tag/1.151.0",
     "source_key": "rss",
@@ -51,8 +300,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-15T10:40:00Z",
-    "score": 36,
-    "comments": 16,
+    "score": 56,
+    "comments": 48,
     "tags": [
       "ai",
       "programming",
@@ -110,8 +359,8 @@
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-15T09:23:00Z",
-    "score": 11,
-    "comments": 1,
+    "score": 23,
+    "comments": 2,
     "tags": [
       "devops"
     ],
@@ -127,8 +376,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-15T09:11:23Z",
-    "score": 59,
-    "comments": 32,
+    "score": 75,
+    "comments": 49,
     "tags": [
       "programming",
       "discuss",
@@ -187,13 +436,32 @@
     "summary": "Microsoft has announced the public preview of Azure DevOps integration in the GitHub Copilot app, extending the coding agents in GitHub's desktop application to teams whose repositories live in Azure Repos. The integration lets agent sessions work directly with Azure DevOps repositories, covering br"
   },
   {
+    "title": "Trouble using lambdify with sympy diff to graph gradient with quiver",
+    "url": "https://stackoverflow.com/questions/80023107/trouble-using-lambdify-with-sympy-diff-to-graph-gradient-with-quiver",
+    "source_key": "stackoverflow",
+    "source": "Stack Overflow",
+    "category": "pergunta",
+    "created_at": "2026-12-15T04:35:24Z",
+    "score": 3,
+    "comments": 2,
+    "tags": [
+      "python",
+      "matplotlib",
+      "sympy"
+    ],
+    "author": "MermaidGoat",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": ""
+  },
+  {
     "title": "Website written in both server-side and client-side TorqueScript",
     "url": "https://serifs.website/posts/making_of.cs",
     "source_key": "lobsters",
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-15T04:00:32Z",
-    "score": 6,
+    "score": 9,
     "comments": 0,
     "tags": [
       "browsers",
@@ -206,36 +474,14 @@
     "summary": ""
   },
   {
-    "title": "Go Contributions in the LLM Era",
-    "url": "https://go.dev/blog/llm-era",
-    "source_key": "lobsters",
-    "source": "Lobsters",
-    "category": "noticia",
-    "created_at": "2026-12-15T02:56:49Z",
-    "score": 64,
-    "comments": 19,
-    "tags": [
-      "go"
-    ],
-    "author": "op",
-    "discussion_url": "https://lobste.rs/s/3dxee8/go_contributions_llm_era",
-    "also_in": [
-      {
-        "source": "Go Blog",
-        "url": "https://go.dev/blog/llm-era"
-      }
-    ],
-    "summary": "Expectations of and policy for LLM-generated contributions to Go."
-  },
-  {
     "title": "apfmt: A Pretty Expressive Rust formatter",
     "url": "https://spirali.github.io/blog/apfmt/",
     "source_key": "lobsters",
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-15T02:49:59Z",
-    "score": 17,
-    "comments": 2,
+    "score": 27,
+    "comments": 5,
     "tags": [
       "rust"
     ],
@@ -251,8 +497,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-15T01:16:40Z",
-    "score": 35,
-    "comments": 8,
+    "score": 36,
+    "comments": 11,
     "tags": [
       "programming",
       "productivity",
@@ -292,7 +538,7 @@
     "category": "noticia",
     "created_at": "2026-12-15T00:06:50Z",
     "score": 5,
-    "comments": 4,
+    "comments": 6,
     "tags": [],
     "author": "gneris",
     "discussion_url": "",
@@ -306,7 +552,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-15T00:03:35Z",
-    "score": 2589,
+    "score": 5318,
     "comments": 0,
     "tags": [
       "ai-agent",
@@ -327,6 +573,23 @@
     "discussion_url": "",
     "also_in": [],
     "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."
+  },
+  {
+    "title": "Python 3.16.0 alpha 3 is now available",
+    "url": "https://blog.python.org/2026/12/python-3160-alpha-3-is-now-available/",
+    "source_key": "rss",
+    "source": "Python Insider",
+    "category": "noticia",
+    "created_at": "2026-12-15T00:00:00Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [
+      "releases"
+    ],
+    "author": "Savannah Ostrowski",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Try Python 3.16.0 alpha 3, featuring the new ?? operator for supplying a fallback when a value is None."
   },
   {
     "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
@@ -354,8 +617,8 @@
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-14T23:01:42Z",
-    "score": 9,
-    "comments": 4,
+    "score": 11,
+    "comments": 7,
     "tags": [
       "cryptography",
       "rust",
@@ -476,6 +739,21 @@
     "summary": "AI agents can perform many different tasks. They can read documents, call APIs, query databases, invoke tools, and perform actions for users. But giving an AI agent access to sensitive data introduces"
   },
   {
+    "title": "Show HN: Grad – open-source post-training stack for developers",
+    "url": "https://github.com/gradiated/grad",
+    "source_key": "hackernews",
+    "source": "Hacker News",
+    "category": "projeto",
+    "created_at": "2026-12-14T17:25:06Z",
+    "score": 218,
+    "comments": 27,
+    "tags": [],
+    "author": "james_impliu",
+    "discussion_url": "https://news.ycombinator.com/item?id=50893397",
+    "also_in": [],
+    "summary": ""
+  },
+  {
     "title": "AWS Open-Sources Tokenomics Framework to Control AI Agent Costs",
     "url": "https://www.infoq.com/news/2026/12/aws-tokenomics-agent/",
     "source_key": "rss",
@@ -518,6 +796,38 @@
     "discussion_url": "",
     "also_in": [],
     "summary": "AI-driven attacks now move in minutes. We’ve updated our agreements, including to clarify how we power real-time defenses while keeping our customer privacy commitments intact."
+  },
+  {
+    "title": "Generic to convert all undefined values in object to null",
+    "url": "https://stackoverflow.com/questions/80023023/generic-to-convert-all-undefined-values-in-object-to-null",
+    "source_key": "stackoverflow",
+    "source": "Stack Overflow",
+    "category": "pergunta",
+    "created_at": "2026-12-14T16:55:44Z",
+    "score": 3,
+    "comments": 1,
+    "tags": [
+      "typescript"
+    ],
+    "author": "Florat",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "LLM Memory Calculator",
+    "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+    "source_key": "hackernews",
+    "source": "Hacker News",
+    "category": "noticia",
+    "created_at": "2026-12-14T16:01:18Z",
+    "score": 150,
+    "comments": 28,
+    "tags": [],
+    "author": "sonabinu",
+    "discussion_url": "https://news.ycombinator.com/item?id=50891904",
+    "also_in": [],
+    "summary": ""
   },
   {
     "title": "Java News Roundup: Yupiik BundleBee, ADK for Kotlin, Spring Tools, Azul Payara, JBang, Hibernate",
@@ -594,7 +904,7 @@
     "category": "tutorial",
     "created_at": "2026-12-14T14:43:35Z",
     "score": 44,
-    "comments": 10,
+    "comments": 12,
     "tags": [
       "showdev",
       "webdev",
@@ -713,6 +1023,21 @@
     "summary": "A mic signal with you, a colleague and a fan, and what each tool removes   Picture a voice agent..."
   },
   {
+    "title": "The tech industry is discarding fifty years of software engineering wisdom",
+    "url": "https://slissner.com/posts/has-the-tech-industry-just-gone-mad/",
+    "source_key": "hackernews",
+    "source": "Hacker News",
+    "category": "noticia",
+    "created_at": "2026-12-14T13:26:22Z",
+    "score": 180,
+    "comments": 166,
+    "tags": [],
+    "author": "slissner",
+    "discussion_url": "https://news.ycombinator.com/item?id=50889591",
+    "also_in": [],
+    "summary": ""
+  },
+  {
     "title": "Let's Code Like It's 1995",
     "url": "https://www.htmhell.dev/adventcalendar/2026/11/",
     "source_key": "lobsters",
@@ -728,6 +1053,26 @@
     "discussion_url": "https://lobste.rs/s/emrmni/let_s_code_like_it_s_1995",
     "also_in": [],
     "summary": ""
+  },
+  {
+    "title": "The Learner's Point #02: Pydantic — The Incredible Laxity of Pydantic",
+    "url": "https://dev.to/_yourbrainbuffer_/the-learners-point-02-pydantic-the-incredible-laxity-of-pydantic-3439",
+    "source_key": "devto",
+    "source": "dev.to",
+    "category": "tutorial",
+    "created_at": "2026-12-14T13:01:37Z",
+    "score": 33,
+    "comments": 7,
+    "tags": [
+      "programming",
+      "python",
+      "learning",
+      "tutorial"
+    ],
+    "author": "Prasoon  Jadon ",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "In the previous episode of our series, The Learner's Point, we talked about Pydantic on a very..."
   },
   {
     "title": "Optimizing Top-K Per Group Queries in Apache DataFusion",
@@ -770,8 +1115,8 @@
     "source": "TabNews",
     "category": "noticia",
     "created_at": "2026-12-14T12:23:58Z",
-    "score": 9,
-    "comments": 2,
+    "score": 14,
+    "comments": 6,
     "tags": [],
     "author": "esmerio",
     "discussion_url": "",
@@ -785,8 +1130,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-14T11:52:31Z",
-    "score": 1729,
-    "comments": 272,
+    "score": 1748,
+    "comments": 277,
     "tags": [],
     "author": "tadhglewis",
     "discussion_url": "https://news.ycombinator.com/item?id=50888574",
@@ -800,8 +1145,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-14T10:40:24Z",
-    "score": 532,
-    "comments": 221,
+    "score": 537,
+    "comments": 228,
     "tags": [],
     "author": "paulgdp",
     "discussion_url": "https://news.ycombinator.com/item?id=50888073",
@@ -845,8 +1190,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-14T09:15:43Z",
-    "score": 44,
-    "comments": 21,
+    "score": 50,
+    "comments": 24,
     "tags": [
       "webdev",
       "productivity",
@@ -877,6 +1222,21 @@
     "summary": ""
   },
   {
+    "title": "New to the web platform in November",
+    "url": "https://web.dev/blog/web-platform-11-2026?hl=en",
+    "source_key": "rss",
+    "source": "web.dev",
+    "category": "noticia",
+    "created_at": "2026-12-14T08:00:00Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [],
+    "author": "",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Discover some of the interesting features that have landed in stable and beta web browsers during November 2026."
+  },
+  {
     "title": "goboscript is a text-based programming language that compiles to Scratch",
     "url": "https://aspiz.uk/goboscript/docs/getting-started/basic-examples.html",
     "source_key": "lobsters",
@@ -890,6 +1250,21 @@
     ],
     "author": "aspizu",
     "discussion_url": "https://lobste.rs/s/ylj6dt/goboscript_is_text_based_programming",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+    "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+    "source_key": "hackernews",
+    "source": "Hacker News",
+    "category": "noticia",
+    "created_at": "2026-12-14T00:31:21Z",
+    "score": 329,
+    "comments": 123,
+    "tags": [],
+    "author": "cyphar",
+    "discussion_url": "https://news.ycombinator.com/item?id=50883369",
     "also_in": [],
     "summary": ""
   },
@@ -952,8 +1327,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-13T23:31:19Z",
-    "score": 605,
-    "comments": 166,
+    "score": 615,
+    "comments": 167,
     "tags": [],
     "author": "lumpa",
     "discussion_url": "https://news.ycombinator.com/item?id=50882876",
@@ -1024,8 +1399,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-13T19:39:58Z",
-    "score": 658,
-    "comments": 344,
+    "score": 662,
+    "comments": 345,
     "tags": [],
     "author": "ADevWithAnIdea",
     "discussion_url": "https://news.ycombinator.com/item?id=50880229",
@@ -1077,7 +1452,7 @@
     "category": "noticia",
     "created_at": "2026-12-13T15:46:35Z",
     "score": 261,
-    "comments": 185,
+    "comments": 187,
     "tags": [],
     "author": "emschwartz",
     "discussion_url": "https://news.ycombinator.com/item?id=50877748",
@@ -1097,7 +1472,7 @@
     "category": "tutorial",
     "created_at": "2026-12-13T14:02:59Z",
     "score": 55,
-    "comments": 12,
+    "comments": 13,
     "tags": [
       "blender",
       "ai",
@@ -1180,7 +1555,7 @@
     "category": "tutorial",
     "created_at": "2026-12-13T13:14:32Z",
     "score": 98,
-    "comments": 32,
+    "comments": 34,
     "tags": [
       "necoz",
       "opensource",
@@ -1262,11 +1637,26 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-13T05:21:47Z",
-    "score": 353,
-    "comments": 289,
+    "score": 354,
+    "comments": 292,
     "tags": [],
     "author": "rurban",
     "discussion_url": "https://news.ycombinator.com/item?id=50873078",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "RScode: A VSCode Clone in Rust",
+    "url": "https://github.com/rokartur/rscode",
+    "source_key": "hackernews",
+    "source": "Hacker News",
+    "category": "noticia",
+    "created_at": "2026-12-13T04:45:00Z",
+    "score": 186,
+    "comments": 154,
+    "tags": [],
+    "author": "AbuAssar",
+    "discussion_url": "https://news.ycombinator.com/item?id=50872936",
     "also_in": [],
     "summary": ""
   },
@@ -1277,7 +1667,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-13T03:00:55Z",
-    "score": 762,
+    "score": 808,
     "comments": 0,
     "tags": [
       "agent-skill",
@@ -1383,6 +1773,21 @@
     ],
     "author": "jkoppel",
     "discussion_url": "https://lobste.rs/s/kyod9r/microecta_lightweight_library_for",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "Debian Linux on 2020 iPad Pro with A12Z SoC",
+    "url": "https://github.com/Pauli1Go/a12z-linux",
+    "source_key": "hackernews",
+    "source": "Hacker News",
+    "category": "noticia",
+    "created_at": "2026-12-12T20:33:39Z",
+    "score": 157,
+    "comments": 57,
+    "tags": [],
+    "author": "walterbell",
+    "discussion_url": "https://news.ycombinator.com/item?id=50869295",
     "also_in": [],
     "summary": ""
   },
@@ -1579,7 +1984,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-12T11:38:12Z",
-    "score": 969,
+    "score": 984,
     "comments": 0,
     "tags": [
       "swift"
@@ -1596,7 +2001,7 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-12T10:34:36Z",
-    "score": 72,
+    "score": 73,
     "comments": 86,
     "tags": [
       "discuss",
@@ -1696,7 +2101,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-12T08:03:30Z",
-    "score": 889,
+    "score": 920,
     "comments": 0,
     "tags": [
       "python"
@@ -1739,7 +2144,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-12T03:51:51Z",
-    "score": 795,
+    "score": 799,
     "comments": 0,
     "tags": [
       "ai-coding",
@@ -1767,7 +2172,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-12T01:26:58Z",
-    "score": 1987,
+    "score": 2036,
     "comments": 0,
     "tags": [
       "algebraic-effects",
@@ -1867,7 +2272,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-11T22:53:47Z",
-    "score": 972,
+    "score": 981,
     "comments": 0,
     "tags": [
       "android",
@@ -1975,7 +2380,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-11T20:58:48Z",
-    "score": 743,
+    "score": 994,
     "comments": 0,
     "tags": [
       "objective-c"
@@ -1992,7 +2397,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-11T20:35:36Z",
-    "score": 695,
+    "score": 736,
     "comments": 0,
     "tags": [
       "javascript"
@@ -2104,7 +2509,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-11T16:31:45Z",
-    "score": 1881,
+    "score": 1935,
     "comments": 0,
     "tags": [
       "c++"
@@ -2234,8 +2639,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-11T14:40:19Z",
-    "score": 69,
-    "comments": 58,
+    "score": 76,
+    "comments": 60,
     "tags": [
       "javascript",
       "webdev",
@@ -2326,7 +2731,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-11T12:28:05Z",
-    "score": 2099,
+    "score": 2103,
     "comments": 1023,
     "tags": [],
     "author": "theorchid",
@@ -2485,7 +2890,7 @@
     "source": "dev.to",
     "category": "carreira",
     "created_at": "2026-12-11T08:58:12Z",
-    "score": 52,
+    "score": 53,
     "comments": 23,
     "tags": [
       "hackathon",
@@ -2505,8 +2910,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-11T08:57:01Z",
-    "score": 1009,
-    "comments": 184,
+    "score": 1010,
+    "comments": 185,
     "tags": [],
     "author": "RachelF",
     "discussion_url": "https://news.ycombinator.com/item?id=50850418",
@@ -2624,7 +3029,7 @@
     "category": "tutorial",
     "created_at": "2026-12-11T07:08:23Z",
     "score": 179,
-    "comments": 108,
+    "comments": 109,
     "tags": [
       "typescript",
       "javascript",
@@ -2681,7 +3086,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-11T05:00:21Z",
-    "score": 1163,
+    "score": 1164,
     "comments": 203,
     "tags": [],
     "author": "lxe",
@@ -2696,7 +3101,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-11T04:21:45Z",
-    "score": 2586,
+    "score": 2659,
     "comments": 0,
     "tags": [
       "llama-cpp",
@@ -2777,7 +3182,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-10T21:52:25Z",
-    "score": 743,
+    "score": 761,
     "comments": 0,
     "tags": [
       "agent-skills",
@@ -2822,7 +3227,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-10T20:13:06Z",
-    "score": 781,
+    "score": 782,
     "comments": 417,
     "tags": [],
     "author": "gwehrli",
@@ -2985,7 +3390,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-10T17:27:35Z",
-    "score": 1870,
+    "score": 1885,
     "comments": 0,
     "tags": [
       "typescript"
@@ -3002,7 +3407,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-10T16:25:28Z",
-    "score": 6883,
+    "score": 6970,
     "comments": 0,
     "tags": [
       "abliterated",
@@ -3063,7 +3468,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-10T15:21:20Z",
-    "score": 2915,
+    "score": 2936,
     "comments": 0,
     "tags": [
       "awesome-list",
@@ -3248,7 +3653,7 @@
     "category": "noticia",
     "created_at": "2026-12-10T12:11:35Z",
     "score": 3114,
-    "comments": 894,
+    "comments": 897,
     "tags": [],
     "author": "hyperknot",
     "discussion_url": "https://news.ycombinator.com/item?id=50837118",
@@ -3381,7 +3786,7 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-10T09:36:13Z",
-    "score": 118,
+    "score": 119,
     "comments": 54,
     "tags": [
       "discuss",
@@ -3418,7 +3823,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-10T09:14:48Z",
-    "score": 797,
+    "score": 814,
     "comments": 0,
     "tags": [
       "cue4parse",
@@ -3465,7 +3870,7 @@
     "category": "tutorial",
     "created_at": "2026-12-10T08:02:14Z",
     "score": 149,
-    "comments": 152,
+    "comments": 156,
     "tags": [
       "ai",
       "testing",
@@ -3497,6 +3902,30 @@
     "discussion_url": "",
     "also_in": [],
     "summary": "If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should not see it. Therefore I'II switch to Gaberil, a language nobody else can read, and keep the rest of th"
+  },
+  {
+    "title": "future-agi/omega: Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+    "url": "https://github.com/future-agi/omega",
+    "source_key": "github",
+    "source": "GitHub",
+    "category": "repositorio",
+    "created_at": "2026-12-10T07:24:56Z",
+    "score": 839,
+    "comments": 0,
+    "tags": [
+      "agent-framework",
+      "ai-agents",
+      "autonomous-agents",
+      "mcp",
+      "multi-agent",
+      "open-source",
+      "python",
+      "typescript"
+    ],
+    "author": "future-agi",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)"
   },
   {
     "title": "What's one thing you're figuring out this week? #02",
@@ -3633,7 +4062,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-09T23:07:50Z",
-    "score": 863,
+    "score": 871,
     "comments": 0,
     "tags": [
       "agent-skills",
@@ -3674,7 +4103,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-09T22:12:08Z",
-    "score": 1379,
+    "score": 1395,
     "comments": 0,
     "tags": [
       "agentic-ai",
@@ -3715,7 +4144,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-09T22:03:13Z",
-    "score": 3952,
+    "score": 3976,
     "comments": 0,
     "tags": [
       "algorithmic-trading",
@@ -3737,8 +4166,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-09T21:29:44Z",
-    "score": 607,
-    "comments": 313,
+    "score": 608,
+    "comments": 315,
     "tags": [],
     "author": "akka47",
     "discussion_url": "https://news.ycombinator.com/item?id=50829167",
@@ -3915,7 +4344,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-09T16:31:18Z",
-    "score": 1265,
+    "score": 1282,
     "comments": 0,
     "tags": [
       "2-5d",
@@ -3978,7 +4407,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-09T15:29:28Z",
-    "score": 891,
+    "score": 910,
     "comments": 0,
     "tags": [
       "python"
@@ -4084,7 +4513,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-09T12:52:57Z",
-    "score": 13659,
+    "score": 13873,
     "comments": 0,
     "tags": [
       "android",
@@ -4104,7 +4533,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-09T12:17:22Z",
-    "score": 3406,
+    "score": 3426,
     "comments": 0,
     "tags": [
       "2d-animation",
@@ -4181,6 +4610,21 @@
     "summary": "https://code.visualstudio.com/updates/v1_150"
   },
   {
+    "title": "Release: Deno v2.9.9",
+    "url": "https://github.com/denoland/deno/releases/tag/v2.9.9",
+    "source_key": "rss",
+    "source": "Release: Deno",
+    "category": "release",
+    "created_at": "2026-12-09T10:38:30Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [],
+    "author": "github-actions[bot]",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "2.9.9 / 2026.12.07 feat(config): add deploy.buildTimeout and deploy.runtime.memoryLimit to the schema ( #36938 ) fix(cli): list the lts channel in the deno upgrade usage ( #37051 ) fix(cli): require read permission to resolve source maps from disk ( #37274 ) fix(core): don't re-expose stripped inter"
+  },
+  {
     "title": "What is your personal infosec setup?",
     "url": "https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup",
     "source_key": "lobsters",
@@ -4205,7 +4649,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-09T09:17:43Z",
-    "score": 1662,
+    "score": 1670,
     "comments": 0,
     "tags": [
       "jupyter notebook"
@@ -4281,6 +4725,21 @@
     "summary": "This is a security release. Notable Changes ( CVE-2026-143941 ) http2: keep FileHandle alive during in-flight reads (Paolo Insogna) – High ( CVE-2026-143942 ) tls: reset authorized when renegotiating (Tim Perry) – High ( CVE-2026-143943 ) tls: handle bracketed IPv6 server identities (Paolo Insogna)"
   },
   {
+    "title": "Release: Node.js 2026-12-09, Version 24.24.0 'Krypton' (LTS), @aduh95",
+    "url": "https://github.com/nodejs/node/releases/tag/v24.24.0",
+    "source_key": "rss",
+    "source": "Release: Node.js",
+    "category": "release",
+    "created_at": "2026-12-09T08:56:39Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [],
+    "author": "aduh95",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "This is a security release. Notable Changes ( CVE-2026-143941 ) http2: keep FileHandle alive during in-flight reads (Paolo Insogna) – High ( CVE-2026-143942 ) tls: reset authorized when renegotiating (Tim Perry) – High ( CVE-2026-143943 ) tls: handle bracketed IPv6 server identities (Paolo Insogna)"
+  },
+  {
     "title": "Why does `pd.col(\"date\").max() - pd.col(\"date\")` return `NotImplemented` in `DataFrame.assign()`?",
     "url": "https://stackoverflow.com/questions/80021063/why-does-pd-coldate-max-pd-coldate-return-notimplemented-in-dat",
     "source_key": "stackoverflow",
@@ -4332,6 +4791,26 @@
     "discussion_url": "",
     "also_in": [],
     "summary": "A little look back at the people who stopped by, the stories they shared, and the seats still..."
+  },
+  {
+    "title": "Why my developer agent never runs tests, and the rules that keep it on task",
+    "url": "https://dev.to/shubham399/why-my-developer-agent-never-runs-tests-and-the-rules-that-keep-it-on-task-4odg",
+    "source_key": "devto",
+    "source": "dev.to",
+    "category": "tutorial",
+    "created_at": "2026-12-09T01:44:41Z",
+    "score": 30,
+    "comments": 141,
+    "tags": [
+      "ai",
+      "programming",
+      "agents",
+      "productivity"
+    ],
+    "author": "Shubham",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "The developer agent never runs the tests. It builds the whole ticket, checks its diff for stubs, hands the change to QA, and stops with BLOCKED after the same…"
   },
   {
     "title": "Cruzei 5.571 municípios com os critérios do PL 5870/2026 e 85 mil contratos de shows do PNCP. Como fiz e o que deu errado no caminho",
