@@ -1,12 +1,139 @@
 [
   {
+    "title": "datasette 1.0a49",
+    "url": "https://simonwillison.net/2026/Dec/16/datasette/",
+    "source_key": "rss",
+    "source": "Simon Willison",
+    "category": "engenharia",
+    "created_at": "2026-12-16T05:30:37Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [
+      "datasette",
+      "annotated-release-notes"
+    ],
+    "author": "",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key. The release also features a new API explorer"
+  },
+  {
+    "title": "I built an alternative DB ranking",
+    "url": "https://brandur.org/fragments/db-rankings",
+    "source_key": "lobsters",
+    "source": "Lobsters",
+    "category": "noticia",
+    "created_at": "2026-12-16T01:51:07Z",
+    "score": 5,
+    "comments": 0,
+    "tags": [
+      "databases",
+      "visualization"
+    ],
+    "author": "pgr0ss",
+    "discussion_url": "https://lobste.rs/s/8g76cz/i_built_alternative_db_ranking",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "We call upon Congress to protect open source and open-weight A.I.",
+    "url": "https://openintelligence.foundation/protect-open-models/",
+    "source_key": "hackernews",
+    "source": "Hacker News",
+    "category": "noticia",
+    "created_at": "2026-12-16T00:36:57Z",
+    "score": 657,
+    "comments": 240,
+    "tags": [],
+    "author": "blueSky1989",
+    "discussion_url": "https://news.ycombinator.com/item?id=50913048",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+    "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+    "source_key": "rss",
+    "source": "Simon Willison",
+    "category": "engenharia",
+    "created_at": "2026-12-15T23:54:07Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [
+      "sandboxing",
+      "datasette",
+      "fly",
+      "datasette-agent"
+    ],
+    "author": "",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January . I've been looking for ways to add sandboxed code execution to Data"
+  },
+  {
+    "title": "datasette-agent-sandbox-sprites 0.1a0",
+    "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+    "source_key": "rss",
+    "source": "Simon Willison",
+    "category": "engenharia",
+    "created_at": "2026-12-15T22:58:14Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [
+      "datasette-agent",
+      "datasette",
+      "fly",
+      "sandboxing"
+    ],
+    "author": "",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details. Tags: datasette-agent , datasette , fly , sandboxing"
+  },
+  {
+    "title": "Open Source, Inc: The World's Largest Company Doesn't Even Exist",
+    "url": "https://maevyn.codes/open-source-inc",
+    "source_key": "lobsters",
+    "source": "Lobsters",
+    "category": "noticia",
+    "created_at": "2026-12-15T21:25:31Z",
+    "score": 5,
+    "comments": 0,
+    "tags": [
+      "finance",
+      "philosophy"
+    ],
+    "author": "maevyn",
+    "discussion_url": "https://lobste.rs/s/l8tuyr/open_source_inc_world_s_largest_company",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "How Rate Limiting Works: Token Bucket, Leaky Bucket, and Sliding Window Explained",
+    "url": "https://www.freecodecamp.org/news/how-rate-limiting-works-token-bucket-leaky-bucket-and-sliding-window-explained/",
+    "source_key": "rss",
+    "source": "freeCodeCamp",
+    "category": "tutorial",
+    "created_at": "2026-12-15T19:16:43Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [
+      "rate-limiting",
+      "api"
+    ],
+    "author": "Rohit Lakhotia",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Let's say you've just launched a public API. Your traffic is steady and everything is working as you expect. Then one consumer of the API keeps calling it in a loop. Within a few minutes, it's sending"
+  },
+  {
     "title": "T+973 by p01",
     "url": "http://www.p01.org/T%2B973/",
     "source_key": "lobsters",
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-15T18:09:15Z",
-    "score": 5,
+    "score": 14,
     "comments": 1,
     "tags": [
       "graphics",
@@ -72,14 +199,32 @@
     "summary": "The creator of Expo built a new “AI-native” language and framework to address issues with React Native. A near-impossible project only last year, it has been pulled off (almost) solo in just 3 months."
   },
   {
+    "title": "building a query system: large projects",
+    "url": "https://bal-e.org/speed/krabby/2026/building-a-query-system/large-projects/",
+    "source_key": "lobsters",
+    "source": "Lobsters",
+    "category": "noticia",
+    "created_at": "2026-12-15T17:07:17Z",
+    "score": 8,
+    "comments": 1,
+    "tags": [
+      "compilers",
+      "rust"
+    ],
+    "author": "mrnossiom",
+    "discussion_url": "https://lobste.rs/s/y7jbj2/building_query_system_large_projects",
+    "also_in": [],
+    "summary": ""
+  },
+  {
     "title": "building a query system",
     "url": "https://bal-e.org/speed/krabby/2026/building-a-query-system/",
     "source_key": "lobsters",
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-15T17:05:19Z",
-    "score": 14,
-    "comments": 0,
+    "score": 25,
+    "comments": 1,
     "tags": [
       "compilers",
       "rust"
@@ -130,14 +275,29 @@
     "summary": "My comment on Ask HN: How do I stop getting dumber — Hacker News. Stay curious. One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more). In an interview in the \"Coders at Work\" book he said (paraphrasing)"
   },
   {
+    "title": "ZRuby: A Ruby Implementation in Zig",
+    "url": "https://github.com/tenderlove/zruby",
+    "source_key": "hackernews",
+    "source": "Hacker News",
+    "category": "noticia",
+    "created_at": "2026-12-15T15:31:05Z",
+    "score": 240,
+    "comments": 41,
+    "tags": [],
+    "author": "ksec",
+    "discussion_url": "https://news.ycombinator.com/item?id=50906148",
+    "also_in": [],
+    "summary": ""
+  },
+  {
     "title": "Go Contributions in the LLM Era",
     "url": "https://go.dev/blog/llm-era",
     "source_key": "hackernews",
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-15T14:53:47Z",
-    "score": 178,
-    "comments": 39,
+    "score": 392,
+    "comments": 136,
     "tags": [
       "go"
     ],
@@ -192,8 +352,8 @@
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-15T14:28:57Z",
-    "score": 5,
-    "comments": 3,
+    "score": 11,
+    "comments": 5,
     "tags": [
       "event",
       "programming"
@@ -202,6 +362,26 @@
     "discussion_url": "https://lobste.rs/s/0cbxbg/better_software_conference_2026",
     "also_in": [],
     "summary": ""
+  },
+  {
+    "title": "Works as Designed: Discarding Too Much of a CSS Rule",
+    "url": "https://dev.to/ingosteinke/works-as-designed-discarding-too-much-of-a-css-rule-3e3o",
+    "source_key": "devto",
+    "source": "dev.to",
+    "category": "tutorial",
+    "created_at": "2026-12-15T14:00:48Z",
+    "score": 31,
+    "comments": 6,
+    "tags": [
+      "webdev",
+      "todayilearned",
+      "css",
+      "ai"
+    ],
+    "author": "Ingo Steinke, web developer",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "It was another \"today I relearned\" moment when I rediscovered what I should have known already, and..."
   },
   {
     "title": "Sentiment Analysis: First Steps With Python's NLTK Library",
@@ -300,8 +480,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-15T10:40:00Z",
-    "score": 56,
-    "comments": 48,
+    "score": 63,
+    "comments": 60,
     "tags": [
       "ai",
       "programming",
@@ -359,8 +539,8 @@
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-15T09:23:00Z",
-    "score": 23,
-    "comments": 2,
+    "score": 38,
+    "comments": 7,
     "tags": [
       "devops"
     ],
@@ -376,8 +556,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-15T09:11:23Z",
-    "score": 75,
-    "comments": 49,
+    "score": 79,
+    "comments": 60,
     "tags": [
       "programming",
       "discuss",
@@ -480,8 +660,8 @@
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-15T02:49:59Z",
-    "score": 27,
-    "comments": 5,
+    "score": 37,
+    "comments": 8,
     "tags": [
       "rust"
     ],
@@ -497,8 +677,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-15T01:16:40Z",
-    "score": 36,
-    "comments": 11,
+    "score": 37,
+    "comments": 31,
     "tags": [
       "programming",
       "productivity",
@@ -538,7 +718,7 @@
     "category": "noticia",
     "created_at": "2026-12-15T00:06:50Z",
     "score": 5,
-    "comments": 6,
+    "comments": 8,
     "tags": [],
     "author": "gneris",
     "discussion_url": "",
@@ -552,7 +732,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-15T00:03:35Z",
-    "score": 5318,
+    "score": 10380,
     "comments": 0,
     "tags": [
       "ai-agent",
@@ -684,6 +864,43 @@
     "summary": "Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. ( #1064 ) That feature was suggested by GPT-6.3 Astra to help"
   },
   {
+    "title": "saadkamal/opensky: The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offlin",
+    "url": "https://github.com/saadkamal/opensky",
+    "source_key": "github",
+    "source": "GitHub",
+    "category": "repositorio",
+    "created_at": "2026-12-14T22:23:08Z",
+    "score": 1273,
+    "comments": 0,
+    "tags": [
+      "ai-agent",
+      "chatgpt",
+      "codex",
+      "computer-use",
+      "desktop-agent",
+      "desktop-automation",
+      "electron",
+      "gemini-live",
+      "hyprland",
+      "linux",
+      "macos",
+      "ollama",
+      "omarchy",
+      "openai-skydive",
+      "openrouter",
+      "skydive",
+      "skydive-alternative",
+      "voice-assistant",
+      "voice-control",
+      "windows",
+      "javascript"
+    ],
+    "author": "saadkamal",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper."
+  },
+  {
     "title": "I got hacked and now treat local security with more care",
     "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
     "source_key": "hackernews",
@@ -745,7 +962,7 @@
     "source": "Hacker News",
     "category": "projeto",
     "created_at": "2026-12-14T17:25:06Z",
-    "score": 218,
+    "score": 223,
     "comments": 27,
     "tags": [],
     "author": "james_impliu",
@@ -821,8 +1038,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-14T16:01:18Z",
-    "score": 150,
-    "comments": 28,
+    "score": 159,
+    "comments": 30,
     "tags": [],
     "author": "sonabinu",
     "discussion_url": "https://news.ycombinator.com/item?id=50891904",
@@ -903,7 +1120,7 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-14T14:43:35Z",
-    "score": 44,
+    "score": 45,
     "comments": 12,
     "tags": [
       "showdev",
@@ -1029,8 +1246,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-14T13:26:22Z",
-    "score": 180,
-    "comments": 166,
+    "score": 195,
+    "comments": 173,
     "tags": [],
     "author": "slissner",
     "discussion_url": "https://news.ycombinator.com/item?id=50889591",
@@ -1061,8 +1278,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-14T13:01:37Z",
-    "score": 33,
-    "comments": 7,
+    "score": 37,
+    "comments": 8,
     "tags": [
       "programming",
       "python",
@@ -1130,13 +1347,33 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-14T11:52:31Z",
-    "score": 1748,
-    "comments": 277,
+    "score": 1763,
+    "comments": 278,
     "tags": [],
     "author": "tadhglewis",
     "discussion_url": "https://news.ycombinator.com/item?id=50888574",
     "also_in": [],
     "summary": ""
+  },
+  {
+    "title": "I Just Wanted a Browser Translator That Felt Right ☕",
+    "url": "https://dev.to/thethirdcup/i-just-wanted-a-browser-translator-that-felt-right-4dki",
+    "source_key": "devto",
+    "source": "dev.to",
+    "category": "tutorial",
+    "created_at": "2026-12-14T11:19:51Z",
+    "score": 97,
+    "comments": 67,
+    "tags": [
+      "discuss",
+      "ai",
+      "programming",
+      "testing"
+    ],
+    "author": "xulingfeng",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "An AI did most of the coding. I brought the ideas, tried each version, and kept asking for one more..."
   },
   {
     "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
@@ -1145,8 +1382,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-14T10:40:24Z",
-    "score": 537,
-    "comments": 228,
+    "score": 548,
+    "comments": 231,
     "tags": [],
     "author": "paulgdp",
     "discussion_url": "https://news.ycombinator.com/item?id=50888073",
@@ -1190,8 +1427,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-14T09:15:43Z",
-    "score": 50,
-    "comments": 24,
+    "score": 55,
+    "comments": 42,
     "tags": [
       "webdev",
       "productivity",
@@ -1254,14 +1491,43 @@
     "summary": ""
   },
   {
+    "title": "ds-kimi/keytremor: Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defen",
+    "url": "https://github.com/ds-kimi/keytremor",
+    "source_key": "github",
+    "source": "GitHub",
+    "category": "repositorio",
+    "created_at": "2026-12-14T05:09:41Z",
+    "score": 541,
+    "comments": 0,
+    "tags": [
+      "accelerometer",
+      "apple-silicon",
+      "gyroscope",
+      "keystroke-inference",
+      "macbook",
+      "machine-learning",
+      "macos",
+      "privacy",
+      "pytorch",
+      "security-research",
+      "side-channel",
+      "swift",
+      "python"
+    ],
+    "author": "ds-kimi",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses."
+  },
+  {
     "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
     "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
     "source_key": "hackernews",
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-14T00:31:21Z",
-    "score": 329,
-    "comments": 123,
+    "score": 333,
+    "comments": 126,
     "tags": [],
     "author": "cyphar",
     "discussion_url": "https://news.ycombinator.com/item?id=50883369",
@@ -1327,7 +1593,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-13T23:31:19Z",
-    "score": 615,
+    "score": 620,
     "comments": 167,
     "tags": [],
     "author": "lumpa",
@@ -1399,7 +1665,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-13T19:39:58Z",
-    "score": 662,
+    "score": 663,
     "comments": 345,
     "tags": [],
     "author": "ADevWithAnIdea",
@@ -1451,7 +1717,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-13T15:46:35Z",
-    "score": 261,
+    "score": 262,
     "comments": 187,
     "tags": [],
     "author": "emschwartz",
@@ -1638,7 +1904,7 @@
     "category": "noticia",
     "created_at": "2026-12-13T05:21:47Z",
     "score": 354,
-    "comments": 292,
+    "comments": 294,
     "tags": [],
     "author": "rurban",
     "discussion_url": "https://news.ycombinator.com/item?id=50873078",
@@ -1667,7 +1933,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-13T03:00:55Z",
-    "score": 808,
+    "score": 860,
     "comments": 0,
     "tags": [
       "agent-skill",
@@ -1851,7 +2117,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-12T17:49:42Z",
-    "score": 712,
+    "score": 730,
     "comments": 0,
     "tags": [
       "javascript"
@@ -1978,13 +2244,45 @@
     "summary": "Learn how to use the Python time module to represent dates and times in your application, manage code execution, and measure performance."
   },
   {
+    "title": "Exploit-Garbage/Plumb: Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoni",
+    "url": "https://github.com/Exploit-Garbage/Plumb",
+    "source_key": "github",
+    "source": "GitHub",
+    "category": "repositorio",
+    "created_at": "2026-12-12T12:06:44Z",
+    "score": 722,
+    "comments": 0,
+    "tags": [
+      "0day",
+      "ai-security",
+      "appsec",
+      "autonomous-agents",
+      "codex",
+      "cybersecurity",
+      "exploit-development",
+      "llm-agents",
+      "multi-agent",
+      "offensive-security",
+      "rce",
+      "reverse-engineering",
+      "security-research",
+      "vulnerability-research",
+      "zero-day",
+      "python"
+    ],
+    "author": "Exploit-Garbage",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces."
+  },
+  {
     "title": "huami1314/Facet: iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
     "url": "https://github.com/huami1314/Facet",
     "source_key": "github",
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-12T11:38:12Z",
-    "score": 984,
+    "score": 1026,
     "comments": 0,
     "tags": [
       "swift"
@@ -2001,8 +2299,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-12T10:34:36Z",
-    "score": 73,
-    "comments": 86,
+    "score": 74,
+    "comments": 87,
     "tags": [
       "discuss",
       "beginners",
@@ -2055,6 +2353,31 @@
     "summary": ""
   },
   {
+    "title": "xsser/agx: 2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
+    "url": "https://github.com/xsser/agx",
+    "source_key": "github",
+    "source": "GitHub",
+    "category": "repositorio",
+    "created_at": "2026-12-12T09:11:12Z",
+    "score": 671,
+    "comments": 0,
+    "tags": [
+      "antigravity",
+      "cli",
+      "gemini",
+      "mcp-server",
+      "subagents",
+      "tailscale",
+      "tui",
+      "vertex-ai",
+      "python"
+    ],
+    "author": "xsser",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI."
+  },
+  {
     "title": "How to calculate image breakpoint in CSS or JavaScript?",
     "url": "https://stackoverflow.com/questions/80022671/how-to-calculate-image-breakpoint-in-css-or-javascript",
     "source_key": "stackoverflow",
@@ -2101,7 +2424,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-12T08:03:30Z",
-    "score": 920,
+    "score": 974,
     "comments": 0,
     "tags": [
       "python"
@@ -2144,7 +2467,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-12T03:51:51Z",
-    "score": 799,
+    "score": 810,
     "comments": 0,
     "tags": [
       "ai-coding",
@@ -2172,7 +2495,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-12T01:26:58Z",
-    "score": 2036,
+    "score": 2132,
     "comments": 0,
     "tags": [
       "algebraic-effects",
@@ -2252,7 +2575,7 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-11T23:22:07Z",
-    "score": 34,
+    "score": 35,
     "comments": 6,
     "tags": [
       "linux",
@@ -2272,7 +2595,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-11T22:53:47Z",
-    "score": 981,
+    "score": 1004,
     "comments": 0,
     "tags": [
       "android",
@@ -2356,6 +2679,38 @@
     "summary": ""
   },
   {
+    "title": "51bodila/awesome-chatgpt-trading: Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SD",
+    "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+    "source_key": "github",
+    "source": "GitHub",
+    "category": "repositorio",
+    "created_at": "2026-12-11T21:31:11Z",
+    "score": 1134,
+    "comments": 0,
+    "tags": [
+      "ai-trading",
+      "algorithmic-trading",
+      "alpaca",
+      "backtesting",
+      "chatgpt",
+      "codex",
+      "learn-trading",
+      "llm",
+      "multi-agent",
+      "openai",
+      "paper-trading",
+      "python",
+      "quant-trading",
+      "quantitative-finance",
+      "trading-agents",
+      "trading-bot"
+    ],
+    "author": "51bodila",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex."
+  },
+  {
     "title": "datasette-graphql 3.2a0",
     "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
     "source_key": "rss",
@@ -2380,7 +2735,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-11T20:58:48Z",
-    "score": 994,
+    "score": 1415,
     "comments": 0,
     "tags": [
       "objective-c"
@@ -2397,7 +2752,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-11T20:35:36Z",
-    "score": 736,
+    "score": 779,
     "comments": 0,
     "tags": [
       "javascript"
@@ -2509,7 +2864,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-11T16:31:45Z",
-    "score": 1935,
+    "score": 2014,
     "comments": 0,
     "tags": [
       "c++"
@@ -2639,8 +2994,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-11T14:40:19Z",
-    "score": 76,
-    "comments": 60,
+    "score": 78,
+    "comments": 63,
     "tags": [
       "javascript",
       "webdev",
@@ -2712,7 +3067,7 @@
     "category": "tutorial",
     "created_at": "2026-12-11T13:07:12Z",
     "score": 55,
-    "comments": 47,
+    "comments": 49,
     "tags": [
       "opensource",
       "testing",
@@ -2731,7 +3086,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-11T12:28:05Z",
-    "score": 2103,
+    "score": 2104,
     "comments": 1023,
     "tags": [],
     "author": "theorchid",
@@ -2891,7 +3246,7 @@
     "category": "carreira",
     "created_at": "2026-12-11T08:58:12Z",
     "score": 53,
-    "comments": 23,
+    "comments": 24,
     "tags": [
       "hackathon",
       "ai",
@@ -3022,14 +3377,31 @@
     "summary": "UI design keeps evolving, and each new trend changes how interfaces look, feel, and behave. From skeuomorphism and flat design to neumorphism, glassmorphism, and Apple’s Liquid Glass, explore where different styles work best and how to combine their strengths to make interfaces more engaging and acc"
   },
   {
+    "title": "lmdk321321/AI-API-Gateway-Rankings: AI API gateway ranking · OpenAI API reseller · Claude API relay · cheapest OpenAI API gateway · Claude API discount · AI API proxy ranking · GPT",
+    "url": "https://github.com/lmdk321321/AI-API-Gateway-Rankings",
+    "source_key": "github",
+    "source": "GitHub",
+    "category": "repositorio",
+    "created_at": "2026-12-11T07:08:41Z",
+    "score": 649,
+    "comments": 0,
+    "tags": [
+      "html"
+    ],
+    "author": "lmdk321321",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "AI API gateway ranking · OpenAI API reseller · Claude API relay · cheapest OpenAI API gateway · Claude API discount · AI API proxy ranking · GPT API gateway worldwide · Codex API gateway · Claude Code API relay · AI API gateway comparison · best AI API gateways · AI API provider rankings · third-party AI API providers · LLM API provider comparison"
+  },
+  {
     "title": "TypeScript Is Not Your Friend: The Illusion of Safety",
     "url": "https://dev.to/sylwia-lask/typescript-is-not-your-friend-the-illusion-of-safety-5d58",
     "source_key": "devto",
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-11T07:08:23Z",
-    "score": 179,
-    "comments": 109,
+    "score": 199,
+    "comments": 113,
     "tags": [
       "typescript",
       "javascript",
@@ -3080,13 +3452,35 @@
     "summary": ""
   },
   {
+    "title": "Intelfy-Co/virality-skills: Agent skills for making games people click on, built on Intelfy's free game data API. First up: Roblox thumbnails and icons from what the top games in y",
+    "url": "https://github.com/Intelfy-Co/virality-skills",
+    "source_key": "github",
+    "source": "GitHub",
+    "category": "repositorio",
+    "created_at": "2026-12-11T05:19:36Z",
+    "score": 554,
+    "comments": 0,
+    "tags": [
+      "agent-skills",
+      "claude-code",
+      "gemini",
+      "roblox",
+      "thumbnails",
+      "python"
+    ],
+    "author": "Intelfy-Co",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Agent skills for making games people click on, built on Intelfy's free game data API. First up: Roblox thumbnails and icons from what the top games in your niche do."
+  },
+  {
     "title": "Is your son an open source AI hacker?",
     "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
     "source_key": "hackernews",
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-11T05:00:21Z",
-    "score": 1164,
+    "score": 1165,
     "comments": 203,
     "tags": [],
     "author": "lxe",
@@ -3101,7 +3495,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-11T04:21:45Z",
-    "score": 2659,
+    "score": 2770,
     "comments": 0,
     "tags": [
       "llama-cpp",
@@ -3182,7 +3576,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-10T21:52:25Z",
-    "score": 761,
+    "score": 790,
     "comments": 0,
     "tags": [
       "agent-skills",
@@ -3227,8 +3621,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-10T20:13:06Z",
-    "score": 782,
-    "comments": 417,
+    "score": 784,
+    "comments": 418,
     "tags": [],
     "author": "gwehrli",
     "discussion_url": "https://news.ycombinator.com/item?id=50843712",
@@ -3287,7 +3681,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-10T19:17:07Z",
-    "score": 409,
+    "score": 410,
     "comments": 243,
     "tags": [],
     "author": "u1hcw9nx",
@@ -3390,7 +3784,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-10T17:27:35Z",
-    "score": 1885,
+    "score": 1918,
     "comments": 0,
     "tags": [
       "typescript"
@@ -3407,7 +3801,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-10T16:25:28Z",
-    "score": 6970,
+    "score": 7043,
     "comments": 0,
     "tags": [
       "abliterated",
@@ -3453,7 +3847,7 @@
     "source": "TabNews",
     "category": "noticia",
     "created_at": "2026-12-10T15:24:31Z",
-    "score": 6,
+    "score": 7,
     "comments": 2,
     "tags": [],
     "author": "rfoel",
@@ -3468,7 +3862,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-10T15:21:20Z",
-    "score": 2936,
+    "score": 3005,
     "comments": 0,
     "tags": [
       "awesome-list",
@@ -3731,7 +4125,7 @@
     "category": "tutorial",
     "created_at": "2026-12-10T10:39:05Z",
     "score": 95,
-    "comments": 102,
+    "comments": 104,
     "tags": [
       "cpp",
       "showdev",
@@ -3823,7 +4217,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-10T09:14:48Z",
-    "score": 814,
+    "score": 834,
     "comments": 0,
     "tags": [
       "cue4parse",
@@ -3870,7 +4264,7 @@
     "category": "tutorial",
     "created_at": "2026-12-10T08:02:14Z",
     "score": 149,
-    "comments": 156,
+    "comments": 157,
     "tags": [
       "ai",
       "testing",
@@ -3910,7 +4304,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-10T07:24:56Z",
-    "score": 839,
+    "score": 992,
     "comments": 0,
     "tags": [
       "agent-framework",
@@ -4166,8 +4560,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-09T21:29:44Z",
-    "score": 608,
-    "comments": 315,
+    "score": 610,
+    "comments": 316,
     "tags": [],
     "author": "akka47",
     "discussion_url": "https://news.ycombinator.com/item?id=50829167",
@@ -4388,7 +4782,7 @@
     "category": "tutorial",
     "created_at": "2026-12-09T15:39:30Z",
     "score": 61,
-    "comments": 43,
+    "comments": 44,
     "tags": [
       "react",
       "javascript",
@@ -4455,6 +4849,26 @@
     "discussion_url": "",
     "also_in": [],
     "summary": "A few modern CSS rules — or at least modern ways of using existing ones — I have found that make my CSS cleaner and more concise in 2026 than previous approaches I’ve relied on in the past. 7 CSS Features I Use For Writing Concise Code originally handwritten and published with love on CSS-Tricks . Y"
+  },
+  {
+    "title": "Write Human Feedback to an MLflow Trace from TypeScript and Read It Back",
+    "url": "https://dev.to/gde/write-human-feedback-to-an-mlflow-trace-from-typescript-and-read-it-back-4696",
+    "source_key": "devto",
+    "source": "dev.to",
+    "category": "tutorial",
+    "created_at": "2026-12-09T14:57:00Z",
+    "score": 29,
+    "comments": 11,
+    "tags": [
+      "mlflow",
+      "typescript",
+      "ai",
+      "observability"
+    ],
+    "author": "Raju Dandigam",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "I installed the TypeScript SDK, opened the MLflow example, and checked the method I wanted to..."
   },
   {
     "title": "Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded",
@@ -4667,7 +5081,7 @@
     "category": "tutorial",
     "created_at": "2026-12-09T09:06:38Z",
     "score": 59,
-    "comments": 48,
+    "comments": 49,
     "tags": [
       "ai",
       "llm",
