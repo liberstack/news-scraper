@@ -1,5 +1,142 @@
 [
   {
+    "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+    "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+    "source_key": "rss",
+    "source": "Simon Willison",
+    "category": "engenharia",
+    "created_at": "2026-12-17T21:14:21Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [
+      "youtube",
+      "markdown",
+      "datasette",
+      "alex-garcia"
+    ],
+    "author": "",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) Today's Datasette Advent video is the first by a guest presenter: frequent collaborator Alex Garcia demonstrates his collaborative document editing plugin for Datasette, Datasette Paper . This is a really"
+  },
+  {
+    "title": "Release: TypeScript 7.1.2",
+    "url": "https://github.com/microsoft/TypeScript/releases/tag/v7.1.2",
+    "source_key": "rss",
+    "source": "Release: TypeScript",
+    "category": "release",
+    "created_at": "2026-12-17T21:14:21Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [],
+    "author": "typescript-automation[bot]",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Downloads are available on npm ."
+  },
+  {
+    "title": "Google ML Kit Decisions API Brings Fast Text- and Image-based Decisions to Android",
+    "url": "https://www.infoq.com/news/2026/12/google-ml-kit-decisions-alpha/",
+    "source_key": "rss",
+    "source": "InfoQ",
+    "category": "noticia",
+    "created_at": "2026-12-17T19:00:00Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [
+      "mobile",
+      "large language models",
+      "machine learning",
+      "on-device inference",
+      "google",
+      "architecture & design",
+      "development",
+      "news"
+    ],
+    "author": "Sergio De Simone",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Now in alpha, ML Kit Decisions API is designed for fast, structured, on-device decisions rather than open-ended text generation. It is intended for local classification and scoring, with more complex tasks delegated to cloud-based Gemini models. By Sergio De Simone"
+  },
+  {
+    "title": "The Pulse: Why did Outlook Email go down for 24 hours?",
+    "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go",
+    "source_key": "rss",
+    "source": "The Pragmatic Engineer",
+    "category": "carreira",
+    "created_at": "2026-12-17T18:23:06Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [],
+    "author": "Gergely Orosz",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Inside Microsoft’s largest-ever outage, the lobbying-fueled war against open models, IBM HashiCorp’s biggest-ever outage & security incident, and more"
+  },
+  {
+    "title": "Node.js 27.0.0-alpha.0.4.0 (Alpha)",
+    "url": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.4.0",
+    "source_key": "rss",
+    "source": "Node.js Blog",
+    "category": "noticia",
+    "created_at": "2026-12-17T17:29:37Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [],
+    "author": "",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "Release: Node.js 2026-12-17, Version 27.0.0-alpha.0.4.0 (Alpha), @aduh95",
+    "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.4.0",
+    "source_key": "rss",
+    "source": "Release: Node.js",
+    "category": "release",
+    "created_at": "2026-12-17T17:28:51Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [],
+    "author": "aduh95",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Notable Changes [ 192428e58a ] - crypto : update root certificates to NSS 3.134 (Node.js GitHub Bot) #68239 [ 20ab07c2c6 ] - doc : add inoway46 to collaborators (Yuya Inoue) #68280 [ 749324307d ] - (SEMVER-MINOR) permission : propagate drops to default workers (Paolo Insogna) #68181 [ 417396adf4 ] -"
+  },
+  {
+    "title": "Former VirtualBox Developers Looking At Creating A Fork",
+    "url": "https://www.phoronix.com/news/VirtualBox-Fork-Likely",
+    "source_key": "lobsters",
+    "source": "Lobsters",
+    "category": "noticia",
+    "created_at": "2026-12-17T17:19:20Z",
+    "score": 21,
+    "comments": 2,
+    "tags": [
+      "linux",
+      "virtualization"
+    ],
+    "author": "alemi",
+    "discussion_url": "https://lobste.rs/s/356p4z/former_virtualbox_developers_looking_at",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "Node.js 26.15.1 (LTS)",
+    "url": "https://nodejs.org/en/blog/release/v26.15.1",
+    "source_key": "rss",
+    "source": "Node.js Blog",
+    "category": "noticia",
+    "created_at": "2026-12-17T15:18:49Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [],
+    "author": "",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": ""
+  },
+  {
     "title": "Release: Node.js 2026-12-17, Version 26.15.1 'Lithium' (LTS), @RafaelGSS",
     "url": "https://github.com/nodejs/node/releases/tag/v26.15.1",
     "source_key": "rss",
@@ -36,7 +173,7 @@
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-17T14:30:04Z",
-    "score": 5,
+    "score": 7,
     "comments": 1,
     "tags": [
       "formalmethods",
@@ -45,6 +182,21 @@
     ],
     "author": "jschuster",
     "discussion_url": "https://lobste.rs/s/7c6klc/correct_software_ii_what_went_wrong",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+    "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+    "source_key": "hackernews",
+    "source": "Hacker News",
+    "category": "noticia",
+    "created_at": "2026-12-17T14:22:02Z",
+    "score": 205,
+    "comments": 76,
+    "tags": [],
+    "author": "petecooper",
+    "discussion_url": "https://news.ycombinator.com/item?id=50936130",
     "also_in": [],
     "summary": ""
   },
@@ -104,9 +256,9 @@
     "comments": 0,
     "tags": [
       "typescript",
-      "react",
       "javascript",
       "web development",
+      "react",
       "development",
       "news"
     ],
@@ -126,12 +278,12 @@
     "comments": 0,
     "tags": [
       "collaboration",
-      "psychological safety",
-      "agile conferences",
       "trust",
+      "agile conferences",
+      "psychological safety",
+      "model",
       "human in the loop",
       "artificial intelligence",
-      "model",
       "culture & methods",
       "ai, ml & data engineering",
       "news"
@@ -229,8 +381,8 @@
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-17T06:02:31Z",
-    "score": 38,
-    "comments": 2,
+    "score": 53,
+    "comments": 4,
     "tags": [
       "culture",
       "linux"
@@ -267,7 +419,7 @@
     "source": "Stack Overflow",
     "category": "pergunta",
     "created_at": "2026-12-17T03:34:33Z",
-    "score": 6,
+    "score": 8,
     "comments": 2,
     "tags": [
       "python",
@@ -288,13 +440,56 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-17T01:12:08Z",
-    "score": 274,
-    "comments": 80,
+    "score": 286,
+    "comments": 88,
     "tags": [],
     "author": "wondersky",
     "discussion_url": "https://news.ycombinator.com/item?id=50928992",
     "also_in": [],
     "summary": ""
+  },
+  {
+    "title": "datasette-enrichments-re2 0.2a0",
+    "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
+    "source_key": "rss",
+    "source": "Simon Willison",
+    "category": "engenharia",
+    "created_at": "2026-12-17T01:02:01Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [
+      "regular-expressions",
+      "enrichments",
+      "pyodide",
+      "datasette",
+      "datasette-lite"
+    ],
+    "author": "",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Release: datasette-enrichments-re2 0.2a0 Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's re2 library. This version adds hints for Datasette Agent (see recent video ), a preview of the expected edits, and uses my new re2-pyodide library w"
+  },
+  {
+    "title": "re2-pyodide v1.1.20261208",
+    "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
+    "source_key": "rss",
+    "source": "Simon Willison",
+    "category": "engenharia",
+    "created_at": "2026-12-17T00:42:42Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [
+      "regular-expressions",
+      "open-source",
+      "datasette",
+      "webassembly",
+      "pyodide",
+      "python"
+    ],
+    "author": "",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Release: re2-pyodide v1.1.20261208 Google's re2 library provides a fast and safe regular expression implementation, designed to handle regular expressions from untrusted sources (user-provided expressions, for example) without risk of catastrophic performance edge-cases. It's published as wheels on"
   },
   {
     "title": "Linux privilege escalation on every kernel from v4.20",
@@ -303,8 +498,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-17T00:04:32Z",
-    "score": 569,
-    "comments": 243,
+    "score": 630,
+    "comments": 271,
     "tags": [
       "linux",
       "security"
@@ -317,6 +512,21 @@
         "url": "https://lobste.rs/s/vimp76/cve_2026_145930_dirty_wrap_linux"
       }
     ],
+    "summary": ""
+  },
+  {
+    "title": "Node.js 26.15.1 fixes a critical vulnerability in JSON.parse",
+    "url": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability",
+    "source_key": "rss",
+    "source": "Node.js Blog",
+    "category": "noticia",
+    "created_at": "2026-12-17T00:00:00Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [],
+    "author": "",
+    "discussion_url": "",
+    "also_in": [],
     "summary": ""
   },
   {
@@ -419,8 +629,8 @@
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-16T21:47:54Z",
-    "score": 36,
-    "comments": 1,
+    "score": 42,
+    "comments": 7,
     "tags": [
       "linux"
     ],
@@ -436,8 +646,8 @@
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-16T21:17:52Z",
-    "score": 22,
-    "comments": 6,
+    "score": 24,
+    "comments": 8,
     "tags": [
       "linux",
       "performance"
@@ -455,7 +665,7 @@
     "category": "projeto",
     "created_at": "2026-12-16T20:35:15Z",
     "score": 9,
-    "comments": 1,
+    "comments": 4,
     "tags": [
       "programming",
       "show"
@@ -472,8 +682,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-16T19:56:01Z",
-    "score": 361,
-    "comments": 221,
+    "score": 369,
+    "comments": 233,
     "tags": [
       "php",
       "security"
@@ -531,8 +741,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-16T18:45:47Z",
-    "score": 410,
-    "comments": 102,
+    "score": 422,
+    "comments": 104,
     "tags": [],
     "author": "wondersky",
     "discussion_url": "https://news.ycombinator.com/item?id=50923985",
@@ -546,7 +756,7 @@
     "source": "TabNews",
     "category": "noticia",
     "created_at": "2026-12-16T17:39:22Z",
-    "score": 6,
+    "score": 7,
     "comments": 0,
     "tags": [],
     "author": "Silva97",
@@ -596,7 +806,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-16T16:53:55Z",
-    "score": 232,
+    "score": 233,
     "comments": 96,
     "tags": [],
     "author": "danvdb",
@@ -628,7 +838,7 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-16T16:24:34Z",
-    "score": 63,
+    "score": 64,
     "comments": 33,
     "tags": [
       "webdev",
@@ -743,7 +953,7 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-16T14:42:37Z",
-    "score": 50,
+    "score": 51,
     "comments": 18,
     "tags": [
       "react",
@@ -763,7 +973,7 @@
     "source": "TabNews",
     "category": "noticia",
     "created_at": "2026-12-16T14:05:56Z",
-    "score": 7,
+    "score": 6,
     "comments": 4,
     "tags": [],
     "author": "iagovelasco",
@@ -778,7 +988,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-16T14:01:50Z",
-    "score": 1364,
+    "score": 1466,
     "comments": 0,
     "tags": [
       "javascript"
@@ -1005,8 +1215,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-16T10:14:21Z",
-    "score": 477,
-    "comments": 92,
+    "score": 485,
+    "comments": 93,
     "tags": [],
     "author": "Ericuka",
     "discussion_url": "https://news.ycombinator.com/item?id=50917360",
@@ -1020,8 +1230,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-16T08:37:07Z",
-    "score": 108,
-    "comments": 97,
+    "score": 109,
+    "comments": 102,
     "tags": [
       "ai",
       "mcp",
@@ -1034,6 +1244,21 @@
     "summary": "Will nobody use browsers anymore, with pieces of websites popping up inside our conversations with..."
   },
   {
+    "title": "Chrome Web Store updates: API v2 expansion, dark mode, Editors' choice, and more",
+    "url": "https://developer.chrome.com/blog/cws-updates-dec-2026?hl=en",
+    "source_key": "rss",
+    "source": "Chrome for Developers",
+    "category": "noticia",
+    "created_at": "2026-12-16T08:00:00Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [],
+    "author": "",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Explore the latest Chrome Web Store updates, including API v2 expansion, Editors' choice, dark mode, privacy changes, and expanded country support."
+  },
+  {
     "title": "Nobody Orders the Documentation ☕",
     "url": "https://dev.to/thethirdcup/nobody-orders-the-documentation-1m1o",
     "source_key": "devto",
@@ -1041,7 +1266,7 @@
     "category": "tutorial",
     "created_at": "2026-12-16T07:31:42Z",
     "score": 51,
-    "comments": 16,
+    "comments": 18,
     "tags": [
       "discuss",
       "ai",
@@ -1135,8 +1360,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-16T01:42:12Z",
-    "score": 191,
-    "comments": 101,
+    "score": 200,
+    "comments": 104,
     "tags": [],
     "author": "fzliu",
     "discussion_url": "https://news.ycombinator.com/item?id=50913660",
@@ -1150,8 +1375,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-16T00:36:57Z",
-    "score": 1207,
-    "comments": 401,
+    "score": 1218,
+    "comments": 407,
     "tags": [],
     "author": "blueSky1989",
     "discussion_url": "https://news.ycombinator.com/item?id=50913048",
@@ -1364,7 +1589,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-15T16:09:30Z",
-    "score": 1427,
+    "score": 1554,
     "comments": 0,
     "tags": [
       "javascript"
@@ -1421,7 +1646,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-15T15:31:05Z",
-    "score": 297,
+    "score": 300,
     "comments": 52,
     "tags": [],
     "author": "ksec",
@@ -1436,7 +1661,7 @@
     "source": "Hacker News",
     "category": "projeto",
     "created_at": "2026-12-15T15:21:50Z",
-    "score": 199,
+    "score": 200,
     "comments": 59,
     "tags": [],
     "author": "cleett",
@@ -1451,7 +1676,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-15T14:53:47Z",
-    "score": 524,
+    "score": 526,
     "comments": 199,
     "tags": [],
     "author": "technics256",
@@ -1603,8 +1828,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-15T13:09:15Z",
-    "score": 56,
-    "comments": 75,
+    "score": 60,
+    "comments": 81,
     "tags": [
       "aws",
       "security",
@@ -1727,7 +1952,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-15T09:45:49Z",
-    "score": 2012,
+    "score": 2186,
     "comments": 0,
     "tags": [
       "codex",
@@ -1778,8 +2003,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-15T09:11:23Z",
-    "score": 122,
-    "comments": 96,
+    "score": 126,
+    "comments": 101,
     "tags": [
       "programming",
       "discuss",
@@ -1836,6 +2061,36 @@
     "discussion_url": "",
     "also_in": [],
     "summary": "Microsoft has announced the public preview of Azure DevOps integration in the GitHub Copilot app, extending the coding agents in GitHub's desktop application to teams whose repositories live in Azure Repos. The integration lets agent sessions work directly with Azure DevOps repositories, covering br"
+  },
+  {
+    "title": "Debug Chrome extensions end to end with Puppeteer and Chrome DevTools for agents",
+    "url": "https://developer.chrome.com/blog/debug-extensions-puppeteer-devtools-agents?hl=en",
+    "source_key": "rss",
+    "source": "Chrome for Developers",
+    "category": "noticia",
+    "created_at": "2026-12-15T08:00:00Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [],
+    "author": "",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Use the latest Puppeteer and Chrome DevTools for agents capabilities to trigger extension actions and debug Chrome extensions end to end."
+  },
+  {
+    "title": "What's new in WebGPU (Chrome 157-160)",
+    "url": "https://developer.chrome.com/blog/new-in-webgpu-157-160?hl=en",
+    "source_key": "rss",
+    "source": "Chrome for Developers",
+    "category": "noticia",
+    "created_at": "2026-12-15T08:00:00Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [],
+    "author": "",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "64-bit atomic min and max, unsafe features in chrome://gpu, force WebGPU adapter flag, WebGPU opt-out for Android WebView apps, and more."
   },
   {
     "title": "Trouble using lambdify with sympy diff to graph gradient with quiver",
@@ -1939,7 +2194,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-15T00:43:49Z",
-    "score": 652,
+    "score": 670,
     "comments": 0,
     "tags": [],
     "author": "IdentityCop",
@@ -1969,7 +2224,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-15T00:03:35Z",
-    "score": 24255,
+    "score": 25424,
     "comments": 0,
     "tags": [
       "ai-agent",
@@ -2113,7 +2368,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-14T22:23:08Z",
-    "score": 4453,
+    "score": 4698,
     "comments": 0,
     "tags": [
       "ai-agent",
@@ -2210,7 +2465,7 @@
     "source": "Hacker News",
     "category": "projeto",
     "created_at": "2026-12-14T17:25:06Z",
-    "score": 230,
+    "score": 231,
     "comments": 28,
     "tags": [],
     "author": "james_impliu",
@@ -2286,7 +2541,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-14T16:35:31Z",
-    "score": 915,
+    "score": 1002,
     "comments": 0,
     "tags": [
       "agent-skills",
@@ -2531,7 +2786,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-14T13:26:22Z",
-    "score": 212,
+    "score": 213,
     "comments": 181,
     "tags": [],
     "author": "slissner",
@@ -2617,7 +2872,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-14T12:38:15Z",
-    "score": 742,
+    "score": 746,
     "comments": 0,
     "tags": [
       "python"
@@ -2749,8 +3004,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-14T09:15:43Z",
-    "score": 89,
-    "comments": 66,
+    "score": 97,
+    "comments": 67,
     "tags": [
       "webdev",
       "productivity",
@@ -2819,7 +3074,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-14T05:09:41Z",
-    "score": 673,
+    "score": 689,
     "comments": 0,
     "tags": [
       "accelerometer",
@@ -2987,7 +3242,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-13T19:39:58Z",
-    "score": 667,
+    "score": 668,
     "comments": 348,
     "tags": [],
     "author": "ADevWithAnIdea",
@@ -3142,8 +3397,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-13T13:14:32Z",
-    "score": 102,
-    "comments": 34,
+    "score": 103,
+    "comments": 35,
     "tags": [
       "necoz",
       "opensource",
@@ -3255,7 +3510,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-13T03:00:55Z",
-    "score": 1038,
+    "score": 1054,
     "comments": 0,
     "tags": [
       "agent-skill",
@@ -3439,7 +3694,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-12T17:49:42Z",
-    "score": 857,
+    "score": 861,
     "comments": 0,
     "tags": [
       "javascript"
@@ -3471,7 +3726,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-12T16:47:27Z",
-    "score": 833,
+    "score": 832,
     "comments": 0,
     "tags": [
       "binance",
@@ -3608,7 +3863,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-12T12:06:44Z",
-    "score": 800,
+    "score": 813,
     "comments": 0,
     "tags": [
       "0day",
@@ -3640,7 +3895,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-12T11:38:12Z",
-    "score": 1252,
+    "score": 1264,
     "comments": 0,
     "tags": [
       "swift"
@@ -3717,7 +3972,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-12T09:11:12Z",
-    "score": 730,
+    "score": 735,
     "comments": 0,
     "tags": [
       "antigravity",
@@ -3782,7 +4037,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-12T08:03:30Z",
-    "score": 1066,
+    "score": 1072,
     "comments": 0,
     "tags": [
       "python"
@@ -3825,7 +4080,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-12T03:51:51Z",
-    "score": 884,
+    "score": 887,
     "comments": 0,
     "tags": [
       "ai-coding",
@@ -3870,7 +4125,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-12T01:26:58Z",
-    "score": 2339,
+    "score": 2377,
     "comments": 0,
     "tags": [
       "algebraic-effects",
@@ -3970,7 +4225,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-11T22:53:47Z",
-    "score": 1052,
+    "score": 1053,
     "comments": 0,
     "tags": [
       "android",
@@ -4060,7 +4315,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-11T21:31:11Z",
-    "score": 1157,
+    "score": 1160,
     "comments": 0,
     "tags": [
       "ai-trading",
@@ -4110,7 +4365,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-11T20:58:48Z",
-    "score": 2278,
+    "score": 2300,
     "comments": 0,
     "tags": [
       "objective-c"
@@ -4127,7 +4382,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-11T20:35:36Z",
-    "score": 866,
+    "score": 867,
     "comments": 0,
     "tags": [
       "javascript"
@@ -4239,7 +4494,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-11T16:31:45Z",
-    "score": 2180,
+    "score": 2194,
     "comments": 0,
     "tags": [
       "c++"
@@ -4640,7 +4895,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-11T08:57:01Z",
-    "score": 1011,
+    "score": 1012,
     "comments": 185,
     "tags": [],
     "author": "RachelF",
@@ -4707,6 +4962,21 @@
     "summary": ""
   },
   {
+    "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
+    "url": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
+    "source_key": "rss",
+    "source": "Smashing Magazine",
+    "category": "tutorial",
+    "created_at": "2026-12-11T08:00:00Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [],
+    "author": "hello@smashingmagazine.com (Soumyo Chaki)",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "UI design keeps evolving, and each new trend changes how interfaces look, feel, and behave. From skeuomorphism and flat design to neumorphism, glassmorphism, and Apple’s Liquid Glass, explore where different styles work best and how to combine their strengths to make interfaces more engaging and acc"
+  },
+  {
     "title": "Direct3D 12 video encoding ships in Chrome on Windows",
     "url": "https://developer.chrome.com/blog/d3d12-video-encoding?hl=en",
     "source_key": "rss",
@@ -4737,28 +5007,13 @@
     "summary": "See how Chrome DevTools for agents (MCP and CLI), agent context comments, and rebuilt AI assistance fit together in your workflow."
   },
   {
-    "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
-    "url": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
-    "source_key": "rss",
-    "source": "Smashing Magazine",
-    "category": "tutorial",
-    "created_at": "2026-12-11T08:00:00Z",
-    "score": 0,
-    "comments": 0,
-    "tags": [],
-    "author": "hello@smashingmagazine.com (Soumyo Chaki)",
-    "discussion_url": "",
-    "also_in": [],
-    "summary": "UI design keeps evolving, and each new trend changes how interfaces look, feel, and behave. From skeuomorphism and flat design to neumorphism, glassmorphism, and Apple’s Liquid Glass, explore where different styles work best and how to combine their strengths to make interfaces more engaging and acc"
-  },
-  {
     "title": "lmdk321321/AI-API-Gateway-Rankings: AI API gateway ranking · OpenAI API reseller · Claude API relay · cheapest OpenAI API gateway · Claude API discount · AI API proxy ranking · GPT",
     "url": "https://github.com/lmdk321321/AI-API-Gateway-Rankings",
     "source_key": "github",
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-11T07:08:41Z",
-    "score": 807,
+    "score": 823,
     "comments": 0,
     "tags": [
       "html"
@@ -4870,7 +5125,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-11T04:21:45Z",
-    "score": 3709,
+    "score": 3742,
     "comments": 0,
     "tags": [
       "llama-cpp",
