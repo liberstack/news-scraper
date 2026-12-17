@@ -1,5 +1,114 @@
 [
   {
+    "title": "Datasette Enrichments (Datasette Advent Day 16)",
+    "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+    "source_key": "rss",
+    "source": "Simon Willison",
+    "category": "engenharia",
+    "created_at": "2026-12-16T23:54:15Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [
+      "youtube",
+      "datasette",
+      "enrichments",
+      "datasette-agent"
+    ],
+    "author": "",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions. The latest release adds support for Datasette Agent, so your agent can now suggest and configur"
+  },
+  {
+    "title": "CVE-2026-145930 \"Dirty Wrap\": Linux privilege escalation on every kernel from v4.20 (2018) to v7.4-rc6",
+    "url": "https://seclists.org/oss-sec/2026/q4/1214",
+    "source_key": "lobsters",
+    "source": "Lobsters",
+    "category": "noticia",
+    "created_at": "2026-12-16T22:54:22Z",
+    "score": 6,
+    "comments": 0,
+    "tags": [
+      "linux",
+      "security"
+    ],
+    "author": "DeepLogin",
+    "discussion_url": "https://lobste.rs/s/vimp76/cve_2026_145930_dirty_wrap_linux",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "xkcd 3338: Internet Friends",
+    "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+    "source_key": "rss",
+    "source": "Simon Willison",
+    "category": "engenharia",
+    "created_at": "2026-12-16T22:17:40Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [
+      "internet-history",
+      "xkcd",
+      "ai",
+      "generative-ai",
+      "llms"
+    ],
+    "author": "",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms"
+  },
+  {
+    "title": "X.Org Server 26.1 Released (First Major In Five Years)",
+    "url": "https://www.phoronix.com/news/X.Org-Server-26.1",
+    "source_key": "lobsters",
+    "source": "Lobsters",
+    "category": "noticia",
+    "created_at": "2026-12-16T21:47:54Z",
+    "score": 8,
+    "comments": 0,
+    "tags": [
+      "linux"
+    ],
+    "author": "alemi",
+    "discussion_url": "https://lobste.rs/s/magmwz/x_org_server_26_1_released_first_major_five",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "Faster Program Loading on Linux",
+    "url": "https://arxiv.org/abs/2612.23814",
+    "source_key": "lobsters",
+    "source": "Lobsters",
+    "category": "noticia",
+    "created_at": "2026-12-16T21:17:52Z",
+    "score": 7,
+    "comments": 1,
+    "tags": [
+      "linux",
+      "performance"
+    ],
+    "author": "typesanitizer",
+    "discussion_url": "https://lobste.rs/s/csoobw/faster_program_loading_on_linux",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+    "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+    "source_key": "hackernews",
+    "source": "Hacker News",
+    "category": "noticia",
+    "created_at": "2026-12-16T18:45:47Z",
+    "score": 256,
+    "comments": 74,
+    "tags": [],
+    "author": "wondersky",
+    "discussion_url": "https://news.ycombinator.com/item?id=50923985",
+    "also_in": [],
+    "summary": ""
+  },
+  {
     "title": "How to use evals to make GitHub Copilot more effective",
     "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
     "source_key": "rss",
@@ -33,6 +142,76 @@
     "discussion_url": "",
     "also_in": [],
     "summary": "Agentic AI Foundation VP Angie Jones explains why roughly 95% AI adoption barely moved shipping speed at Block, and how engineers can build, test, and secure agents of their own."
+  },
+  {
+    "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+    "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+    "source_key": "hackernews",
+    "source": "Hacker News",
+    "category": "noticia",
+    "created_at": "2026-12-16T16:53:55Z",
+    "score": 211,
+    "comments": 86,
+    "tags": [],
+    "author": "danvdb",
+    "discussion_url": "https://news.ycombinator.com/item?id=50922254",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "California Brown Pelican",
+    "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
+    "source_key": "rss",
+    "source": "Simon Willison",
+    "category": "engenharia",
+    "created_at": "2026-12-16T16:35:00Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [
+      "wildlife"
+    ],
+    "author": "",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "California Brown Pelican, in Pillar Point Harbor, CA, US It's bad news that we still have these glorious pelicans on our local beaches at this time of year. Ocean conditions mean food is scarce, and these birds should have returned to the south end of their range for breeding season. International B"
+  },
+  {
+    "title": "I Built a 60fps Three.js & Canvas Studio for 14 YouTube Shorts—Got 16.9K Views, 16 Subs, and Pulled the Plug",
+    "url": "https://dev.to/dj29/i-built-a-60fps-threejs-canvas-studio-for-14-youtube-shorts-got-169k-views-16-subs-and-pulled-4n49",
+    "source_key": "devto",
+    "source": "dev.to",
+    "category": "tutorial",
+    "created_at": "2026-12-16T16:24:34Z",
+    "score": 42,
+    "comments": 26,
+    "tags": [
+      "webdev",
+      "threejs",
+      "python",
+      "buildinpublic"
+    ],
+    "author": "Dhruv Jani",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "First upload went live on December 4. Less than two weeks later (12 days total), instead of editing..."
+  },
+  {
+    "title": "What Happens When RSA Encryption Actually Breaks",
+    "url": "https://www.freecodecamp.org/news/what-happens-when-rsa-encryption-actually-breaks/",
+    "source_key": "rss",
+    "source": "freeCodeCamp",
+    "category": "tutorial",
+    "created_at": "2026-12-16T16:15:40Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [
+      "cryptography",
+      "youtube"
+    ],
+    "author": "Beau Carnes",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "RSA-2048 protects a large part of the internet, and its security depends on integer factorization: multiplying two large prime numbers is easy, but factoring their 617-digit product back into those pr"
   },
   {
     "title": "Pixel: A React Toolkit for Pixel-Perfect Graphical Apps That Run Inside the Terminal",
@@ -118,7 +297,7 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-16T14:42:37Z",
-    "score": 35,
+    "score": 38,
     "comments": 5,
     "tags": [
       "react",
@@ -263,8 +442,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-16T13:56:07Z",
-    "score": 58,
-    "comments": 14,
+    "score": 74,
+    "comments": 16,
     "tags": [
       "typescript",
       "opensource",
@@ -316,19 +495,12 @@
     "url": "https://quin.fyi/posts/paperback-rust.html",
     "source_key": "lobsters",
     "source": "Lobsters",
-    "category": "projeto",
+    "category": "noticia",
     "created_at": "2026-12-16T11:11:30Z",
-    "score": 8,
-    "comments": 2,
+    "score": 14,
+    "comments": 5,
     "tags": [
-      "a11y",
-      "ai",
-      "android",
-      "c++",
-      "ios",
-      "programming",
-      "rust",
-      "show"
+      "rust"
     ],
     "author": "Quin",
     "discussion_url": "https://lobste.rs/s/vctghw/rewriting_paperback_rust_mostly_by_hand",
@@ -370,8 +542,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-16T10:14:21Z",
-    "score": 384,
-    "comments": 75,
+    "score": 442,
+    "comments": 86,
     "tags": [],
     "author": "Ericuka",
     "discussion_url": "https://news.ycombinator.com/item?id=50917360",
@@ -385,8 +557,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-16T08:37:07Z",
-    "score": 86,
-    "comments": 54,
+    "score": 93,
+    "comments": 67,
     "tags": [
       "ai",
       "mcp",
@@ -405,8 +577,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-16T07:31:42Z",
-    "score": 45,
-    "comments": 10,
+    "score": 48,
+    "comments": 12,
     "tags": [
       "discuss",
       "ai",
@@ -444,8 +616,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-16T05:53:03Z",
-    "score": 109,
-    "comments": 29,
+    "score": 114,
+    "comments": 32,
     "tags": [
       "discuss",
       "programming",
@@ -500,8 +672,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-16T01:42:12Z",
-    "score": 184,
-    "comments": 98,
+    "score": 191,
+    "comments": 101,
     "tags": [],
     "author": "fzliu",
     "discussion_url": "https://news.ycombinator.com/item?id=50913660",
@@ -515,8 +687,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-16T00:36:57Z",
-    "score": 1115,
-    "comments": 378,
+    "score": 1168,
+    "comments": 393,
     "tags": [],
     "author": "blueSky1989",
     "discussion_url": "https://news.ycombinator.com/item?id=50913048",
@@ -570,7 +742,7 @@
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-15T21:25:31Z",
-    "score": 13,
+    "score": 18,
     "comments": 2,
     "tags": [
       "finance",
@@ -723,6 +895,23 @@
     "summary": ""
   },
   {
+    "title": "azakhary/humanoit: Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+    "url": "https://github.com/azakhary/humanoit",
+    "source_key": "github",
+    "source": "GitHub",
+    "category": "repositorio",
+    "created_at": "2026-12-15T16:09:30Z",
+    "score": 656,
+    "comments": 0,
+    "tags": [
+      "javascript"
+    ],
+    "author": "azakhary",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation."
+  },
+  {
     "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
     "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
     "source_key": "rss",
@@ -769,8 +958,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-15T15:31:05Z",
-    "score": 291,
-    "comments": 48,
+    "score": 292,
+    "comments": 51,
     "tags": [],
     "author": "ksec",
     "discussion_url": "https://news.ycombinator.com/item?id=50906148",
@@ -784,7 +973,7 @@
     "source": "Hacker News",
     "category": "projeto",
     "created_at": "2026-12-15T15:21:50Z",
-    "score": 189,
+    "score": 195,
     "comments": 59,
     "tags": [],
     "author": "cleett",
@@ -799,8 +988,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-15T14:53:47Z",
-    "score": 504,
-    "comments": 186,
+    "score": 516,
+    "comments": 198,
     "tags": [
       "go"
     ],
@@ -953,8 +1142,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-15T13:09:15Z",
-    "score": 34,
-    "comments": 48,
+    "score": 43,
+    "comments": 52,
     "tags": [
       "aws",
       "security",
@@ -973,8 +1162,8 @@
     "source": "TabNews",
     "category": "noticia",
     "created_at": "2026-12-15T12:59:45Z",
-    "score": 10,
-    "comments": 10,
+    "score": 12,
+    "comments": 17,
     "tags": [],
     "author": "rfoel",
     "discussion_url": "",
@@ -1019,7 +1208,7 @@
     "category": "tutorial",
     "created_at": "2026-12-15T10:40:00Z",
     "score": 68,
-    "comments": 76,
+    "comments": 78,
     "tags": [
       "ai",
       "programming",
@@ -1077,7 +1266,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-15T09:45:49Z",
-    "score": 852,
+    "score": 1184,
     "comments": 0,
     "tags": [
       "codex",
@@ -1128,8 +1317,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-15T09:11:23Z",
-    "score": 99,
-    "comments": 78,
+    "score": 104,
+    "comments": 80,
     "tags": [
       "programming",
       "discuss",
@@ -1283,6 +1472,21 @@
     "summary": "Most teams don't push every dataset into one expensive database. They drop raw files into cheap storage, describe those files in a catalog, and let analysts query them with SQL whenever they need to."
   },
   {
+    "title": "IdentityCop/car-negotiation-skill",
+    "url": "https://github.com/IdentityCop/car-negotiation-skill",
+    "source_key": "github",
+    "source": "GitHub",
+    "category": "repositorio",
+    "created_at": "2026-12-15T00:43:49Z",
+    "score": 606,
+    "comments": 0,
+    "tags": [],
+    "author": "IdentityCop",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": ""
+  },
+  {
     "title": "Não fui um bom programador",
     "url": "https://www.tabnews.com.br/gneris/nao-fui-um-bom-programador",
     "source_key": "tabnews",
@@ -1290,7 +1494,7 @@
     "category": "noticia",
     "created_at": "2026-12-15T00:06:50Z",
     "score": 11,
-    "comments": 8,
+    "comments": 9,
     "tags": [],
     "author": "gneris",
     "discussion_url": "",
@@ -1304,21 +1508,27 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-15T00:03:35Z",
-    "score": 16896,
+    "score": 18636,
     "comments": 0,
     "tags": [
       "ai-agent",
       "claude",
       "computer-use",
+      "desktop-agent",
       "gemini",
+      "linux",
       "llm",
       "macos",
       "mcp",
       "open-source",
       "openai",
+      "screen-agent",
+      "skydive-alternative",
       "swift",
       "swiftui",
       "voice-assistant",
+      "voice-control",
+      "windows",
       "python"
     ],
     "author": "walidboulanouar",
@@ -1442,7 +1652,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-14T22:23:08Z",
-    "score": 2347,
+    "score": 2967,
     "comments": 0,
     "tags": [
       "ai-agent",
@@ -1539,7 +1749,7 @@
     "source": "Hacker News",
     "category": "projeto",
     "created_at": "2026-12-14T17:25:06Z",
-    "score": 227,
+    "score": 229,
     "comments": 28,
     "tags": [],
     "author": "james_impliu",
@@ -1823,7 +2033,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-14T13:26:22Z",
-    "score": 207,
+    "score": 208,
     "comments": 181,
     "tags": [],
     "author": "slissner",
@@ -1903,6 +2113,23 @@
     "summary": "Veyra — A cryptocurrency wallet prototype featuring post-quantum ML-DSA-65 signatures, AES-256 encryption, and a privacy-focused architecture."
   },
   {
+    "title": "vanwayplus/open_solved_jepa: Open 'Solved JEPA'",
+    "url": "https://github.com/vanwayplus/open_solved_jepa",
+    "source_key": "github",
+    "source": "GitHub",
+    "category": "repositorio",
+    "created_at": "2026-12-14T12:38:15Z",
+    "score": 666,
+    "comments": 0,
+    "tags": [
+      "python"
+    ],
+    "author": "vanwayplus",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Open 'Solved JEPA'"
+  },
+  {
     "title": "Fiz um sistema de vendas para cantina de igreja. É de graça, e o código é aberto.",
     "url": "https://www.tabnews.com.br/esmerio/fiz-um-sistema-de-vendas-para-cantina-de-igreja-e-de-graca-e-o-codigo-e-aberto",
     "source_key": "tabnews",
@@ -1924,8 +2151,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-14T11:52:31Z",
-    "score": 1773,
-    "comments": 280,
+    "score": 1775,
+    "comments": 281,
     "tags": [],
     "author": "tadhglewis",
     "discussion_url": "https://news.ycombinator.com/item?id=50888574",
@@ -2004,8 +2231,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-14T09:15:43Z",
-    "score": 67,
-    "comments": 50,
+    "score": 69,
+    "comments": 52,
     "tags": [
       "webdev",
       "productivity",
@@ -2074,7 +2301,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-14T05:09:41Z",
-    "score": 541,
+    "score": 623,
     "comments": 0,
     "tags": [
       "accelerometer",
@@ -2510,7 +2737,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-13T03:00:55Z",
-    "score": 926,
+    "score": 948,
     "comments": 0,
     "tags": [
       "agent-skill",
@@ -2694,7 +2921,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-12T17:49:42Z",
-    "score": 811,
+    "score": 834,
     "comments": 0,
     "tags": [
       "javascript"
@@ -2863,7 +3090,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-12T12:06:44Z",
-    "score": 752,
+    "score": 771,
     "comments": 0,
     "tags": [
       "0day",
@@ -2895,7 +3122,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-12T11:38:12Z",
-    "score": 1125,
+    "score": 1147,
     "comments": 0,
     "tags": [
       "swift"
@@ -2972,7 +3199,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-12T09:11:12Z",
-    "score": 692,
+    "score": 699,
     "comments": 0,
     "tags": [
       "antigravity",
@@ -3037,7 +3264,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-12T08:03:30Z",
-    "score": 1006,
+    "score": 1013,
     "comments": 0,
     "tags": [
       "python"
@@ -3080,7 +3307,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-12T03:51:51Z",
-    "score": 839,
+    "score": 843,
     "comments": 0,
     "tags": [
       "ai-coding",
@@ -3102,13 +3329,30 @@
     "summary": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI"
   },
   {
+    "title": "Dgkncn/antigravity-breakarmor: Google Antigravity (AGY) v4.5 一键满血直通部署套件（精简防截断规约 / 三阶段巩固 Hook / 自动更新冻结 / 异步实时健康悬浮窗 / 一键无损回滚） | nnnnbbbplus原创",
+    "url": "https://github.com/Dgkncn/antigravity-breakarmor",
+    "source_key": "github",
+    "source": "GitHub",
+    "category": "repositorio",
+    "created_at": "2026-12-12T02:50:44Z",
+    "score": 529,
+    "comments": 0,
+    "tags": [
+      "python"
+    ],
+    "author": "Dgkncn",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Google Antigravity (AGY) v4.5 一键满血直通部署套件（精简防截断规约 / 三阶段巩固 Hook / 自动更新冻结 / 异步实时健康悬浮窗 / 一键无损回滚） | nnnnbbbplus原创"
+  },
+  {
     "title": "anomalyco/blood: A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
     "url": "https://github.com/anomalyco/blood",
     "source_key": "github",
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-12T01:26:58Z",
-    "score": 2226,
+    "score": 2270,
     "comments": 0,
     "tags": [
       "algebraic-effects",
@@ -3208,7 +3452,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-11T22:53:47Z",
-    "score": 1027,
+    "score": 1028,
     "comments": 0,
     "tags": [
       "android",
@@ -3298,7 +3542,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-11T21:31:11Z",
-    "score": 1145,
+    "score": 1152,
     "comments": 0,
     "tags": [
       "ai-trading",
@@ -3348,7 +3592,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-11T20:58:48Z",
-    "score": 1842,
+    "score": 2016,
     "comments": 0,
     "tags": [
       "objective-c"
@@ -3365,7 +3609,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-11T20:35:36Z",
-    "score": 824,
+    "score": 837,
     "comments": 0,
     "tags": [
       "javascript"
@@ -3477,7 +3721,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-11T16:31:45Z",
-    "score": 2084,
+    "score": 2106,
     "comments": 0,
     "tags": [
       "c++"
@@ -3996,7 +4240,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-11T07:08:41Z",
-    "score": 710,
+    "score": 728,
     "comments": 0,
     "tags": [
       "html"
@@ -4013,7 +4257,7 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-11T07:08:23Z",
-    "score": 207,
+    "score": 208,
     "comments": 120,
     "tags": [
       "typescript",
@@ -4071,7 +4315,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-11T05:19:36Z",
-    "score": 554,
+    "score": 578,
     "comments": 0,
     "tags": [
       "agent-skills",
@@ -4108,7 +4352,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-11T04:21:45Z",
-    "score": 2891,
+    "score": 2949,
     "comments": 0,
     "tags": [
       "llama-cpp",
@@ -4876,7 +5120,7 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-10T08:02:14Z",
-    "score": 149,
+    "score": 151,
     "comments": 159,
     "tags": [
       "ai",
