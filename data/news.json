@@ -1,5 +1,71 @@
 [
   {
+    "title": "Rust Anything Automates Incremental Rust Migrations Using Behavioral Recording and Replay",
+    "url": "https://www.infoq.com/news/2026/12/automated-rust-transcoding/",
+    "source_key": "rss",
+    "source": "InfoQ",
+    "category": "noticia",
+    "created_at": "2026-12-17T06:06:00Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [
+      "rust",
+      "rewrite",
+      "automated",
+      "ai harness",
+      "development",
+      "architecture & design",
+      "news"
+    ],
+    "author": "Olimpiu Pop",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Rust Anything is an open-source harness and MCP server that guides coding agents in porting code to Rust. It records existing application behavior and blocks deployment until the Rust version matches every recorded case. Benchmarks show large speedups for CLI and server workloads, but slower single"
+  },
+  {
+    "title": "How to Make ANY Free Chatbot Work With Your Multi-File Codebase",
+    "url": "https://dev.to/reptclip/how-to-make-any-free-chatbot-work-with-your-multi-file-codebase-1h5n",
+    "source_key": "devto",
+    "source": "dev.to",
+    "category": "tutorial",
+    "created_at": "2026-12-17T04:37:23Z",
+    "score": 46,
+    "comments": 8,
+    "tags": [
+      "ai",
+      "productivity",
+      "programming",
+      "tutorial"
+    ],
+    "author": "EffessDev",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Every developer using free-tier chatbots runs into the same problem. You open ChatGPT, Claude, or..."
+  },
+  {
+    "title": "Linux privilege escalation on every kernel from v4.20",
+    "url": "https://seclists.org/oss-sec/2026/q4/1214",
+    "source_key": "hackernews",
+    "source": "Hacker News",
+    "category": "noticia",
+    "created_at": "2026-12-17T00:04:32Z",
+    "score": 367,
+    "comments": 129,
+    "tags": [
+      "linux",
+      "security"
+    ],
+    "author": "MarcScott",
+    "discussion_url": "https://news.ycombinator.com/item?id=50928210",
+    "also_in": [
+      {
+        "source": "Lobsters",
+        "url": "https://lobste.rs/s/vimp76/cve_2026_145930_dirty_wrap_linux"
+      }
+    ],
+    "summary": ""
+  },
+  {
     "title": "Datasette Enrichments (Datasette Advent Day 16)",
     "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
     "source_key": "rss",
@@ -20,20 +86,20 @@
     "summary": "Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions. The latest release adds support for Datasette Agent, so your agent can now suggest and configur"
   },
   {
-    "title": "CVE-2026-145930 \"Dirty Wrap\": Linux privilege escalation on every kernel from v4.20 (2018) to v7.4-rc6",
-    "url": "https://seclists.org/oss-sec/2026/q4/1214",
+    "title": "MariaDB Post-Auth RCE",
+    "url": "https://brosu.dev/posts/mariadb-postauth-rce/",
     "source_key": "lobsters",
     "source": "Lobsters",
     "category": "noticia",
-    "created_at": "2026-12-16T22:54:22Z",
-    "score": 6,
+    "created_at": "2026-12-16T23:22:38Z",
+    "score": 5,
     "comments": 0,
     "tags": [
-      "linux",
+      "databases",
       "security"
     ],
-    "author": "DeepLogin",
-    "discussion_url": "https://lobste.rs/s/vimp76/cve_2026_145930_dirty_wrap_linux",
+    "author": "Helithumper",
+    "discussion_url": "https://lobste.rs/s/j1j1k4/mariadb_post_auth_rce",
     "also_in": [],
     "summary": ""
   },
@@ -59,13 +125,32 @@
     "summary": "xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms"
   },
   {
+    "title": "Introducing Contributor Cohorts",
+    "url": "https://www.freecodecamp.org/news/introducing-contributor-cohorts/",
+    "source_key": "rss",
+    "source": "freeCodeCamp",
+    "category": "tutorial",
+    "created_at": "2026-12-16T21:57:46Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [
+      "freecodecamp.org",
+      "community",
+      "open source"
+    ],
+    "author": "Naomi Carrigan",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Contributor Cohorts are freeCodeCamp's new program for people who want to start contributing to our codebase, and eventually grow into long-term collaborators. Over 12 weeks, you'll get comfortable wi"
+  },
+  {
     "title": "X.Org Server 26.1 Released (First Major In Five Years)",
     "url": "https://www.phoronix.com/news/X.Org-Server-26.1",
     "source_key": "lobsters",
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-16T21:47:54Z",
-    "score": 8,
+    "score": 21,
     "comments": 0,
     "tags": [
       "linux"
@@ -82,8 +167,8 @@
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-16T21:17:52Z",
-    "score": 7,
-    "comments": 1,
+    "score": 12,
+    "comments": 3,
     "tags": [
       "linux",
       "performance"
@@ -94,14 +179,91 @@
     "summary": ""
   },
   {
+    "title": "Termina: a lightweight Warp-style terminal",
+    "url": "https://lyra-website.avrame.workers.dev/blog/termina/",
+    "source_key": "lobsters",
+    "source": "Lobsters",
+    "category": "projeto",
+    "created_at": "2026-12-16T20:35:15Z",
+    "score": 10,
+    "comments": 1,
+    "tags": [
+      "programming",
+      "show"
+    ],
+    "author": "avi_e",
+    "discussion_url": "https://lobste.rs/s/nn74rz/termina_lightweight_warp_style_terminal",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "Upcoming Critical PHP Security Release",
+    "url": "https://www.php.net/archive/2026.php",
+    "source_key": "hackernews",
+    "source": "Hacker News",
+    "category": "noticia",
+    "created_at": "2026-12-16T19:56:01Z",
+    "score": 248,
+    "comments": 143,
+    "tags": [
+      "php",
+      "security"
+    ],
+    "author": "xd",
+    "discussion_url": "https://news.ycombinator.com/item?id=50925121",
+    "also_in": [
+      {
+        "source": "Lobsters",
+        "url": "https://lobste.rs/s/ir1lv5/upcoming_critical_php_security_release"
+      }
+    ],
+    "summary": ""
+  },
+  {
+    "title": "HeimdallOS: why we forked Talos Linux",
+    "url": "https://www.linkedin.com/pulse/heimdallos-why-we-forked-talos-linux-whats-new-release-timur-tukaev-jzz7e",
+    "source_key": "lobsters",
+    "source": "Lobsters",
+    "category": "noticia",
+    "created_at": "2026-12-16T19:45:28Z",
+    "score": 6,
+    "comments": 1,
+    "tags": [
+      "linux",
+      "release"
+    ],
+    "author": "rwdf",
+    "discussion_url": "https://lobste.rs/s/kcftxg/heimdallos_why_we_forked_talos_linux",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "A native API for Linux configuration: varlink + systemd",
+    "url": "https://lwn.net/SubscriberLink/1107815/7c8f3ad429e15f54/",
+    "source_key": "lobsters",
+    "source": "Lobsters",
+    "category": "noticia",
+    "created_at": "2026-12-16T18:58:22Z",
+    "score": 7,
+    "comments": 3,
+    "tags": [
+      "linux",
+      "systemd"
+    ],
+    "author": "vinipsmaker",
+    "discussion_url": "https://lobste.rs/s/h3xgpc/native_api_for_linux_configuration",
+    "also_in": [],
+    "summary": ""
+  },
+  {
     "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
     "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
     "source_key": "hackernews",
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-16T18:45:47Z",
-    "score": 256,
-    "comments": 74,
+    "score": 346,
+    "comments": 85,
     "tags": [],
     "author": "wondersky",
     "discussion_url": "https://news.ycombinator.com/item?id=50923985",
@@ -150,8 +312,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-16T16:53:55Z",
-    "score": 211,
-    "comments": 86,
+    "score": 220,
+    "comments": 88,
     "tags": [],
     "author": "danvdb",
     "discussion_url": "https://news.ycombinator.com/item?id=50922254",
@@ -182,8 +344,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-16T16:24:34Z",
-    "score": 42,
-    "comments": 26,
+    "score": 53,
+    "comments": 30,
     "tags": [
       "webdev",
       "threejs",
@@ -224,8 +386,8 @@
     "comments": 0,
     "tags": [
       "typescript",
-      "web development",
       "react",
+      "web development",
       "cli",
       "development",
       "news"
@@ -267,22 +429,22 @@
     "tags": [
       "kotlin",
       "typescript",
-      "software engineering",
-      "iphone",
-      "rust",
       "ai coding agents",
-      "swift",
-      "ai architecture",
-      "text editor",
-      "go language",
-      "agent communication protocol",
-      ".net",
+      "rust",
       "smartphone",
-      "github",
+      "iphone",
+      "software engineering",
+      ".net",
       "distributed systems",
-      "development",
-      "architecture & design",
+      "agent communication protocol",
+      "github",
+      "text editor",
+      "swift",
+      "go language",
+      "ai architecture",
       "ai, ml & data engineering",
+      "architecture & design",
+      "development",
       "news"
     ],
     "author": "Leela Kumili",
@@ -297,8 +459,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-16T14:42:37Z",
-    "score": 38,
-    "comments": 5,
+    "score": 44,
+    "comments": 15,
     "tags": [
       "react",
       "javascript",
@@ -324,6 +486,23 @@
     "discussion_url": "",
     "also_in": [],
     "summary": ""
+  },
+  {
+    "title": "SirilLM/siri-llm: Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+    "url": "https://github.com/SirilLM/siri-llm",
+    "source_key": "github",
+    "source": "GitHub",
+    "category": "repositorio",
+    "created_at": "2026-12-16T14:01:50Z",
+    "score": 819,
+    "comments": 0,
+    "tags": [
+      "javascript"
+    ],
+    "author": "SirilLM",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型"
   },
   {
     "title": "A year in milliseconds: 2026 Radar Year in Review",
@@ -442,8 +621,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-16T13:56:07Z",
-    "score": 74,
-    "comments": 16,
+    "score": 83,
+    "comments": 23,
     "tags": [
       "typescript",
       "opensource",
@@ -480,7 +659,7 @@
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-16T12:55:53Z",
-    "score": 5,
+    "score": 6,
     "comments": 0,
     "tags": [
       "linux"
@@ -497,8 +676,8 @@
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-16T11:11:30Z",
-    "score": 14,
-    "comments": 5,
+    "score": 16,
+    "comments": 8,
     "tags": [
       "rust"
     ],
@@ -542,8 +721,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-16T10:14:21Z",
-    "score": 442,
-    "comments": 86,
+    "score": 468,
+    "comments": 87,
     "tags": [],
     "author": "Ericuka",
     "discussion_url": "https://news.ycombinator.com/item?id=50917360",
@@ -557,8 +736,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-16T08:37:07Z",
-    "score": 93,
-    "comments": 67,
+    "score": 99,
+    "comments": 74,
     "tags": [
       "ai",
       "mcp",
@@ -577,7 +756,7 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-16T07:31:42Z",
-    "score": 48,
+    "score": 50,
     "comments": 12,
     "tags": [
       "discuss",
@@ -616,8 +795,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-16T05:53:03Z",
-    "score": 114,
-    "comments": 32,
+    "score": 116,
+    "comments": 36,
     "tags": [
       "discuss",
       "programming",
@@ -687,8 +866,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-16T00:36:57Z",
-    "score": 1168,
-    "comments": 393,
+    "score": 1185,
+    "comments": 399,
     "tags": [],
     "author": "blueSky1989",
     "discussion_url": "https://news.ycombinator.com/item?id=50913048",
@@ -901,7 +1080,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-15T16:09:30Z",
-    "score": 656,
+    "score": 1074,
     "comments": 0,
     "tags": [
       "javascript"
@@ -958,7 +1137,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-15T15:31:05Z",
-    "score": 292,
+    "score": 295,
     "comments": 51,
     "tags": [],
     "author": "ksec",
@@ -988,21 +1167,19 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-15T14:53:47Z",
-    "score": 516,
-    "comments": 198,
-    "tags": [
-      "go"
-    ],
+    "score": 521,
+    "comments": 199,
+    "tags": [],
     "author": "technics256",
     "discussion_url": "https://news.ycombinator.com/item?id=50905666",
     "also_in": [
       {
-        "source": "Lobsters",
-        "url": "https://lobste.rs/s/3dxee8/go_contributions_llm_era"
-      },
-      {
         "source": "Go Blog",
         "url": "https://go.dev/blog/llm-era"
+      },
+      {
+        "source": "Lobsters",
+        "url": "https://lobste.rs/s/3dxee8/go_contributions_llm_era"
       }
     ],
     "summary": "Expectations of and policy for LLM-generated contributions to Go."
@@ -1142,8 +1319,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-15T13:09:15Z",
-    "score": 43,
-    "comments": 52,
+    "score": 50,
+    "comments": 59,
     "tags": [
       "aws",
       "security",
@@ -1208,7 +1385,7 @@
     "category": "tutorial",
     "created_at": "2026-12-15T10:40:00Z",
     "score": 68,
-    "comments": 78,
+    "comments": 79,
     "tags": [
       "ai",
       "programming",
@@ -1260,13 +1437,13 @@
     "summary": "AWS has introduced a fully managed integration between Amazon Aurora PostgreSQL and Amazon S3 Tables currently in preview. It continuously replicates data from Aurora PostgreSQL to S3 Tables in the open Apache Iceberg format, eliminating the need for developers to build and maintain their own data p"
   },
   {
-    "title": "lymvista/DeskDive: Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+    "title": "lymvista/DeskDive: Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
     "url": "https://github.com/lymvista/DeskDive",
     "source_key": "github",
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-15T09:45:49Z",
-    "score": 1184,
+    "score": 1604,
     "comments": 0,
     "tags": [
       "codex",
@@ -1291,7 +1468,7 @@
     "author": "lymvista",
     "discussion_url": "",
     "also_in": [],
-    "summary": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP."
+    "summary": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP."
   },
   {
     "title": "I Already Had OpenSSH",
@@ -1317,8 +1494,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-15T09:11:23Z",
-    "score": 104,
-    "comments": 80,
+    "score": 114,
+    "comments": 84,
     "tags": [
       "programming",
       "discuss",
@@ -1478,7 +1655,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-15T00:43:49Z",
-    "score": 606,
+    "score": 630,
     "comments": 0,
     "tags": [],
     "author": "IdentityCop",
@@ -1493,7 +1670,7 @@
     "source": "TabNews",
     "category": "noticia",
     "created_at": "2026-12-15T00:06:50Z",
-    "score": 11,
+    "score": 12,
     "comments": 9,
     "tags": [],
     "author": "gneris",
@@ -1508,7 +1685,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-15T00:03:35Z",
-    "score": 18636,
+    "score": 21675,
     "comments": 0,
     "tags": [
       "ai-agent",
@@ -1652,7 +1829,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-14T22:23:08Z",
-    "score": 2967,
+    "score": 3739,
     "comments": 0,
     "tags": [
       "ai-agent",
@@ -1817,6 +1994,43 @@
     "discussion_url": "",
     "also_in": [],
     "summary": ""
+  },
+  {
+    "title": "nexu-io/opentv: 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Clau",
+    "url": "https://github.com/nexu-io/opentv",
+    "source_key": "github",
+    "source": "GitHub",
+    "category": "repositorio",
+    "created_at": "2026-12-14T16:35:31Z",
+    "score": 718,
+    "comments": 0,
+    "tags": [
+      "agent-skills",
+      "ai-agents",
+      "ai-video",
+      "claude-code",
+      "codex",
+      "deepseek",
+      "deepseek-harness",
+      "dramabox",
+      "dsh",
+      "dsh-plugin",
+      "ffmpeg",
+      "higgsfield-alternative",
+      "libtv-alternative",
+      "local-first",
+      "mcp",
+      "minimax",
+      "motion-comic",
+      "reelshort",
+      "short-drama",
+      "video-generation",
+      "typescript"
+    ],
+    "author": "nexu-io",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok."
   },
   {
     "title": "LLM Memory Calculator",
@@ -2013,7 +2227,7 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-14T13:49:40Z",
-    "score": 30,
+    "score": 31,
     "comments": 2,
     "tags": [
       "voiceai",
@@ -2033,7 +2247,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-14T13:26:22Z",
-    "score": 208,
+    "score": 210,
     "comments": 181,
     "tags": [],
     "author": "slissner",
@@ -2119,7 +2333,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-14T12:38:15Z",
-    "score": 666,
+    "score": 729,
     "comments": 0,
     "tags": [
       "python"
@@ -2186,7 +2400,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-14T10:40:24Z",
-    "score": 548,
+    "score": 549,
     "comments": 231,
     "tags": [],
     "author": "paulgdp",
@@ -2231,8 +2445,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-14T09:15:43Z",
-    "score": 69,
-    "comments": 52,
+    "score": 80,
+    "comments": 61,
     "tags": [
       "webdev",
       "productivity",
@@ -2301,7 +2515,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-14T05:09:41Z",
-    "score": 623,
+    "score": 645,
     "comments": 0,
     "tags": [
       "accelerometer",
@@ -2330,7 +2544,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-14T00:31:21Z",
-    "score": 333,
+    "score": 334,
     "comments": 126,
     "tags": [],
     "author": "cyphar",
@@ -2412,7 +2626,7 @@
     "source": "Stack Overflow",
     "category": "pergunta",
     "created_at": "2026-12-13T22:54:04Z",
-    "score": 7,
+    "score": 6,
     "comments": 3,
     "tags": [
       "python",
@@ -2470,7 +2684,7 @@
     "category": "noticia",
     "created_at": "2026-12-13T19:39:58Z",
     "score": 665,
-    "comments": 347,
+    "comments": 348,
     "tags": [],
     "author": "ADevWithAnIdea",
     "discussion_url": "https://news.ycombinator.com/item?id=50880229",
@@ -2737,7 +2951,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-13T03:00:55Z",
-    "score": 948,
+    "score": 994,
     "comments": 0,
     "tags": [
       "agent-skill",
@@ -2921,7 +3135,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-12T17:49:42Z",
-    "score": 834,
+    "score": 843,
     "comments": 0,
     "tags": [
       "javascript"
@@ -3090,7 +3304,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-12T12:06:44Z",
-    "score": 771,
+    "score": 783,
     "comments": 0,
     "tags": [
       "0day",
@@ -3122,7 +3336,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-12T11:38:12Z",
-    "score": 1147,
+    "score": 1209,
     "comments": 0,
     "tags": [
       "swift"
@@ -3140,7 +3354,7 @@
     "category": "tutorial",
     "created_at": "2026-12-12T10:34:36Z",
     "score": 76,
-    "comments": 87,
+    "comments": 89,
     "tags": [
       "discuss",
       "beginners",
@@ -3199,7 +3413,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-12T09:11:12Z",
-    "score": 699,
+    "score": 712,
     "comments": 0,
     "tags": [
       "antigravity",
@@ -3264,7 +3478,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-12T08:03:30Z",
-    "score": 1013,
+    "score": 1052,
     "comments": 0,
     "tags": [
       "python"
@@ -3307,7 +3521,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-12T03:51:51Z",
-    "score": 843,
+    "score": 869,
     "comments": 0,
     "tags": [
       "ai-coding",
@@ -3352,7 +3566,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-12T01:26:58Z",
-    "score": 2270,
+    "score": 2300,
     "comments": 0,
     "tags": [
       "algebraic-effects",
@@ -3452,7 +3666,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-11T22:53:47Z",
-    "score": 1028,
+    "score": 1038,
     "comments": 0,
     "tags": [
       "android",
@@ -3542,7 +3756,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-11T21:31:11Z",
-    "score": 1152,
+    "score": 1153,
     "comments": 0,
     "tags": [
       "ai-trading",
@@ -3592,7 +3806,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-11T20:58:48Z",
-    "score": 2016,
+    "score": 2189,
     "comments": 0,
     "tags": [
       "objective-c"
@@ -3609,7 +3823,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-11T20:35:36Z",
-    "score": 837,
+    "score": 855,
     "comments": 0,
     "tags": [
       "javascript"
@@ -3647,7 +3861,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-11T17:12:56Z",
-    "score": 231,
+    "score": 232,
     "comments": 43,
     "tags": [],
     "author": "mrkn1",
@@ -3721,7 +3935,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-11T16:31:45Z",
-    "score": 2106,
+    "score": 2138,
     "comments": 0,
     "tags": [
       "c++"
@@ -3738,8 +3952,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-11T16:20:24Z",
-    "score": 45,
-    "comments": 18,
+    "score": 46,
+    "comments": 22,
     "tags": [
       "ai",
       "python",
@@ -3852,7 +4066,7 @@
     "category": "tutorial",
     "created_at": "2026-12-11T14:40:19Z",
     "score": 78,
-    "comments": 68,
+    "comments": 69,
     "tags": [
       "javascript",
       "webdev",
@@ -4103,7 +4317,7 @@
     "category": "carreira",
     "created_at": "2026-12-11T08:58:12Z",
     "score": 53,
-    "comments": 27,
+    "comments": 28,
     "tags": [
       "hackathon",
       "ai",
@@ -4240,7 +4454,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-11T07:08:41Z",
-    "score": 728,
+    "score": 753,
     "comments": 0,
     "tags": [
       "html"
@@ -4257,7 +4471,7 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-11T07:08:23Z",
-    "score": 208,
+    "score": 209,
     "comments": 120,
     "tags": [
       "typescript",
@@ -4337,7 +4551,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-11T05:00:21Z",
-    "score": 1166,
+    "score": 1168,
     "comments": 203,
     "tags": [],
     "author": "lxe",
@@ -4352,7 +4566,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-11T04:21:45Z",
-    "score": 2949,
+    "score": 3557,
     "comments": 0,
     "tags": [
       "llama-cpp",
@@ -5037,8 +5251,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-10T09:36:13Z",
-    "score": 119,
-    "comments": 55,
+    "score": 120,
+    "comments": 57,
     "tags": [
       "discuss",
       "programming",
