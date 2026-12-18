@@ -1,5 +1,124 @@
 [
   {
+    "title": "Quoting Gilad Edelman",
+    "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+    "source_key": "rss",
+    "source": "Simon Willison",
+    "category": "engenharia",
+    "created_at": "2026-12-18T00:27:27Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [
+      "ai-ethics",
+      "ai",
+      "llms",
+      "writing",
+      "ai-misuse",
+      "generative-ai"
+    ],
+    "author": "",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world … only to lose their"
+  },
+  {
+    "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+    "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+    "source_key": "rss",
+    "source": "GitHub Blog",
+    "category": "noticia",
+    "created_at": "2026-12-17T23:34:10Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [
+      "ai & ml",
+      "github copilot",
+      "ai",
+      "ai models",
+      "code review",
+      "automation"
+    ],
+    "author": "Cami Williams",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The Git"
+  },
+  {
+    "title": "Release: TypeScript vscode-typescript/v1.1.0",
+    "url": "https://github.com/microsoft/TypeScript/releases/tag/vscode-typescript%2Fv1.1.0",
+    "source_key": "rss",
+    "source": "Release: TypeScript",
+    "category": "release",
+    "created_at": "2026-12-17T23:00:55Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [],
+    "author": "typescript-automation[bot]",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Bundles TypeScript 7.1.2 from commit 936387e ."
+  },
+  {
+    "title": "UK mountains in the Grand Canyon",
+    "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+    "source_key": "rss",
+    "source": "Simon Willison",
+    "category": "engenharia",
+    "created_at": "2026-12-17T22:32:19Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [
+      "gpt",
+      "vibe-coding",
+      "tools",
+      "geospatial",
+      "ai",
+      "llms",
+      "generative-ai"
+    ],
+    "author": "",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mountain range near where I grew up in Gloucestershire - would fit into the hole. T"
+  },
+  {
+    "title": "5 years and 100Gb of offline web browsing",
+    "url": "https://ploum.net/2026-12-17-5years-offpunk.html",
+    "source_key": "lobsters",
+    "source": "Lobsters",
+    "category": "noticia",
+    "created_at": "2026-12-17T22:07:05Z",
+    "score": 7,
+    "comments": 0,
+    "tags": [
+      "browsers",
+      "web"
+    ],
+    "author": "robalex",
+    "discussion_url": "https://lobste.rs/s/fwhrhu/5_years_100gb_offline_web_browsing",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "Advent of Kludge",
+    "url": "https://aoeu.us/advent-of-kludge/",
+    "source_key": "lobsters",
+    "source": "Lobsters",
+    "category": "projeto",
+    "created_at": "2026-12-17T21:36:31Z",
+    "score": 5,
+    "comments": 1,
+    "tags": [
+      "programming",
+      "satire",
+      "show"
+    ],
+    "author": "aoeu",
+    "discussion_url": "https://lobste.rs/s/exmgsj/advent_kludge",
+    "also_in": [],
+    "summary": ""
+  },
+  {
     "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
     "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
     "source_key": "rss",
@@ -35,7 +154,39 @@
     "summary": "Downloads are available on npm ."
   },
   {
-    "title": "Google ML Kit Decisions API Brings Fast Text- and Image-based Decisions to Android",
+    "title": "Keycloak authentication bypass/account takeover vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+    "source_key": "hackernews",
+    "source": "Hacker News",
+    "category": "noticia",
+    "created_at": "2026-12-17T20:44:55Z",
+    "score": 269,
+    "comments": 64,
+    "tags": [],
+    "author": "mahmoudimus",
+    "discussion_url": "https://news.ycombinator.com/item?id=50942394",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "Offpunk, an offline-first command-line browser",
+    "url": "https://offpunk.net/index.html",
+    "source_key": "lobsters",
+    "source": "Lobsters",
+    "category": "noticia",
+    "created_at": "2026-12-17T20:06:27Z",
+    "score": 14,
+    "comments": 1,
+    "tags": [
+      "browsers"
+    ],
+    "author": "sloanelybutsurely",
+    "discussion_url": "https://lobste.rs/s/q7ksw3/offpunk_offline_first_command_line",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "Google ML Kit Decisions API Brings Fast Text- and Image-Based Decisions to Android",
     "url": "https://www.infoq.com/news/2026/12/google-ml-kit-decisions-alpha/",
     "source_key": "rss",
     "source": "InfoQ",
@@ -44,9 +195,9 @@
     "score": 0,
     "comments": 0,
     "tags": [
+      "machine learning",
       "mobile",
       "large language models",
-      "machine learning",
       "on-device inference",
       "google",
       "architecture & design",
@@ -110,8 +261,8 @@
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-17T17:19:20Z",
-    "score": 21,
-    "comments": 2,
+    "score": 28,
+    "comments": 6,
     "tags": [
       "linux",
       "virtualization"
@@ -173,7 +324,7 @@
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-17T14:30:04Z",
-    "score": 7,
+    "score": 8,
     "comments": 1,
     "tags": [
       "formalmethods",
@@ -192,8 +343,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-17T14:22:02Z",
-    "score": 205,
-    "comments": 76,
+    "score": 224,
+    "comments": 89,
     "tags": [],
     "author": "petecooper",
     "discussion_url": "https://news.ycombinator.com/item?id=50936130",
@@ -256,9 +407,9 @@
     "comments": 0,
     "tags": [
       "typescript",
+      "react",
       "javascript",
       "web development",
-      "react",
       "development",
       "news"
     ],
@@ -278,12 +429,12 @@
     "comments": 0,
     "tags": [
       "collaboration",
-      "trust",
-      "agile conferences",
       "psychological safety",
-      "model",
+      "agile conferences",
+      "trust",
       "human in the loop",
       "artificial intelligence",
+      "model",
       "culture & methods",
       "ai, ml & data engineering",
       "news"
@@ -300,8 +451,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-17T09:00:29Z",
-    "score": 39,
-    "comments": 3,
+    "score": 41,
+    "comments": 4,
     "tags": [
       "kubernetes",
       "docker",
@@ -381,7 +532,7 @@
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-17T06:02:31Z",
-    "score": 53,
+    "score": 57,
     "comments": 4,
     "tags": [
       "culture",
@@ -440,8 +591,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-17T01:12:08Z",
-    "score": 286,
-    "comments": 88,
+    "score": 290,
+    "comments": 93,
     "tags": [],
     "author": "wondersky",
     "discussion_url": "https://news.ycombinator.com/item?id=50928992",
@@ -498,8 +649,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-17T00:04:32Z",
-    "score": 630,
-    "comments": 271,
+    "score": 639,
+    "comments": 281,
     "tags": [
       "linux",
       "security"
@@ -543,6 +694,21 @@
     "discussion_url": "",
     "also_in": [],
     "summary": "The rustup team has published a new point release of rustup, 1.29.4. Rustup is the recommended tool to install Rust , a programming language that empowers everyone to build reliable and efficient software. What's new in rustup 1.29.4 This is a small release which brings the following changes: rustls"
+  },
+  {
+    "title": "Go, 256-bit ECC, and Post-Quantum Cryptography",
+    "url": "https://go.dev/blog/go-256ecc-pqc",
+    "source_key": "rss",
+    "source": "Go Blog",
+    "category": "noticia",
+    "created_at": "2026-12-17T00:00:00Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [],
+    "author": "Filippo Valsorda (Geomys) and Neal Patel (Google)",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "How the latest Go release incorporates the NSA’s guidance towards post-quantum cryptography."
   },
   {
     "title": "Datasette Enrichments (Datasette Advent Day 16)",
@@ -623,14 +789,31 @@
     "summary": "Contributor Cohorts are freeCodeCamp's new program for people who want to start contributing to our codebase, and eventually grow into long-term collaborators. Over 12 weeks, you'll get comfortable wi"
   },
   {
+    "title": "xzx34/PaperDraw: PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
+    "url": "https://github.com/xzx34/PaperDraw",
+    "source_key": "github",
+    "source": "GitHub",
+    "category": "repositorio",
+    "created_at": "2026-12-16T21:50:17Z",
+    "score": 629,
+    "comments": 0,
+    "tags": [
+      "python"
+    ],
+    "author": "xzx34",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex"
+  },
+  {
     "title": "X.Org Server 26.1 Released (First Major In Five Years)",
     "url": "https://www.phoronix.com/news/X.Org-Server-26.1",
     "source_key": "lobsters",
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-16T21:47:54Z",
-    "score": 42,
-    "comments": 7,
+    "score": 43,
+    "comments": 8,
     "tags": [
       "linux"
     ],
@@ -682,12 +865,9 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-16T19:56:01Z",
-    "score": 369,
-    "comments": 233,
-    "tags": [
-      "php",
-      "security"
-    ],
+    "score": 371,
+    "comments": 234,
+    "tags": [],
     "author": "xd",
     "discussion_url": "https://news.ycombinator.com/item?id=50925121",
     "also_in": [
@@ -741,7 +921,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-16T18:45:47Z",
-    "score": 422,
+    "score": 424,
     "comments": 104,
     "tags": [],
     "author": "wondersky",
@@ -807,7 +987,7 @@
     "category": "noticia",
     "created_at": "2026-12-16T16:53:55Z",
     "score": 233,
-    "comments": 96,
+    "comments": 99,
     "tags": [],
     "author": "danvdb",
     "discussion_url": "https://news.ycombinator.com/item?id=50922254",
@@ -838,8 +1018,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-16T16:24:34Z",
-    "score": 64,
-    "comments": 33,
+    "score": 67,
+    "comments": 34,
     "tags": [
       "webdev",
       "threejs",
@@ -953,8 +1133,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-16T14:42:37Z",
-    "score": 51,
-    "comments": 18,
+    "score": 58,
+    "comments": 19,
     "tags": [
       "react",
       "javascript",
@@ -988,7 +1168,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-16T14:01:50Z",
-    "score": 1466,
+    "score": 1564,
     "comments": 0,
     "tags": [
       "javascript"
@@ -1115,7 +1295,7 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-16T13:56:07Z",
-    "score": 88,
+    "score": 89,
     "comments": 26,
     "tags": [
       "typescript",
@@ -1145,6 +1325,28 @@
     "discussion_url": "https://lobste.rs/s/lo7f9k/nftables_named_sets_counting_things_some",
     "also_in": [],
     "summary": ""
+  },
+  {
+    "title": "TiElixir/blender-anything: Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+    "url": "https://github.com/TiElixir/blender-anything",
+    "source_key": "github",
+    "source": "GitHub",
+    "category": "repositorio",
+    "created_at": "2026-12-16T12:56:18Z",
+    "score": 610,
+    "comments": 0,
+    "tags": [
+      "3d-reconstruction",
+      "agent-skills",
+      "blender",
+      "camera-tracking",
+      "claude-code",
+      "python"
+    ],
+    "author": "TiElixir",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses."
   },
   {
     "title": "Realtime Linux Beyond PREEMPT_RT: A Gentle Introduction to Xenomai",
@@ -1215,7 +1417,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-16T10:14:21Z",
-    "score": 485,
+    "score": 486,
     "comments": 93,
     "tags": [],
     "author": "Ericuka",
@@ -1230,8 +1432,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-16T08:37:07Z",
-    "score": 109,
-    "comments": 102,
+    "score": 112,
+    "comments": 107,
     "tags": [
       "ai",
       "mcp",
@@ -1257,6 +1459,27 @@
     "discussion_url": "",
     "also_in": [],
     "summary": "Explore the latest Chrome Web Store updates, including API v2 expansion, Editors' choice, dark mode, privacy changes, and expanded country support."
+  },
+  {
+    "title": "yushu-ing/MacOverseas: 【Mac外区伴侣】专为中国大陆 Mac 打造的原生外区生态体检与解锁启动台（Liquid Glass）",
+    "url": "https://github.com/yushu-ing/MacOverseas",
+    "source_key": "github",
+    "source": "GitHub",
+    "category": "repositorio",
+    "created_at": "2026-12-16T07:40:07Z",
+    "score": 552,
+    "comments": 0,
+    "tags": [
+      "cat-app",
+      "liquid-glass",
+      "macos",
+      "swiftui",
+      "swift"
+    ],
+    "author": "yushu-ing",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "【Mac外区伴侣】专为中国大陆 Mac 打造的原生外区生态体检与解锁启动台（Liquid Glass）"
   },
   {
     "title": "Nobody Orders the Documentation ☕",
@@ -1369,14 +1592,31 @@
     "summary": ""
   },
   {
+    "title": "naklecha/caramel-2: Caramel-2, a voice model that runs on your MacBook",
+    "url": "https://github.com/naklecha/caramel-2",
+    "source_key": "github",
+    "source": "GitHub",
+    "category": "repositorio",
+    "created_at": "2026-12-16T01:37:29Z",
+    "score": 682,
+    "comments": 0,
+    "tags": [
+      "python"
+    ],
+    "author": "naklecha",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Caramel-2, a voice model that runs on your MacBook"
+  },
+  {
     "title": "We call upon Congress to protect open source and open-weight A.I.",
     "url": "https://openintelligence.foundation/protect-open-models/",
     "source_key": "hackernews",
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-16T00:36:57Z",
-    "score": 1218,
-    "comments": 407,
+    "score": 1224,
+    "comments": 409,
     "tags": [],
     "author": "blueSky1989",
     "discussion_url": "https://news.ycombinator.com/item?id=50913048",
@@ -1589,7 +1829,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-15T16:09:30Z",
-    "score": 1554,
+    "score": 1634,
     "comments": 0,
     "tags": [
       "javascript"
@@ -1676,7 +1916,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-15T14:53:47Z",
-    "score": 526,
+    "score": 527,
     "comments": 199,
     "tags": [],
     "author": "technics256",
@@ -1828,8 +2068,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-15T13:09:15Z",
-    "score": 60,
-    "comments": 81,
+    "score": 64,
+    "comments": 82,
     "tags": [
       "aws",
       "security",
@@ -1893,8 +2133,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-15T10:40:00Z",
-    "score": 69,
-    "comments": 84,
+    "score": 70,
+    "comments": 85,
     "tags": [
       "ai",
       "programming",
@@ -1952,7 +2192,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-15T09:45:49Z",
-    "score": 2186,
+    "score": 2299,
     "comments": 0,
     "tags": [
       "codex",
@@ -2003,7 +2243,7 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-15T09:11:23Z",
-    "score": 126,
+    "score": 129,
     "comments": 101,
     "tags": [
       "programming",
@@ -2091,6 +2331,43 @@
     "discussion_url": "",
     "also_in": [],
     "summary": "64-bit atomic min and max, unsafe features in chrome://gpu, force WebGPU adapter flag, WebGPU opt-out for Android WebView apps, and more."
+  },
+  {
+    "title": "icodehq/icode-dive: Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Code, Codex, Gemini CLI, Cursor, GitHub Cop",
+    "url": "https://github.com/icodehq/icode-dive",
+    "source_key": "github",
+    "source": "GitHub",
+    "category": "repositorio",
+    "created_at": "2026-12-15T07:17:07Z",
+    "score": 545,
+    "comments": 0,
+    "tags": [
+      "chatgpt",
+      "claude-code",
+      "codex",
+      "computer-use",
+      "desktop-agent",
+      "desktop-automation",
+      "electron",
+      "gemini-live",
+      "hyprland",
+      "linux",
+      "macos",
+      "ollama",
+      "omarchy",
+      "openai-skydive",
+      "openrouter",
+      "skydive",
+      "skydive-alternative",
+      "voice-assistant",
+      "voice-control",
+      "windows",
+      "go"
+    ],
+    "author": "icodehq",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, Goose, OpenCode and Pi."
   },
   {
     "title": "Trouble using lambdify with sympy diff to graph gradient with quiver",
@@ -2194,7 +2471,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-15T00:43:49Z",
-    "score": 670,
+    "score": 680,
     "comments": 0,
     "tags": [],
     "author": "IdentityCop",
@@ -2224,7 +2501,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-15T00:03:35Z",
-    "score": 25424,
+    "score": 26049,
     "comments": 0,
     "tags": [
       "ai-agent",
@@ -2368,7 +2645,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-14T22:23:08Z",
-    "score": 4698,
+    "score": 4845,
     "comments": 0,
     "tags": [
       "ai-agent",
@@ -2541,7 +2818,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-14T16:35:31Z",
-    "score": 1002,
+    "score": 1052,
     "comments": 0,
     "tags": [
       "agent-skills",
@@ -2872,7 +3149,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-14T12:38:15Z",
-    "score": 746,
+    "score": 748,
     "comments": 0,
     "tags": [
       "python"
@@ -2889,7 +3166,7 @@
     "source": "TabNews",
     "category": "noticia",
     "created_at": "2026-12-14T12:23:58Z",
-    "score": 17,
+    "score": 18,
     "comments": 8,
     "tags": [],
     "author": "esmerio",
@@ -2905,7 +3182,7 @@
     "category": "noticia",
     "created_at": "2026-12-14T11:52:31Z",
     "score": 1776,
-    "comments": 280,
+    "comments": 281,
     "tags": [],
     "author": "tadhglewis",
     "discussion_url": "https://news.ycombinator.com/item?id=50888574",
@@ -2960,7 +3237,7 @@
     "category": "noticia",
     "created_at": "2026-12-14T10:40:24Z",
     "score": 549,
-    "comments": 232,
+    "comments": 231,
     "tags": [],
     "author": "paulgdp",
     "discussion_url": "https://news.ycombinator.com/item?id=50888073",
@@ -3004,8 +3281,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-14T09:15:43Z",
-    "score": 97,
-    "comments": 67,
+    "score": 99,
+    "comments": 68,
     "tags": [
       "webdev",
       "productivity",
@@ -3074,7 +3351,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-14T05:09:41Z",
-    "score": 689,
+    "score": 695,
     "comments": 0,
     "tags": [
       "accelerometer",
@@ -3480,7 +3757,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-13T05:21:47Z",
-    "score": 354,
+    "score": 355,
     "comments": 296,
     "tags": [],
     "author": "rurban",
@@ -3510,7 +3787,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-13T03:00:55Z",
-    "score": 1054,
+    "score": 1069,
     "comments": 0,
     "tags": [
       "agent-skill",
@@ -3694,7 +3971,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-12T17:49:42Z",
-    "score": 861,
+    "score": 867,
     "comments": 0,
     "tags": [
       "javascript"
@@ -3863,7 +4140,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-12T12:06:44Z",
-    "score": 813,
+    "score": 820,
     "comments": 0,
     "tags": [
       "0day",
@@ -3895,7 +4172,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-12T11:38:12Z",
-    "score": 1264,
+    "score": 1271,
     "comments": 0,
     "tags": [
       "swift"
@@ -3972,7 +4249,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-12T09:11:12Z",
-    "score": 735,
+    "score": 740,
     "comments": 0,
     "tags": [
       "antigravity",
@@ -4037,7 +4314,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-12T08:03:30Z",
-    "score": 1072,
+    "score": 1075,
     "comments": 0,
     "tags": [
       "python"
@@ -4080,7 +4357,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-12T03:51:51Z",
-    "score": 887,
+    "score": 889,
     "comments": 0,
     "tags": [
       "ai-coding",
@@ -4108,7 +4385,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-12T02:50:44Z",
-    "score": 529,
+    "score": 550,
     "comments": 0,
     "tags": [
       "python"
@@ -4119,13 +4396,46 @@
     "summary": "Google Antigravity (AGY) v4.5 一键满血直通部署套件（精简防截断规约 / 三阶段巩固 Hook / 自动更新冻结 / 异步实时健康悬浮窗 / 一键无损回滚） | nnnnbbbplus原创"
   },
   {
+    "title": "flowith-ai/awesome-gpt-6.3-astra: 2,908 things people made with GPT-6.3 Astra on X, with covers, MP4s and how they were made, plus 46 resources. Updated as new works appear. Agents",
+    "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra",
+    "source_key": "github",
+    "source": "GitHub",
+    "category": "repositorio",
+    "created_at": "2026-12-12T02:31:50Z",
+    "score": 650,
+    "comments": 0,
+    "tags": [
+      "agent-skills",
+      "ai-video",
+      "awesome",
+      "awesome-list",
+      "blender",
+      "code-video",
+      "codex",
+      "demoscene",
+      "flowith",
+      "game-development",
+      "gpt-6-3",
+      "gpt-6-3-astra",
+      "llms-txt",
+      "openai",
+      "threejs",
+      "vibe-video",
+      "javascript"
+    ],
+    "author": "flowith-ai",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "2,908 things people made with GPT-6.3 Astra on X, with covers, MP4s and how they were made, plus 46 resources. Updated as new works appear. Agents can search it with the included skill."
+  },
+  {
     "title": "anomalyco/blood: A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
     "url": "https://github.com/anomalyco/blood",
     "source_key": "github",
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-12T01:26:58Z",
-    "score": 2377,
+    "score": 2390,
     "comments": 0,
     "tags": [
       "algebraic-effects",
@@ -5030,7 +5340,7 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-11T07:08:23Z",
-    "score": 210,
+    "score": 211,
     "comments": 121,
     "tags": [
       "typescript",
