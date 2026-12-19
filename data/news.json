@@ -1,13 +1,133 @@
 [
   {
+    "title": "Three bugs in Anthropic's verified Rattle parser",
+    "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+    "source_key": "lobsters",
+    "source": "Lobsters",
+    "category": "noticia",
+    "created_at": "2026-12-18T23:19:45Z",
+    "score": 14,
+    "comments": 4,
+    "tags": [
+      "compilers",
+      "programming"
+    ],
+    "author": "modulovalue",
+    "discussion_url": "https://lobste.rs/s/22yiyc/three_bugs_anthropic_s_verified_rattle",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "Release: Bun v1.5",
+    "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.5.0",
+    "source_key": "rss",
+    "source": "Release: Bun",
+    "category": "release",
+    "created_at": "2026-12-18T22:06:04Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [],
+    "author": "robobun",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "To install Bun v1.5 curl -fsSL https://bun.com/install | bash # or you can use npm # npm install -g bun Windows: powershell -c \" irm bun.com/install.ps1|iex \" To upgrade to Bun v1.5.0: bun upgrade Read the blog post : Thank you Bun is free, open source, and MIT-licensed. We receive a lot of contribu"
+  },
+  {
+    "title": "GTA VI Now Playable at 30 FPS on Linux",
+    "url": "https://portwatch-vi.xyz/",
+    "source_key": "hackernews",
+    "source": "Hacker News",
+    "category": "noticia",
+    "created_at": "2026-12-18T21:47:17Z",
+    "score": 204,
+    "comments": 171,
+    "tags": [],
+    "author": "notfried",
+    "discussion_url": "https://news.ycombinator.com/item?id=50957790",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+    "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+    "source_key": "rss",
+    "source": "Simon Willison",
+    "category": "engenharia",
+    "created_at": "2026-12-18T21:31:00Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [
+      "open-data",
+      "youtube",
+      "datasette",
+      "datasette-lite"
+    ],
+    "author": "",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches Socrata government open dat"
+  },
+  {
+    "title": "It took me 13 years to build a successor to Excel VBA",
+    "url": "https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor",
+    "source_key": "lobsters",
+    "source": "Lobsters",
+    "category": "noticia",
+    "created_at": "2026-12-18T21:14:25Z",
+    "score": 6,
+    "comments": 0,
+    "tags": [
+      "python",
+      "wasm"
+    ],
+    "author": "fzumstein",
+    "discussion_url": "https://lobste.rs/s/dwawx9/it_took_me_13_years_build_successor_excel",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "datasette-import-from-url 0.1a1",
+    "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+    "source_key": "rss",
+    "source": "Simon Willison",
+    "category": "engenharia",
+    "created_at": "2026-12-18T19:58:31Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [
+      "datasette"
+    ],
+    "author": "",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video . Tags: datasette"
+  },
+  {
+    "title": "datasette-open-data-search 0.1a0",
+    "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+    "source_key": "rss",
+    "source": "Simon Willison",
+    "category": "engenharia",
+    "created_at": "2026-12-18T19:54:46Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [
+      "datasette"
+    ],
+    "author": "",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today's advent video . Tags: datasette"
+  },
+  {
     "title": "Git prepares for its 3.0 release",
     "url": "https://lwn.net/SubscriberLink/1113183/274435b7696666a2/",
     "source_key": "lobsters",
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-18T17:15:24Z",
-    "score": 6,
-    "comments": 3,
+    "score": 20,
+    "comments": 11,
     "tags": [
       "vcs"
     ],
@@ -64,7 +184,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-18T16:12:00Z",
-    "score": 959,
+    "score": 958,
     "comments": 0,
     "tags": [
       "adult-api",
@@ -90,7 +210,9 @@
     "score": 0,
     "comments": 0,
     "tags": [
-      "security"
+      "security",
+      "github security lab",
+      "codeql"
     ],
     "author": "Sylwia Budzynska",
     "discussion_url": "",
@@ -136,7 +258,7 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-18T14:15:43Z",
-    "score": 32,
+    "score": 33,
     "comments": 2,
     "tags": [
       "ai",
@@ -200,7 +322,7 @@
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-18T13:25:10Z",
-    "score": 5,
+    "score": 7,
     "comments": 1,
     "tags": [
       "cryptography",
@@ -218,8 +340,8 @@
     "source": "Lobsters",
     "category": "discussao",
     "created_at": "2026-12-18T13:14:33Z",
-    "score": 11,
-    "comments": 16,
+    "score": 16,
+    "comments": 23,
     "tags": [
       "ask",
       "programming"
@@ -260,7 +382,7 @@
     "category": "tutorial",
     "created_at": "2026-12-18T11:05:47Z",
     "score": 42,
-    "comments": 4,
+    "comments": 5,
     "tags": [
       "security",
       "webdev",
@@ -307,7 +429,7 @@
     "category": "noticia",
     "created_at": "2026-12-18T10:45:21Z",
     "score": 11,
-    "comments": 1,
+    "comments": 2,
     "tags": [
       "compilers",
       "lisp"
@@ -324,8 +446,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-18T10:45:00Z",
-    "score": 52,
-    "comments": 19,
+    "score": 56,
+    "comments": 23,
     "tags": [
       "discuss",
       "ai",
@@ -345,7 +467,7 @@
     "category": "tutorial",
     "created_at": "2026-12-18T10:18:55Z",
     "score": 45,
-    "comments": 17,
+    "comments": 18,
     "tags": [
       "devchallenge",
       "sentrychallenge",
@@ -364,7 +486,7 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-18T09:00:28Z",
-    "score": 37,
+    "score": 38,
     "comments": 1,
     "tags": [
       "python",
@@ -581,7 +703,7 @@
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-17T22:07:05Z",
-    "score": 31,
+    "score": 36,
     "comments": 1,
     "tags": [
       "browsers",
@@ -653,8 +775,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-17T20:44:55Z",
-    "score": 457,
-    "comments": 144,
+    "score": 469,
+    "comments": 146,
     "tags": [],
     "author": "mahmoudimus",
     "discussion_url": "https://news.ycombinator.com/item?id=50942394",
@@ -688,8 +810,8 @@
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-17T20:06:27Z",
-    "score": 53,
-    "comments": 18,
+    "score": 55,
+    "comments": 23,
     "tags": [
       "browsers"
     ],
@@ -776,7 +898,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-17T17:43:09Z",
-    "score": 953,
+    "score": 1009,
     "comments": 0,
     "tags": [
       "powershell"
@@ -823,7 +945,7 @@
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-17T17:19:20Z",
-    "score": 56,
+    "score": 59,
     "comments": 14,
     "tags": [
       "linux",
@@ -906,7 +1028,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-17T15:10:54Z",
-    "score": 5196,
+    "score": 8916,
     "comments": 0,
     "tags": [
       "rust"
@@ -957,8 +1079,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-17T14:22:02Z",
-    "score": 252,
-    "comments": 113,
+    "score": 253,
+    "comments": 114,
     "tags": [],
     "author": "petecooper",
     "discussion_url": "https://news.ycombinator.com/item?id=50936130",
@@ -1108,7 +1230,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-17T08:51:46Z",
-    "score": 1840,
+    "score": 2457,
     "comments": 0,
     "tags": [
       "c"
@@ -1175,6 +1297,23 @@
     "summary": ""
   },
   {
+    "title": "jd-opensource/AnyDive: A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots.",
+    "url": "https://github.com/jd-opensource/AnyDive",
+    "source_key": "github",
+    "source": "GitHub",
+    "category": "repositorio",
+    "created_at": "2026-12-17T05:47:05Z",
+    "score": 647,
+    "comments": 0,
+    "tags": [
+      "javascript"
+    ],
+    "author": "jd-opensource",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots."
+  },
+  {
     "title": "How to Make ANY Free Chatbot Work With Your Multi-File Codebase",
     "url": "https://dev.to/reptclip/how-to-make-any-free-chatbot-work-with-your-multi-file-codebase-1h5n",
     "source_key": "devto",
@@ -1193,6 +1332,48 @@
     "discussion_url": "",
     "also_in": [],
     "summary": "Every developer using free-tier chatbots runs into the same problem. You open ChatGPT, Claude, or..."
+  },
+  {
+    "title": "web-casa/divemakeup: Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BY",
+    "url": "https://github.com/web-casa/divemakeup",
+    "source_key": "github",
+    "source": "GitHub",
+    "category": "repositorio",
+    "created_at": "2026-12-17T04:27:51Z",
+    "score": 770,
+    "comments": 0,
+    "tags": [
+      "ai-agent",
+      "byok",
+      "computer-use",
+      "computer-use-agent",
+      "desktop-agent",
+      "desktop-automation",
+      "gemini-live",
+      "linux",
+      "macos",
+      "mcp",
+      "mcp-server",
+      "mygo",
+      "ollama",
+      "openai-skydive",
+      "realtime-ai",
+      "skydive",
+      "skydive-alternative",
+      "voice-assistant",
+      "voice-control",
+      "windows",
+      "go"
+    ],
+    "author": "web-casa",
+    "discussion_url": "",
+    "also_in": [
+      {
+        "source": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50947359"
+      }
+    ],
+    "summary": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP."
   },
   {
     "title": "Unable to Extract Text Under <div>",
@@ -1222,7 +1403,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-17T01:12:08Z",
-    "score": 294,
+    "score": 295,
     "comments": 93,
     "tags": [],
     "author": "wondersky",
@@ -1281,7 +1462,7 @@
     "category": "noticia",
     "created_at": "2026-12-17T00:04:32Z",
     "score": 665,
-    "comments": 290,
+    "comments": 291,
     "tags": [],
     "author": "MarcScott",
     "discussion_url": "https://news.ycombinator.com/item?id=50928210",
@@ -1423,7 +1604,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-16T21:50:17Z",
-    "score": 857,
+    "score": 876,
     "comments": 0,
     "tags": [
       "python"
@@ -1475,7 +1656,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-16T21:03:11Z",
-    "score": 281,
+    "score": 283,
     "comments": 76,
     "tags": [],
     "author": "evakhoury",
@@ -1564,7 +1745,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-16T18:45:47Z",
-    "score": 426,
+    "score": 432,
     "comments": 104,
     "tags": [],
     "author": "wondersky",
@@ -1831,8 +2012,8 @@
     "source": "TabNews",
     "category": "noticia",
     "created_at": "2026-12-16T14:05:56Z",
-    "score": 6,
-    "comments": 4,
+    "score": 7,
+    "comments": 5,
     "tags": [],
     "author": "iagovelasco",
     "discussion_url": "",
@@ -1846,7 +2027,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-16T14:01:50Z",
-    "score": 2016,
+    "score": 2041,
     "comments": 0,
     "tags": [
       "javascript"
@@ -1973,7 +2154,7 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-16T13:56:07Z",
-    "score": 89,
+    "score": 90,
     "comments": 26,
     "tags": [
       "typescript",
@@ -2011,7 +2192,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-16T12:56:18Z",
-    "score": 859,
+    "score": 893,
     "comments": 0,
     "tags": [
       "3d-reconstruction",
@@ -2104,14 +2285,41 @@
     "summary": ""
   },
   {
+    "title": "huizhi-ai/AI-IAM: Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
+    "url": "https://github.com/huizhi-ai/AI-IAM",
+    "source_key": "github",
+    "source": "GitHub",
+    "category": "repositorio",
+    "created_at": "2026-12-16T08:59:17Z",
+    "score": 754,
+    "comments": 0,
+    "tags": [
+      "ai-agent",
+      "apisix",
+      "iam",
+      "litellm",
+      "mcp",
+      "oauth2",
+      "oidc",
+      "rbac",
+      "spring-boot",
+      "vue3",
+      "java"
+    ],
+    "author": "huizhi-ai",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)"
+  },
+  {
     "title": "Will MCP Apps Kill the Web? Let's Find Out (Live Demo🚀)",
     "url": "https://dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2",
     "source_key": "devto",
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-16T08:37:07Z",
-    "score": 155,
-    "comments": 131,
+    "score": 156,
+    "comments": 141,
     "tags": [
       "ai",
       "mcp",
@@ -2139,13 +2347,13 @@
     "summary": "Explore the latest Chrome Web Store updates, including API v2 expansion, Editors' choice, dark mode, privacy changes, and expanded country support."
   },
   {
-    "title": "yushu-ing/MacOverseas: 【Mac外区伴侣 / MacOverseas】原生 macOS 跨区 Apple 生态体检与解锁启动台（Liquid Glass · 简体中文 / 日本語）",
+    "title": "yushu-ing/MacOverseas: 【Mac解锁助手 / MacOverseas】（原名：Mac外区伴侣）原生 macOS 跨区 Apple 生态体检与解锁启动台 · Native macOS Apple Intelligence & ecosystem unlock launchpad（Liquid Glass · 简体中文 / 日本語 / En",
     "url": "https://github.com/yushu-ing/MacOverseas",
     "source_key": "github",
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-16T07:40:07Z",
-    "score": 865,
+    "score": 874,
     "comments": 0,
     "tags": [
       "cat-app",
@@ -2157,7 +2365,7 @@
     "author": "yushu-ing",
     "discussion_url": "",
     "also_in": [],
-    "summary": "【Mac外区伴侣 / MacOverseas】原生 macOS 跨区 Apple 生态体检与解锁启动台（Liquid Glass · 简体中文 / 日本語）"
+    "summary": "【Mac解锁助手 / MacOverseas】（原名：Mac外区伴侣）原生 macOS 跨区 Apple 生态体检与解锁启动台 · Native macOS Apple Intelligence & ecosystem unlock launchpad（Liquid Glass · 简体中文 / 日本語 / English）"
   },
   {
     "title": "Nobody Orders the Documentation ☕",
@@ -2167,7 +2375,7 @@
     "category": "tutorial",
     "created_at": "2026-12-16T07:31:42Z",
     "score": 56,
-    "comments": 21,
+    "comments": 22,
     "tags": [
       "discuss",
       "ai",
@@ -2206,7 +2414,7 @@
     "category": "tutorial",
     "created_at": "2026-12-16T05:53:03Z",
     "score": 123,
-    "comments": 42,
+    "comments": 43,
     "tags": [
       "discuss",
       "programming",
@@ -2276,7 +2484,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-16T01:37:29Z",
-    "score": 741,
+    "score": 750,
     "comments": 0,
     "tags": [
       "python"
@@ -2293,7 +2501,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-16T00:36:57Z",
-    "score": 1236,
+    "score": 1237,
     "comments": 409,
     "tags": [],
     "author": "blueSky1989",
@@ -2563,7 +2771,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-15T16:09:30Z",
-    "score": 2085,
+    "score": 2207,
     "comments": 0,
     "tags": [
       "javascript"
@@ -2781,6 +2989,23 @@
     "summary": "Learn the k-Nearest Neighbors (kNN) algorithm in Python: implement kNN from scratch, tune its hyperparameters, and improve performance with bagging."
   },
   {
+    "title": "MURAD135/AgeBloom: A multilingual age calculator with a live counter, birthday countdown and four calendars. Runs locally in your browser.",
+    "url": "https://github.com/MURAD135/AgeBloom",
+    "source_key": "github",
+    "source": "GitHub",
+    "category": "repositorio",
+    "created_at": "2026-12-15T13:46:53Z",
+    "score": 843,
+    "comments": 0,
+    "tags": [
+      "html"
+    ],
+    "author": "MURAD135",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "A multilingual age calculator with a live counter, birthday countdown and four calendars. Runs locally in your browser."
+  },
+  {
     "title": "Release: VS Code 1.151",
     "url": "https://github.com/microsoft/vscode/releases/tag/1.151.0",
     "source_key": "rss",
@@ -2802,8 +3027,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-15T13:09:15Z",
-    "score": 74,
-    "comments": 95,
+    "score": 75,
+    "comments": 96,
     "tags": [
       "aws",
       "security",
@@ -2926,7 +3151,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-15T09:45:49Z",
-    "score": 3166,
+    "score": 3328,
     "comments": 0,
     "tags": [
       "codex",
@@ -2978,7 +3203,7 @@
     "category": "tutorial",
     "created_at": "2026-12-15T09:11:23Z",
     "score": 194,
-    "comments": 123,
+    "comments": 130,
     "tags": [
       "programming",
       "discuss",
@@ -3205,7 +3430,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-15T00:43:49Z",
-    "score": 718,
+    "score": 749,
     "comments": 0,
     "tags": [],
     "author": "IdentityCop",
@@ -3235,7 +3460,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-15T00:03:35Z",
-    "score": 30166,
+    "score": 30716,
     "comments": 0,
     "tags": [
       "ai-agent",
@@ -3379,7 +3604,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-14T22:23:08Z",
-    "score": 5605,
+    "score": 5692,
     "comments": 0,
     "tags": [
       "ai-agent",
@@ -3552,7 +3777,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-14T16:35:31Z",
-    "score": 1442,
+    "score": 1469,
     "comments": 0,
     "tags": [
       "agent-skills",
@@ -3644,6 +3869,32 @@
     "discussion_url": "https://lobste.rs/s/mksrel/what_are_you_doing_this_week",
     "also_in": [],
     "summary": ""
+  },
+  {
+    "title": "A7s-AI/a7s-builder: Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)",
+    "url": "https://github.com/A7s-AI/a7s-builder",
+    "source_key": "github",
+    "source": "GitHub",
+    "category": "repositorio",
+    "created_at": "2026-12-14T15:33:41Z",
+    "score": 600,
+    "comments": 0,
+    "tags": [
+      "ai-agents",
+      "claude-code",
+      "cloudflare-d1",
+      "cloudflare-workers",
+      "codex",
+      "mcp",
+      "saas-starter",
+      "tanstack-start",
+      "typescript",
+      "vibe-coding"
+    ],
+    "author": "A7s-AI",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)"
   },
   {
     "title": "Clarifying random() Cache",
@@ -3883,7 +4134,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-14T12:38:15Z",
-    "score": 848,
+    "score": 855,
     "comments": 0,
     "tags": [
       "python"
@@ -3916,7 +4167,7 @@
     "category": "noticia",
     "created_at": "2026-12-14T11:52:31Z",
     "score": 1777,
-    "comments": 284,
+    "comments": 282,
     "tags": [],
     "author": "tadhglewis",
     "discussion_url": "https://news.ycombinator.com/item?id=50888574",
@@ -4015,8 +4266,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-14T09:15:43Z",
-    "score": 118,
-    "comments": 98,
+    "score": 121,
+    "comments": 102,
     "tags": [
       "webdev",
       "productivity",
@@ -4102,7 +4353,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-14T05:09:41Z",
-    "score": 721,
+    "score": 731,
     "comments": 0,
     "tags": [
       "accelerometer",
@@ -4210,6 +4461,43 @@
     "discussion_url": "https://news.ycombinator.com/item?id=50882876",
     "also_in": [],
     "summary": ""
+  },
+  {
+    "title": "bharinosha/portfolio-analysis: Portfolio analysis for US stocks: performance metrics (CAGR, Sharpe, Sortino, max drawdown, Calmar), efficient frontier, max Sharpe and min-vol portf",
+    "url": "https://github.com/bharinosha/portfolio-analysis",
+    "source_key": "github",
+    "source": "GitHub",
+    "category": "repositorio",
+    "created_at": "2026-12-13T23:27:31Z",
+    "score": 580,
+    "comments": 0,
+    "tags": [
+      "asset-allocation",
+      "efficient-frontier",
+      "finance",
+      "financial-analysis",
+      "investment-portfolio",
+      "markowitz-portfolio",
+      "monte-carlo",
+      "monte-carlo-simulation",
+      "optimisation",
+      "portfolio-analysis",
+      "portfolio-optimization",
+      "portfolio-performance",
+      "portfolio-properties",
+      "portfolio-rebalancing",
+      "quant",
+      "returns",
+      "risk-parity",
+      "sharpe-ratio",
+      "us-stocks",
+      "yfinance",
+      "python"
+    ],
+    "author": "bharinosha",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Portfolio analysis for US stocks: performance metrics (CAGR, Sharpe, Sortino, max drawdown, Calmar), efficient frontier, max Sharpe and min-vol portfolios, Monte Carlo, risk parity and rebalancing. CLI + Python, live Yahoo Finance prices, no API key."
   },
   {
     "title": "Swap attribute without using temporary variable, where attribute name is dynamic",
@@ -4543,7 +4831,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-13T03:00:55Z",
-    "score": 1175,
+    "score": 1183,
     "comments": 0,
     "tags": [
       "agent-skill",
