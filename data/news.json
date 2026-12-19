@@ -1,19 +1,52 @@
 [
   {
+    "title": "Release: VS Code 1.151.1",
+    "url": "https://github.com/microsoft/vscode/releases/tag/1.151.1",
+    "source_key": "rss",
+    "source": "Release: VS Code",
+    "category": "release",
+    "created_at": "2026-12-19T06:35:07Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [],
+    "author": "bhavyaus",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "https://code.visualstudio.com/updates/v1_151"
+  },
+  {
     "title": "Three bugs in Anthropic's verified Rattle parser",
     "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
     "source_key": "lobsters",
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-18T23:19:45Z",
-    "score": 14,
-    "comments": 4,
+    "score": 28,
+    "comments": 11,
     "tags": [
       "compilers",
       "programming"
     ],
     "author": "modulovalue",
     "discussion_url": "https://lobste.rs/s/22yiyc/three_bugs_anthropic_s_verified_rattle",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "Ultra-Portable Data Center: Part Three",
+    "url": "https://xn--gckvb8fzb.com/ultra-portable-data-center-part-three/",
+    "source_key": "lobsters",
+    "source": "Lobsters",
+    "category": "noticia",
+    "created_at": "2026-12-18T22:11:08Z",
+    "score": 6,
+    "comments": 0,
+    "tags": [
+      "hardware",
+      "linux"
+    ],
+    "author": "zk",
+    "discussion_url": "https://lobste.rs/s/0xbxai/ultra_portable_data_center_part_three",
     "also_in": [],
     "summary": ""
   },
@@ -33,14 +66,62 @@
     "summary": "To install Bun v1.5 curl -fsSL https://bun.com/install | bash # or you can use npm # npm install -g bun Windows: powershell -c \" irm bun.com/install.ps1|iex \" To upgrade to Bun v1.5.0: bun upgrade Read the blog post : Thank you Bun is free, open source, and MIT-licensed. We receive a lot of contribu"
   },
   {
+    "title": "Socket.IO From Fundamentals to Production: Build Scalable Real-Time Systems with Node.js",
+    "url": "https://www.freecodecamp.org/news/socket-io-handbook-build-scalable-real-time-systems-with-node-js/",
+    "source_key": "rss",
+    "source": "freeCodeCamp",
+    "category": "tutorial",
+    "created_at": "2026-12-18T21:54:09Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [
+      "javascript",
+      "realtime",
+      "socketio",
+      "node.js",
+      "handbook"
+    ],
+    "author": "Abanoub Kerols",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Modern apps aren't limited to the traditional request-response model anymore. Users expect updates to appear right away, without refreshing the page or asking the server over and over again for new da"
+  },
+  {
+    "title": "Build a Multi-Layered Security Architecture for Enterprise Web Apps Using ASP.NET Core",
+    "url": "https://www.freecodecamp.org/news/multi-layered-security-in-aspnet-core/",
+    "source_key": "rss",
+    "source": "freeCodeCamp",
+    "category": "tutorial",
+    "created_at": "2026-12-18T21:52:14Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [
+      "asp .net core",
+      "c#",
+      "cybersecurity",
+      "web development",
+      "authentication",
+      "network and transport security",
+      "secure file uploads",
+      "data protection and database security",
+      "secure database access",
+      "cors",
+      "rbac"
+    ],
+    "author": "Gopinath Karunanithi",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "In this article, you'll learn how to build a secure enterprise web application using ASP.NET Core with authentication, authorization, input validation, database security, and monitoring. I'll explain"
+  },
+  {
     "title": "GTA VI Now Playable at 30 FPS on Linux",
     "url": "https://portwatch-vi.xyz/",
     "source_key": "hackernews",
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-18T21:47:17Z",
-    "score": 204,
-    "comments": 171,
+    "score": 353,
+    "comments": 343,
     "tags": [],
     "author": "notfried",
     "discussion_url": "https://news.ycombinator.com/item?id=50957790",
@@ -86,6 +167,21 @@
     "summary": ""
   },
   {
+    "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+    "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+    "source_key": "hackernews",
+    "source": "Hacker News",
+    "category": "noticia",
+    "created_at": "2026-12-18T20:56:56Z",
+    "score": 249,
+    "comments": 99,
+    "tags": [],
+    "author": "MadrasThorn",
+    "discussion_url": "https://news.ycombinator.com/item?id=50957204",
+    "also_in": [],
+    "summary": ""
+  },
+  {
     "title": "datasette-import-from-url 0.1a1",
     "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
     "source_key": "rss",
@@ -126,8 +222,8 @@
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-18T17:15:24Z",
-    "score": 20,
-    "comments": 11,
+    "score": 25,
+    "comments": 15,
     "tags": [
       "vcs"
     ],
@@ -184,7 +280,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-18T16:12:00Z",
-    "score": 958,
+    "score": 960,
     "comments": 0,
     "tags": [
       "adult-api",
@@ -340,8 +436,8 @@
     "source": "Lobsters",
     "category": "discussao",
     "created_at": "2026-12-18T13:14:33Z",
-    "score": 16,
-    "comments": 23,
+    "score": 17,
+    "comments": 26,
     "tags": [
       "ask",
       "programming"
@@ -381,8 +477,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-18T11:05:47Z",
-    "score": 42,
-    "comments": 5,
+    "score": 43,
+    "comments": 6,
     "tags": [
       "security",
       "webdev",
@@ -428,8 +524,8 @@
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-18T10:45:21Z",
-    "score": 11,
-    "comments": 2,
+    "score": 13,
+    "comments": 3,
     "tags": [
       "compilers",
       "lisp"
@@ -447,7 +543,7 @@
     "category": "tutorial",
     "created_at": "2026-12-18T10:45:00Z",
     "score": 56,
-    "comments": 23,
+    "comments": 28,
     "tags": [
       "discuss",
       "ai",
@@ -466,8 +562,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-18T10:18:55Z",
-    "score": 45,
-    "comments": 18,
+    "score": 49,
+    "comments": 25,
     "tags": [
       "devchallenge",
       "sentrychallenge",
@@ -734,6 +830,26 @@
     "summary": ""
   },
   {
+    "title": "How SynthID hides a watermark in AI text (and why it skips code)",
+    "url": "https://dev.to/googleai/how-synthid-hides-a-watermark-in-ai-text-and-why-it-skips-code-475d",
+    "source_key": "devto",
+    "source": "dev.to",
+    "category": "tutorial",
+    "created_at": "2026-12-17T21:24:34Z",
+    "score": 35,
+    "comments": 10,
+    "tags": [
+      "ai",
+      "gemini",
+      "machinelearning",
+      "python"
+    ],
+    "author": "Tilde A. Thurium",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "A couple of years ago you could catch AI images by counting fingers. Models got better, and people..."
+  },
+  {
     "title": "Release: TypeScript 7.1.2",
     "url": "https://github.com/microsoft/TypeScript/releases/tag/v7.1.2",
     "source_key": "rss",
@@ -775,8 +891,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-17T20:44:55Z",
-    "score": 469,
-    "comments": 146,
+    "score": 471,
+    "comments": 149,
     "tags": [],
     "author": "mahmoudimus",
     "discussion_url": "https://news.ycombinator.com/item?id=50942394",
@@ -810,7 +926,7 @@
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-17T20:06:27Z",
-    "score": 55,
+    "score": 57,
     "comments": 23,
     "tags": [
       "browsers"
@@ -819,6 +935,26 @@
     "discussion_url": "https://lobste.rs/s/q7ksw3/offpunk_offline_first_command_line",
     "also_in": [],
     "summary": ""
+  },
+  {
+    "title": "The Page Had Instructions I Couldn't See. Would Your Agent Read Them?",
+    "url": "https://dev.to/deavgprime/the-page-had-instructions-i-couldnt-see-would-your-agent-read-them-39ai",
+    "source_key": "devto",
+    "source": "dev.to",
+    "category": "tutorial",
+    "created_at": "2026-12-17T20:00:27Z",
+    "score": 32,
+    "comments": 36,
+    "tags": [
+      "ai",
+      "security",
+      "agents",
+      "webdev"
+    ],
+    "author": "deavgprime",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Here is a web page about a museum. Read it as carefully as you like.   The harbour museum  The..."
   },
   {
     "title": "Cooking for other cooks",
@@ -898,7 +1034,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-17T17:43:09Z",
-    "score": 1009,
+    "score": 1108,
     "comments": 0,
     "tags": [
       "powershell"
@@ -945,7 +1081,7 @@
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-17T17:19:20Z",
-    "score": 59,
+    "score": 61,
     "comments": 14,
     "tags": [
       "linux",
@@ -1028,7 +1164,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-17T15:10:54Z",
-    "score": 8916,
+    "score": 13091,
     "comments": 0,
     "tags": [
       "rust"
@@ -1079,8 +1215,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-17T14:22:02Z",
-    "score": 253,
-    "comments": 114,
+    "score": 256,
+    "comments": 115,
     "tags": [],
     "author": "petecooper",
     "discussion_url": "https://news.ycombinator.com/item?id=50936130",
@@ -1230,7 +1366,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-17T08:51:46Z",
-    "score": 2457,
+    "score": 3124,
     "comments": 0,
     "tags": [
       "c"
@@ -1303,7 +1439,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-17T05:47:05Z",
-    "score": 647,
+    "score": 643,
     "comments": 0,
     "tags": [
       "javascript"
@@ -1340,7 +1476,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-17T04:27:51Z",
-    "score": 770,
+    "score": 853,
     "comments": 0,
     "tags": [
       "ai-agent",
@@ -1604,7 +1740,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-16T21:50:17Z",
-    "score": 876,
+    "score": 908,
     "comments": 0,
     "tags": [
       "python"
@@ -1656,8 +1792,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-16T21:03:11Z",
-    "score": 283,
-    "comments": 76,
+    "score": 287,
+    "comments": 78,
     "tags": [],
     "author": "evakhoury",
     "discussion_url": "https://news.ycombinator.com/item?id=50926093",
@@ -1690,7 +1826,7 @@
     "category": "noticia",
     "created_at": "2026-12-16T19:56:01Z",
     "score": 374,
-    "comments": 239,
+    "comments": 240,
     "tags": [],
     "author": "xd",
     "discussion_url": "https://news.ycombinator.com/item?id=50925121",
@@ -1746,7 +1882,7 @@
     "category": "noticia",
     "created_at": "2026-12-16T18:45:47Z",
     "score": 432,
-    "comments": 104,
+    "comments": 106,
     "tags": [],
     "author": "wondersky",
     "discussion_url": "https://news.ycombinator.com/item?id=50923985",
@@ -1857,8 +1993,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-16T16:24:34Z",
-    "score": 72,
-    "comments": 35,
+    "score": 73,
+    "comments": 36,
     "tags": [
       "webdev",
       "threejs",
@@ -1966,14 +2102,50 @@
     "summary": "GitHub introduced the open Agent Host Protocol (AHP), enabling AI agent sessions to continue across editors, mobile apps, and cloud environments. It uses URI-identified channels and reducer-based state to synchronize clients, reconcile interrupted actions, and support TypeScript and Rust implementat"
   },
   {
+    "title": "xuliang2024/lowb: AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购",
+    "url": "https://github.com/xuliang2024/lowb",
+    "source_key": "github",
+    "source": "GitHub",
+    "category": "repositorio",
+    "created_at": "2026-12-16T14:46:24Z",
+    "score": 605,
+    "comments": 0,
+    "tags": [
+      "ai",
+      "ai-agent",
+      "ai-pricing",
+      "ai-subscription",
+      "api-relay",
+      "chatgpt",
+      "claude",
+      "claude-code",
+      "cli",
+      "codex",
+      "cursor",
+      "gemini",
+      "grok",
+      "llms-txt",
+      "openai",
+      "price-comparison",
+      "price-tracker",
+      "react",
+      "typescript",
+      "vite"
+    ],
+    "author": "xuliang2024",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker."
+  },
+  {
     "title": "React 19 ViewTransition Not Animating? I Counted the Calls",
     "url": "https://dev.to/shubhradev/react-19-viewtransition-not-animating-i-counted-the-calls-1iip",
     "source_key": "devto",
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-16T14:42:37Z",
-    "score": 63,
-    "comments": 33,
+    "score": 64,
+    "comments": 34,
     "tags": [
       "react",
       "javascript",
@@ -2027,7 +2199,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-16T14:01:50Z",
-    "score": 2041,
+    "score": 2123,
     "comments": 0,
     "tags": [
       "javascript"
@@ -2192,7 +2364,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-16T12:56:18Z",
-    "score": 893,
+    "score": 929,
     "comments": 0,
     "tags": [
       "3d-reconstruction",
@@ -2276,7 +2448,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-16T10:14:21Z",
-    "score": 488,
+    "score": 489,
     "comments": 96,
     "tags": [],
     "author": "Ericuka",
@@ -2291,7 +2463,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-16T08:59:17Z",
-    "score": 754,
+    "score": 789,
     "comments": 0,
     "tags": [
       "ai-agent",
@@ -2318,8 +2490,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-16T08:37:07Z",
-    "score": 156,
-    "comments": 141,
+    "score": 157,
+    "comments": 146,
     "tags": [
       "ai",
       "mcp",
@@ -2353,7 +2525,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-16T07:40:07Z",
-    "score": 874,
+    "score": 966,
     "comments": 0,
     "tags": [
       "cat-app",
@@ -2470,7 +2642,7 @@
     "category": "noticia",
     "created_at": "2026-12-16T01:42:12Z",
     "score": 203,
-    "comments": 105,
+    "comments": 106,
     "tags": [],
     "author": "fzliu",
     "discussion_url": "https://news.ycombinator.com/item?id=50913660",
@@ -2484,7 +2656,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-16T01:37:29Z",
-    "score": 750,
+    "score": 768,
     "comments": 0,
     "tags": [
       "python"
@@ -2501,7 +2673,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-16T00:36:57Z",
-    "score": 1237,
+    "score": 1238,
     "comments": 409,
     "tags": [],
     "author": "blueSky1989",
@@ -2771,7 +2943,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-15T16:09:30Z",
-    "score": 2207,
+    "score": 2827,
     "comments": 0,
     "tags": [
       "javascript"
@@ -2995,7 +3167,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-15T13:46:53Z",
-    "score": 843,
+    "score": 956,
     "comments": 0,
     "tags": [
       "html"
@@ -3028,7 +3200,7 @@
     "category": "tutorial",
     "created_at": "2026-12-15T13:09:15Z",
     "score": 75,
-    "comments": 96,
+    "comments": 98,
     "tags": [
       "aws",
       "security",
@@ -3093,7 +3265,7 @@
     "category": "tutorial",
     "created_at": "2026-12-15T10:40:00Z",
     "score": 71,
-    "comments": 92,
+    "comments": 96,
     "tags": [
       "ai",
       "programming",
@@ -3151,7 +3323,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-15T09:45:49Z",
-    "score": 3328,
+    "score": 3586,
     "comments": 0,
     "tags": [
       "codex",
@@ -3202,8 +3374,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-15T09:11:23Z",
-    "score": 194,
-    "comments": 130,
+    "score": 200,
+    "comments": 133,
     "tags": [
       "programming",
       "discuss",
@@ -3430,7 +3602,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-15T00:43:49Z",
-    "score": 749,
+    "score": 758,
     "comments": 0,
     "tags": [],
     "author": "IdentityCop",
@@ -3460,7 +3632,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-15T00:03:35Z",
-    "score": 30716,
+    "score": 31628,
     "comments": 0,
     "tags": [
       "ai-agent",
@@ -3604,7 +3776,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-14T22:23:08Z",
-    "score": 5692,
+    "score": 5862,
     "comments": 0,
     "tags": [
       "ai-agent",
@@ -3777,7 +3949,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-14T16:35:31Z",
-    "score": 1469,
+    "score": 1524,
     "comments": 0,
     "tags": [
       "agent-skills",
@@ -3877,7 +4049,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-14T15:33:41Z",
-    "score": 600,
+    "score": 627,
     "comments": 0,
     "tags": [
       "ai-agents",
@@ -4048,7 +4220,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-14T13:26:22Z",
-    "score": 213,
+    "score": 214,
     "comments": 181,
     "tags": [],
     "author": "slissner",
@@ -4134,7 +4306,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-14T12:38:15Z",
-    "score": 855,
+    "score": 861,
     "comments": 0,
     "tags": [
       "python"
@@ -4182,7 +4354,7 @@
     "category": "tutorial",
     "created_at": "2026-12-14T11:19:51Z",
     "score": 102,
-    "comments": 77,
+    "comments": 85,
     "tags": [
       "discuss",
       "ai",
@@ -4266,8 +4438,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-14T09:15:43Z",
-    "score": 121,
-    "comments": 102,
+    "score": 128,
+    "comments": 109,
     "tags": [
       "webdev",
       "productivity",
@@ -4319,7 +4491,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-14T07:54:36Z",
-    "score": 755,
+    "score": 997,
     "comments": 0,
     "tags": [
       "uncensored-ai-image-video-generator"
@@ -4353,7 +4525,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-14T05:09:41Z",
-    "score": 731,
+    "score": 736,
     "comments": 0,
     "tags": [
       "accelerometer",
@@ -4563,7 +4735,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-13T19:39:58Z",
-    "score": 668,
+    "score": 669,
     "comments": 349,
     "tags": [],
     "author": "ADevWithAnIdea",
@@ -4831,7 +5003,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-13T03:00:55Z",
-    "score": 1183,
+    "score": 1213,
     "comments": 0,
     "tags": [
       "agent-skill",
