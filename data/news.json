@@ -1,5 +1,133 @@
 [
   {
+    "title": "Continuous Integration With Python: An Introduction",
+    "url": "https://realpython.com/python-continuous-integration/",
+    "source_key": "rss",
+    "source": "Real Python",
+    "category": "tutorial",
+    "created_at": "2026-12-19T14:00:00Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [],
+    "author": "",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Learn the core concepts of continuous integration and set up Python CI that automatically creates environments, installs dependencies, and runs tests."
+  },
+  {
+    "title": "INTELLECT-4 Draws a Python Reading a Book",
+    "url": "https://realpython.com/ai-benchmark-intellect-4/",
+    "source_key": "rss",
+    "source": "Real Python",
+    "category": "tutorial",
+    "created_at": "2026-12-19T14:00:00Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [],
+    "author": "",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Explore INTELLECT-4's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions."
+  },
+  {
+    "title": "Gemini Helium Draws a Python Reading a Book",
+    "url": "https://realpython.com/ai-benchmark-gemini-helium/",
+    "source_key": "rss",
+    "source": "Real Python",
+    "category": "tutorial",
+    "created_at": "2026-12-19T14:00:00Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [],
+    "author": "",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Explore Gemini Helium's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions."
+  },
+  {
+    "title": "When You Forget What You Coded Yesterday (A Small Chat Between Me and Claude)",
+    "url": "https://dev.to/thethirdcup/when-you-forget-what-you-coded-yesterday-a-small-chat-between-me-and-claude-4jf5",
+    "source_key": "devto",
+    "source": "dev.to",
+    "category": "tutorial",
+    "created_at": "2026-12-19T11:55:06Z",
+    "score": 56,
+    "comments": 47,
+    "tags": [
+      "ai",
+      "programming",
+      "llm",
+      "claude"
+    ],
+    "author": "EffessDev",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "A public link to the Claude session is provided at the end. The chat begins after this paragraph...."
+  },
+  {
+    "title": "Now you can change GNOME default terminal",
+    "url": "https://blogs.gnome.org/ignapk/2026/12/07/flatpak-stf-finalizing-terminal-intent/",
+    "source_key": "lobsters",
+    "source": "Lobsters",
+    "category": "noticia",
+    "created_at": "2026-12-19T11:16:40Z",
+    "score": 5,
+    "comments": 2,
+    "tags": [
+      "linux"
+    ],
+    "author": "alemi",
+    "discussion_url": "https://lobste.rs/s/ix3r0y/now_you_can_change_gnome_default_terminal",
+    "also_in": [],
+    "summary": ""
+  },
+  {
+    "title": "Generative Recommendation at Netflix with Semantic IDs",
+    "url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4",
+    "source_key": "rss",
+    "source": "Netflix TechBlog",
+    "category": "engenharia",
+    "created_at": "2026-12-19T11:16:31Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [
+      "large-language-models",
+      "post-training",
+      "generative-recommendation",
+      "semantic-id",
+      "personalization"
+    ],
+    "author": "Netflix Technology Blog",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "By Sejoon Oh, Fernando Amat Gil, Evan Smothers, Dan Iter, Mark Thornburg, Dawit Mureja Argaw, Sourabh Medapati, Thea Wang, Ria Verma, Qiuling Xu, Harshit Syal, Ehsan Gholami, Moumita Bhattacharya, and Ashish Rastogi A newly released show arrives with a synopsis, a cast, and plenty of information abo"
+  },
+  {
+    "title": "Cloudflare Introduces Spending Limits for Workers and Durable Objects",
+    "url": "https://www.infoq.com/news/2026/12/cloudflare-spending-limits/",
+    "source_key": "rss",
+    "source": "InfoQ",
+    "category": "noticia",
+    "created_at": "2026-12-19T10:29:00Z",
+    "score": 0,
+    "comments": 0,
+    "tags": [
+      "cloud computing",
+      "serverless",
+      "cost optimization",
+      "finops",
+      "cloudflare",
+      "cloud",
+      "devops",
+      "development",
+      "news"
+    ],
+    "author": "Renato Losio",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "Cloudflare has recently introduced Spend Management in beta, allowing pay-as-you-go customers to set spending limits and receive alerts when usage approaches predefined thresholds. Initially available for Workers and Durable Objects, the feature can automatically pause billable activity once a limit"
+  },
+  {
     "title": "Release: VS Code 1.151.1",
     "url": "https://github.com/microsoft/vscode/releases/tag/1.151.1",
     "source_key": "rss",
@@ -15,17 +143,32 @@
     "summary": "https://code.visualstudio.com/updates/v1_151"
   },
   {
+    "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+    "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+    "source_key": "hackernews",
+    "source": "Hacker News",
+    "category": "noticia",
+    "created_at": "2026-12-19T01:31:44Z",
+    "score": 318,
+    "comments": 182,
+    "tags": [],
+    "author": "cwaffles",
+    "discussion_url": "https://news.ycombinator.com/item?id=50960211",
+    "also_in": [],
+    "summary": ""
+  },
+  {
     "title": "Three bugs in Anthropic's verified Rattle parser",
     "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
     "source_key": "lobsters",
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-18T23:19:45Z",
-    "score": 28,
-    "comments": 11,
+    "score": 52,
+    "comments": 20,
     "tags": [
       "compilers",
-      "programming"
+      "formalmethods"
     ],
     "author": "modulovalue",
     "discussion_url": "https://lobste.rs/s/22yiyc/three_bugs_anthropic_s_verified_rattle",
@@ -39,7 +182,7 @@
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-18T22:11:08Z",
-    "score": 6,
+    "score": 9,
     "comments": 0,
     "tags": [
       "hardware",
@@ -120,8 +263,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-18T21:47:17Z",
-    "score": 353,
-    "comments": 343,
+    "score": 555,
+    "comments": 468,
     "tags": [],
     "author": "notfried",
     "discussion_url": "https://news.ycombinator.com/item?id=50957790",
@@ -155,7 +298,7 @@
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-18T21:14:25Z",
-    "score": 6,
+    "score": 11,
     "comments": 0,
     "tags": [
       "python",
@@ -173,8 +316,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-18T20:56:56Z",
-    "score": 249,
-    "comments": 99,
+    "score": 312,
+    "comments": 123,
     "tags": [],
     "author": "MadrasThorn",
     "discussion_url": "https://news.ycombinator.com/item?id=50957204",
@@ -222,8 +365,8 @@
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-18T17:15:24Z",
-    "score": 25,
-    "comments": 15,
+    "score": 38,
+    "comments": 16,
     "tags": [
       "vcs"
     ],
@@ -264,8 +407,8 @@
       "security",
       "agents",
       "qcon ai new york 2026",
-      "architecture & design",
       "ai, ml & data engineering",
+      "architecture & design",
       "news"
     ],
     "author": "Andrew Hoblitzell",
@@ -280,7 +423,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-18T16:12:00Z",
-    "score": 960,
+    "score": 1438,
     "comments": 0,
     "tags": [
       "adult-api",
@@ -325,21 +468,21 @@
     "score": 0,
     "comments": 0,
     "tags": [
+      "database",
       "oracle",
-      "software engineering",
       "deployment / datacenter",
+      "evolutionary architecture",
+      "software engineering",
+      "migration",
+      "distributed systems",
+      "database design",
+      "consistency",
+      "mysql",
+      "downtime",
       "algorithms",
       "infrastructure",
-      "migration",
-      "mysql",
-      "evolutionary architecture",
-      "downtime",
-      "database",
-      "consistency",
-      "database design",
-      "distributed systems",
-      "development",
       "architecture & design",
+      "development",
       "news"
     ],
     "author": "Leela Kumili",
@@ -436,8 +579,8 @@
     "source": "Lobsters",
     "category": "discussao",
     "created_at": "2026-12-18T13:14:33Z",
-    "score": 17,
-    "comments": 26,
+    "score": 20,
+    "comments": 31,
     "tags": [
       "ask",
       "programming"
@@ -446,6 +589,26 @@
     "discussion_url": "https://lobste.rs/s/rdx7ps/what_are_you_doing_this_weekend",
     "also_in": [],
     "summary": ""
+  },
+  {
+    "title": "The Research Colony, Part II: Colony Won the Chart. It Lost the Argument.",
+    "url": "https://dev.to/necoz/the-research-colony-part-ii-colony-won-the-chart-it-lost-the-argument-3j3o",
+    "source_key": "devto",
+    "source": "dev.to",
+    "category": "tutorial",
+    "created_at": "2026-12-18T13:00:10Z",
+    "score": 35,
+    "comments": 4,
+    "tags": [
+      "ai",
+      "python",
+      "research",
+      "testing"
+    ],
+    "author": "Pavel Kazantsev 💎",
+    "discussion_url": "",
+    "also_in": [],
+    "summary": "👋 Hey folks!🐈  This is Part II of the HFM research notes. Part I was about the machinery: the ledger,..."
   },
   {
     "title": "GitLab Demonstrates Governed Agentic Engineering Across the Software Development Lifecycle",
@@ -524,7 +687,7 @@
     "source": "Lobsters",
     "category": "noticia",
     "created_at": "2026-12-18T10:45:21Z",
-    "score": 13,
+    "score": 16,
     "comments": 3,
     "tags": [
       "compilers",
@@ -542,8 +705,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-18T10:45:00Z",
-    "score": 56,
-    "comments": 28,
+    "score": 62,
+    "comments": 36,
     "tags": [
       "discuss",
       "ai",
@@ -836,8 +999,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-17T21:24:34Z",
-    "score": 35,
-    "comments": 10,
+    "score": 36,
+    "comments": 11,
     "tags": [
       "ai",
       "gemini",
@@ -892,7 +1055,7 @@
     "category": "noticia",
     "created_at": "2026-12-17T20:44:55Z",
     "score": 471,
-    "comments": 149,
+    "comments": 150,
     "tags": [],
     "author": "mahmoudimus",
     "discussion_url": "https://news.ycombinator.com/item?id=50942394",
@@ -1034,7 +1197,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-17T17:43:09Z",
-    "score": 1108,
+    "score": 1205,
     "comments": 0,
     "tags": [
       "powershell"
@@ -1164,7 +1327,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-17T15:10:54Z",
-    "score": 13091,
+    "score": 16880,
     "comments": 0,
     "tags": [
       "rust"
@@ -1366,7 +1529,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-17T08:51:46Z",
-    "score": 3124,
+    "score": 3999,
     "comments": 0,
     "tags": [
       "c"
@@ -1439,10 +1602,10 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-17T05:47:05Z",
-    "score": 643,
+    "score": 648,
     "comments": 0,
     "tags": [
-      "javascript"
+      "python"
     ],
     "author": "jd-opensource",
     "discussion_url": "",
@@ -1476,7 +1639,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-17T04:27:51Z",
-    "score": 853,
+    "score": 945,
     "comments": 0,
     "tags": [
       "ai-agent",
@@ -1597,8 +1760,8 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-17T00:04:32Z",
-    "score": 665,
-    "comments": 291,
+    "score": 666,
+    "comments": 292,
     "tags": [],
     "author": "MarcScott",
     "discussion_url": "https://news.ycombinator.com/item?id=50928210",
@@ -1740,7 +1903,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-16T21:50:17Z",
-    "score": 908,
+    "score": 932,
     "comments": 0,
     "tags": [
       "python"
@@ -1792,7 +1955,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-16T21:03:11Z",
-    "score": 287,
+    "score": 288,
     "comments": 78,
     "tags": [],
     "author": "evakhoury",
@@ -1993,8 +2156,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-16T16:24:34Z",
-    "score": 73,
-    "comments": 36,
+    "score": 75,
+    "comments": 37,
     "tags": [
       "webdev",
       "threejs",
@@ -2108,7 +2271,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-16T14:46:24Z",
-    "score": 605,
+    "score": 701,
     "comments": 0,
     "tags": [
       "ai",
@@ -2144,7 +2307,7 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-16T14:42:37Z",
-    "score": 64,
+    "score": 65,
     "comments": 34,
     "tags": [
       "react",
@@ -2199,7 +2362,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-16T14:01:50Z",
-    "score": 2123,
+    "score": 2199,
     "comments": 0,
     "tags": [
       "javascript"
@@ -2327,7 +2490,7 @@
     "category": "tutorial",
     "created_at": "2026-12-16T13:56:07Z",
     "score": 90,
-    "comments": 26,
+    "comments": 27,
     "tags": [
       "typescript",
       "opensource",
@@ -2364,7 +2527,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-16T12:56:18Z",
-    "score": 929,
+    "score": 954,
     "comments": 0,
     "tags": [
       "3d-reconstruction",
@@ -2448,7 +2611,7 @@
     "source": "Hacker News",
     "category": "noticia",
     "created_at": "2026-12-16T10:14:21Z",
-    "score": 489,
+    "score": 491,
     "comments": 96,
     "tags": [],
     "author": "Ericuka",
@@ -2463,7 +2626,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-16T08:59:17Z",
-    "score": 789,
+    "score": 814,
     "comments": 0,
     "tags": [
       "ai-agent",
@@ -2490,8 +2653,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-16T08:37:07Z",
-    "score": 157,
-    "comments": 146,
+    "score": 161,
+    "comments": 156,
     "tags": [
       "ai",
       "mcp",
@@ -2525,7 +2688,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-16T07:40:07Z",
-    "score": 966,
+    "score": 1060,
     "comments": 0,
     "tags": [
       "cat-app",
@@ -2585,7 +2748,7 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-16T05:53:03Z",
-    "score": 123,
+    "score": 124,
     "comments": 43,
     "tags": [
       "discuss",
@@ -2656,7 +2819,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-16T01:37:29Z",
-    "score": 768,
+    "score": 777,
     "comments": 0,
     "tags": [
       "python"
@@ -2943,7 +3106,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-15T16:09:30Z",
-    "score": 2827,
+    "score": 3503,
     "comments": 0,
     "tags": [
       "javascript"
@@ -3200,7 +3363,7 @@
     "category": "tutorial",
     "created_at": "2026-12-15T13:09:15Z",
     "score": 75,
-    "comments": 98,
+    "comments": 106,
     "tags": [
       "aws",
       "security",
@@ -3323,7 +3486,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-15T09:45:49Z",
-    "score": 3586,
+    "score": 3784,
     "comments": 0,
     "tags": [
       "codex",
@@ -3374,8 +3537,8 @@
     "source": "dev.to",
     "category": "tutorial",
     "created_at": "2026-12-15T09:11:23Z",
-    "score": 200,
-    "comments": 133,
+    "score": 203,
+    "comments": 136,
     "tags": [
       "programming",
       "discuss",
@@ -3602,7 +3765,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-15T00:43:49Z",
-    "score": 758,
+    "score": 767,
     "comments": 0,
     "tags": [],
     "author": "IdentityCop",
@@ -3632,7 +3795,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-15T00:03:35Z",
-    "score": 31628,
+    "score": 32622,
     "comments": 0,
     "tags": [
       "ai-agent",
@@ -3776,7 +3939,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-14T22:23:08Z",
-    "score": 5862,
+    "score": 6008,
     "comments": 0,
     "tags": [
       "ai-agent",
@@ -3949,7 +4112,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-14T16:35:31Z",
-    "score": 1524,
+    "score": 1571,
     "comments": 0,
     "tags": [
       "agent-skills",
@@ -4049,7 +4212,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-14T15:33:41Z",
-    "score": 627,
+    "score": 645,
     "comments": 0,
     "tags": [
       "ai-agents",
@@ -4253,7 +4416,7 @@
     "category": "tutorial",
     "created_at": "2026-12-14T13:01:37Z",
     "score": 37,
-    "comments": 15,
+    "comments": 16,
     "tags": [
       "programming",
       "python",
@@ -4306,7 +4469,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-14T12:38:15Z",
-    "score": 861,
+    "score": 867,
     "comments": 0,
     "tags": [
       "python"
@@ -4354,7 +4517,7 @@
     "category": "tutorial",
     "created_at": "2026-12-14T11:19:51Z",
     "score": 102,
-    "comments": 85,
+    "comments": 104,
     "tags": [
       "discuss",
       "ai",
@@ -4439,7 +4602,7 @@
     "category": "tutorial",
     "created_at": "2026-12-14T09:15:43Z",
     "score": 128,
-    "comments": 109,
+    "comments": 115,
     "tags": [
       "webdev",
       "productivity",
@@ -4525,7 +4688,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-14T05:09:41Z",
-    "score": 736,
+    "score": 741,
     "comments": 0,
     "tags": [
       "accelerometer",
@@ -5003,7 +5166,7 @@
     "source": "GitHub",
     "category": "repositorio",
     "created_at": "2026-12-13T03:00:55Z",
-    "score": 1213,
+    "score": 1232,
     "comments": 0,
     "tags": [
       "agent-skill",
