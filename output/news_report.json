@@ -1,20 +1,24 @@
 {
-  "generated_at": "2026-12-26T17:15:48Z",
+  "generated_at": "2026-12-27T04:03:41Z",
   "source": "Feeds RSS/Atom selecionados + Hacker News (filtrado)",
-  "count": 277,
+  "count": 275,
   "errors": [],
   "trends": [
     {
       "term": "ai",
-      "count": 48
+      "count": 50
     },
     {
       "term": "agents",
-      "count": 19
+      "count": 20
     },
     {
       "term": "data",
       "count": 11
+    },
+    {
+      "term": "coding",
+      "count": 10
     },
     {
       "term": "tech",
@@ -25,28 +29,20 @@
       "count": 9
     },
     {
-      "term": "coding",
-      "count": 9
-    },
-    {
       "term": "meta",
-      "count": 9
-    },
-    {
-      "term": "top",
-      "count": 8
-    },
-    {
-      "term": "code",
-      "count": 8
-    },
-    {
-      "term": "node.js",
       "count": 8
     },
     {
       "term": "docker",
       "count": 8
+    },
+    {
+      "term": "top",
+      "count": 7
+    },
+    {
+      "term": "code",
+      "count": 7
     },
     {
       "term": "aws",
@@ -57,22 +53,278 @@
       "count": 7
     },
     {
-      "term": "stories",
+      "term": "node.js",
       "count": 7
     },
     {
-      "term": "claude",
+      "term": "netflix",
+      "count": 6
+    },
+    {
+      "term": "stories",
       "count": 6
     }
   ],
   "items": [
     {
-      "title": "How do I make CompareTag work and detect the tag?",
-      "url": "https://stackoverflow.com/questions/80024766/how-do-i-make-comparetag-work-and-detect-the-tag",
+      "title": "How to stop ALL bluetooth activity (BLE) in new Mac iOS?",
+      "url": "https://stackoverflow.com/questions/80024814/how-to-stop-all-bluetooth-activity-ble-in-new-mac-ios",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": -7,
+      "comments": 0,
+      "author": null,
+      "published_at": "2026-12-27T01:41:38Z",
+      "tags": [
+        "macos",
+        "bluetooth-lowenergy",
+        "beacon",
+        "macos-sequoia"
+      ]
+    },
+    {
+      "title": "Last follow up question about multipage react app displaying blank page when linked to that doesn't appear to be caused by the html or css",
+      "url": "https://stackoverflow.com/questions/80024810/last-follow-up-question-about-multipage-react-app-displaying-blank-page-when-lin",
       "discussion_url": null,
       "source": "Stack Overflow (perguntas)",
       "score": 1,
       "comments": 0,
+      "author": null,
+      "published_at": "2026-12-27T00:45:28Z",
+      "tags": [
+        "html",
+        "css",
+        "react-router",
+        "bootstrap-5"
+      ]
+    },
+    {
+      "title": "How to keep the Nonica tab in the Revit 2025 ribbon after restarting Revit?",
+      "url": "https://stackoverflow.com/questions/80024809/how-to-keep-the-nonica-tab-in-the-revit-2025-ribbon-after-restarting-revit",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": -4,
+      "comments": 0,
+      "author": null,
+      "published_at": "2026-12-27T00:43:02Z",
+      "tags": [
+        "advice",
+        "autodesk-forge"
+      ]
+    },
+    {
+      "title": "Evil Martians Study Finds Static Types Do Not Help Agents Solve More Coding Problems",
+      "url": "https://www.infoq.com/news/2026/12/types-make-agents-no-better/",
+      "discussion_url": null,
+      "source": "InfoQ",
+      "score": null,
+      "comments": null,
+      "author": "Bruno Couriol",
+      "published_at": "2026-12-27T00:40:00Z",
+      "tags": [
+        "TypeScript",
+        "Rust",
+        "AI Assisted Coding",
+        "JavaScript"
+      ]
+    },
+    {
+      "title": "ModuleNotFoundError: No module named 'chardet'",
+      "url": "https://stackoverflow.com/questions/80024804/modulenotfounderror-no-module-named-chardet",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": -2,
+      "comments": 2,
+      "author": null,
+      "published_at": "2026-12-26T23:24:15Z",
+      "tags": [
+        "python",
+        "chardet"
+      ]
+    },
+    {
+      "title": "Transform a web mobile app to a mobile application",
+      "url": "https://stackoverflow.com/questions/80024802/transform-a-web-mobile-app-to-a-mobile-application",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": -6,
+      "comments": 0,
+      "author": null,
+      "published_at": "2026-12-26T22:41:39Z",
+      "tags": [
+        "advice"
+      ]
+    },
+    {
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "discussion_url": null,
+      "source": "TechCrunch",
+      "score": null,
+      "comments": null,
+      "author": "Anthony Ha",
+      "published_at": "2026-12-26T21:30:32Z",
+      "tags": [
+        "AI",
+        "Crypto",
+        "Security",
+        "Binance"
+      ]
+    },
+    {
+      "title": "Phone Auth SMS failing with 503 from identitytoolkit sendVerificationCode",
+      "url": "https://stackoverflow.com/questions/80024795/phone-auth-sms-failing-with-503-from-identitytoolkit-sendverificationcode",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": -4,
+      "comments": 0,
+      "author": null,
+      "published_at": "2026-12-26T21:24:33Z",
+      "tags": [
+        "javascript",
+        "firebase",
+        "firebase-authentication",
+        "recaptcha-enterprise"
+      ]
+    },
+    {
+      "title": "It’s a tough time for influencers",
+      "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+      "discussion_url": null,
+      "source": "TechCrunch",
+      "score": null,
+      "comments": null,
+      "author": "Anthony Ha",
+      "published_at": "2026-12-26T20:56:38Z",
+      "tags": [
+        "Media & Entertainment",
+        "Social"
+      ]
+    },
+    {
+      "title": "How do I make an object expand from my character object and have physics? (Unity 2D)",
+      "url": "https://stackoverflow.com/questions/80024790/how-do-i-make-an-object-expand-from-my-character-object-and-have-physics-unity",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": 0,
+      "comments": 0,
+      "author": null,
+      "published_at": "2026-12-26T20:48:36Z",
+      "tags": [
+        "c#",
+        "unity-game-engine"
+      ]
+    },
+    {
+      "title": "Netflix at QCon AI NY 2026: One Infrastructure, Every Model",
+      "url": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/",
+      "discussion_url": null,
+      "source": "InfoQ",
+      "score": null,
+      "comments": null,
+      "author": "Andrew Hoblitzell",
+      "published_at": "2026-12-26T20:19:00Z",
+      "tags": [
+        "Kubernetes",
+        "Netflix",
+        "Large language models",
+        "Model Inference"
+      ]
+    },
+    {
+      "title": "Andy Burnham confirms face-to-face meeting with Post Office scandal victims",
+      "url": "https://www.computerweekly.com/news/366655991/Andy-Burnham-confirms-face-to-face-meeting-with-Post-Office-scandal-victims",
+      "discussion_url": null,
+      "source": "Computer Weekly",
+      "score": null,
+      "comments": null,
+      "author": null,
+      "published_at": "2026-12-26T19:01:00Z",
+      "tags": []
+    },
+    {
+      "title": "How to create an Sqlite3 C function to strip accents from characters",
+      "url": "https://stackoverflow.com/questions/80024780/how-to-create-an-sqlite3-c-function-to-strip-accents-from-characters",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": -4,
+      "comments": 1,
+      "author": null,
+      "published_at": "2026-12-26T18:55:41Z",
+      "tags": [
+        "c++",
+        "sqlite",
+        "qt",
+        "unicode"
+      ]
+    },
+    {
+      "title": "Android: App Toggle System Location ON/OFF Periodically Without Root Acces",
+      "url": "https://stackoverflow.com/questions/80024777/android-app-toggle-system-location-on-off-periodically-without-root-acces",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": -3,
+      "comments": 0,
+      "author": null,
+      "published_at": "2026-12-26T18:42:05Z",
+      "tags": [
+        "android"
+      ]
+    },
+    {
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "discussion_url": null,
+      "source": "TechCrunch",
+      "score": null,
+      "comments": null,
+      "author": "Anthony Ha",
+      "published_at": "2026-12-26T18:25:12Z",
+      "tags": [
+        "AI",
+        "Anthropic",
+        "Google",
+        "OpenAI"
+      ]
+    },
+    {
+      "title": "How scope topic used in this function, especially why didn't we consider i ,n as global variables?",
+      "url": "https://stackoverflow.com/questions/80024773/how-scope-topic-used-in-this-function-especially-why-didnt-we-consider-i-n-as",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": -4,
+      "comments": 1,
+      "author": null,
+      "published_at": "2026-12-26T17:41:46Z",
+      "tags": [
+        "c++",
+        "visual-c++",
+        "std",
+        "c++-winrt"
+      ]
+    },
+    {
+      "title": "Simple Python script to scan through a folder defined within a virtual mapped drive",
+      "url": "https://stackoverflow.com/questions/80024770/simple-python-script-to-scan-through-a-folder-defined-within-a-virtual-mapped-dr",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": -3,
+      "comments": 2,
+      "author": null,
+      "published_at": "2026-12-26T17:06:04Z",
+      "tags": [
+        "python",
+        "windows",
+        "virtual-directory"
+      ]
+    },
+    {
+      "title": "How do I make CompareTag work and detect the tag?",
+      "url": "https://stackoverflow.com/questions/80024766/how-do-i-make-comparetag-work-and-detect-the-tag",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": -2,
+      "comments": 1,
       "author": null,
       "published_at": "2026-12-26T16:06:37Z",
       "tags": [
@@ -116,7 +368,7 @@
       "discussion_url": null,
       "source": "Stack Overflow (perguntas)",
       "score": 0,
-      "comments": 0,
+      "comments": 1,
       "author": null,
       "published_at": "2026-12-26T15:35:30Z",
       "tags": [
@@ -126,8 +378,8 @@
       ]
     },
     {
-      "title": "group by in Database",
-      "url": "https://stackoverflow.com/questions/80024761/group-by-in-database",
+      "title": "Group by in the database",
+      "url": "https://stackoverflow.com/questions/80024761/group-by-in-the-database",
       "discussion_url": null,
       "source": "Stack Overflow (perguntas)",
       "score": 2,
@@ -430,19 +682,6 @@
       ]
     },
     {
-      "title": "150 Years of the Telephone",
-      "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
-      "discussion_url": "https://news.ycombinator.com/item?id=51054657",
-      "source": "Hacker News",
-      "score": 126,
-      "comments": 40,
-      "author": "sohkamyung",
-      "published_at": "2026-12-25T22:34:07Z",
-      "tags": [
-        "spectrum.ieee.org"
-      ]
-    },
-    {
       "title": "How to bold a partial line of text in R Shiny renderPrint",
       "url": "https://stackoverflow.com/questions/80024694/how-to-bold-a-partial-line-of-text-in-r-shiny-renderprint",
       "discussion_url": null,
@@ -515,7 +754,7 @@
       "url": "https://stackoverflow.com/questions/80024682/opencode-2-6-7-oauth-authentication-fails-with-invalid-client-against-stack-over",
       "discussion_url": null,
       "source": "Stack Overflow (perguntas)",
-      "score": -5,
+      "score": -6,
       "comments": 0,
       "author": null,
       "published_at": "2026-12-25T16:34:49Z",
@@ -553,19 +792,6 @@
         "python",
         "rust",
         "artificial-intelligence"
-      ]
-    },
-    {
-      "title": "best practices for stra - java - Laod - Service",
-      "url": "https://stackoverflow.com/questions/80024675/best-practices-for-stra-java-laod-service",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": -8,
-      "comments": 1,
-      "author": null,
-      "published_at": "2026-12-25T15:41:10Z",
-      "tags": [
-        "java"
       ]
     },
     {
@@ -643,12 +869,14 @@
       "discussion_url": null,
       "source": "Stack Overflow (perguntas)",
       "score": -2,
-      "comments": 3,
+      "comments": 4,
       "author": null,
       "published_at": "2026-12-25T12:56:32Z",
       "tags": [
         "arrays",
-        "c"
+        "c",
+        "for-loop",
+        "max"
       ]
     },
     {
@@ -684,21 +912,6 @@
       ]
     },
     {
-      "title": "Why does dialog::backdrop disappear immediately on close() despite transition-behavior: allow-discrete?",
-      "url": "https://stackoverflow.com/questions/80024648/why-does-dialogbackdrop-disappear-immediately-on-close-despite-transition-be",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": 2,
-      "comments": 1,
-      "author": null,
-      "published_at": "2026-12-25T10:56:46Z",
-      "tags": [
-        "javascript",
-        "html",
-        "css-transitions"
-      ]
-    },
-    {
       "title": "Tiny trackers are unlocking the lives of insects",
       "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
       "discussion_url": null,
@@ -717,8 +930,8 @@
       "url": "https://stackoverflow.com/questions/80024635/does-it-make-sense-to-be-warned-of-unknown-may-be-used-uninitialized",
       "discussion_url": null,
       "source": "Stack Overflow (perguntas)",
-      "score": 0,
-      "comments": 1,
+      "score": -1,
+      "comments": 0,
       "author": null,
       "published_at": "2026-12-25T09:22:37Z",
       "tags": [
@@ -742,22 +955,6 @@
         "laravel",
         "postgresql",
         "testing"
-      ]
-    },
-    {
-      "title": "How should an allocator-aware container define a self-referential node pointer when using SoA layout allocation?",
-      "url": "https://stackoverflow.com/questions/80024633/how-should-an-allocator-aware-container-define-a-self-referential-node-pointer-w",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": 3,
-      "comments": 0,
-      "author": null,
-      "published_at": "2026-12-25T09:15:30Z",
-      "tags": [
-        "c++",
-        "c++11",
-        "containers",
-        "allocator"
       ]
     },
     {
@@ -826,7 +1023,7 @@
       "url": "https://stackoverflow.com/questions/80024615/why-does-strncpy-break-inside-a-for-loop",
       "discussion_url": null,
       "source": "Stack Overflow (perguntas)",
-      "score": 10,
+      "score": 11,
       "comments": 4,
       "author": null,
       "published_at": "2026-12-25T03:42:19Z",
@@ -849,21 +1046,6 @@
       "tags": [
         "python",
         "pycharm"
-      ]
-    },
-    {
-      "title": "Applying fitted calibration lines without dropping the source rows",
-      "url": "https://stackoverflow.com/questions/80024612/applying-fitted-calibration-lines-without-dropping-the-source-rows",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": 0,
-      "comments": 1,
-      "author": null,
-      "published_at": "2026-12-25T02:58:10Z",
-      "tags": [
-        "window-functions",
-        "apache-iotdb",
-        "tablemodel"
       ]
     },
     {
@@ -898,20 +1080,6 @@
       ]
     },
     {
-      "title": "How to add action listener to JComboBox",
-      "url": "https://stackoverflow.com/questions/80024596/how-to-add-action-listener-to-jcombobox",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": 1,
-      "comments": 1,
-      "author": null,
-      "published_at": "2026-12-24T22:45:34Z",
-      "tags": [
-        "java",
-        "combobox"
-      ]
-    },
-    {
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
       "discussion_url": null,
@@ -923,21 +1091,6 @@
       "tags": [
         "AI",
         "OpenAI"
-      ]
-    },
-    {
-      "title": "How do you add Tinting and Saturation Controls to a Triplanar Shader",
-      "url": "https://stackoverflow.com/questions/80024591/how-do-you-add-tinting-and-saturation-controls-to-a-triplanar-shader",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": -4,
-      "comments": 1,
-      "author": null,
-      "published_at": "2026-12-24T21:59:28Z",
-      "tags": [
-        "c#",
-        "unity-game-engine",
-        "shader"
       ]
     },
     {
@@ -1013,18 +1166,19 @@
       ]
     },
     {
-      "title": "How to automatically calculate equipment loan due dates in MySQL?",
-      "url": "https://stackoverflow.com/questions/80024581/how-to-automatically-calculate-equipment-loan-due-dates-in-mysql",
+      "title": "How To Edit A Model Instance With Nested Attributes",
+      "url": "https://stackoverflow.com/questions/80024580/how-to-edit-a-model-instance-with-nested-attributes",
       "discussion_url": null,
       "source": "Stack Overflow (perguntas)",
-      "score": -5,
-      "comments": 0,
+      "score": 2,
+      "comments": 2,
       "author": null,
-      "published_at": "2026-12-24T19:07:58Z",
+      "published_at": "2026-12-24T18:38:57Z",
       "tags": [
-        "mysql",
-        "calculated-columns",
-        "virtual-column"
+        "ruby-on-rails",
+        "activerecord",
+        "model",
+        "controller"
       ]
     },
     {
@@ -1081,21 +1235,6 @@
       ]
     },
     {
-      "title": "node.js module to move the mouse that supports wayland, x11, and windows",
-      "url": "https://stackoverflow.com/questions/80024570/node-js-module-to-move-the-mouse-that-supports-wayland-x11-and-windows",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": -9,
-      "comments": 0,
-      "author": null,
-      "published_at": "2026-12-24T16:24:53Z",
-      "tags": [
-        "tooling-recommendation",
-        "javascript",
-        "node.js"
-      ]
-    },
-    {
       "title": "Agents on a leash: Agentic AI remains mostly single-agent and monitored at work",
       "url": "https://stackoverflow.blog/2026/12/24/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/",
       "discussion_url": null,
@@ -1149,51 +1288,6 @@
       ]
     },
     {
-      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
-      "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
-      "discussion_url": null,
-      "source": "TechCrunch",
-      "score": null,
-      "comments": null,
-      "author": "Aisha Malik",
-      "published_at": "2026-12-24T15:40:17Z",
-      "tags": [
-        "Apps",
-        "Gaming",
-        "Government & Policy",
-        "Social"
-      ]
-    },
-    {
-      "title": "I need code to properly wrap up stacked elements",
-      "url": "https://stackoverflow.com/questions/80024563/i-need-code-to-properly-wrap-up-stacked-elements",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": -9,
-      "comments": 0,
-      "author": null,
-      "published_at": "2026-12-24T15:01:55Z",
-      "tags": [
-        "html",
-        "css"
-      ]
-    },
-    {
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "discussion_url": null,
-      "source": "TechCrunch",
-      "score": null,
-      "comments": null,
-      "author": "Sarah Perez",
-      "published_at": "2026-12-24T15:00:00Z",
-      "tags": [
-        "AI",
-        "Apps",
-        "mcp"
-      ]
-    },
-    {
       "title": "BSOD calls timeout on basketball machine",
       "url": "https://www.theregister.com/offbeat/2026/12/24/bsod-calls-timeout-on-basketball-machine/5318389",
       "discussion_url": null,
@@ -1238,22 +1332,6 @@
       "author": "jzb",
       "published_at": "2026-12-24T14:03:54Z",
       "tags": []
-    },
-    {
-      "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
-      "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
-      "discussion_url": null,
-      "source": "TechCrunch",
-      "score": null,
-      "comments": null,
-      "author": "Zack Whittaker",
-      "published_at": "2026-12-24T13:45:26Z",
-      "tags": [
-        "Privacy",
-        "Security",
-        "cybersecurity",
-        "Mark Zuckerberg"
-      ]
     },
     {
       "title": "Hacker couple stole CEO's business phone number by sweet-talking the carrier's customer service agent",
@@ -1317,53 +1395,6 @@
         "AI Security",
         "Terraform",
         "AI Policy"
-      ]
-    },
-    {
-      "title": "How do I get an IOCP event when a certain subprocess terminates?",
-      "url": "https://stackoverflow.com/questions/80024526/how-do-i-get-an-iocp-event-when-a-certain-subprocess-terminates",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": 5,
-      "comments": 1,
-      "author": null,
-      "published_at": "2026-12-24T11:54:31Z",
-      "tags": [
-        "c++",
-        "winapi",
-        "iocp"
-      ]
-    },
-    {
-      "title": "Testing AI Systems: Same Techniques on a Different Landscape",
-      "url": "https://www.infoq.com/news/2026/12/testing-AI-systems/",
-      "discussion_url": null,
-      "source": "InfoQ",
-      "score": null,
-      "comments": null,
-      "author": "Ben Linders",
-      "published_at": "2026-12-24T11:42:00Z",
-      "tags": [
-        "Metrics",
-        "Testing",
-        "Monitoring",
-        "Risk"
-      ]
-    },
-    {
-      "title": "Article: InfoQ Software Architecture and Design Trends Report - 2026",
-      "url": "https://www.infoq.com/articles/architecture-trends-2026/",
-      "discussion_url": null,
-      "source": "InfoQ",
-      "score": null,
-      "comments": null,
-      "author": "Rafał Gancarz, Thomas Betts, Leela Kumili, Daniel Bryant, Eran Stiller, Matt Foster",
-      "published_at": "2026-12-24T11:00:00Z",
-      "tags": [
-        "AI Assisted Coding",
-        "Green Software",
-        "Cell-Based Architecture",
-        "Context Engineering"
       ]
     },
     {
@@ -1448,19 +1479,6 @@
       "tags": []
     },
     {
-      "title": "Dereference operator in C++ not working on empty? memory address?",
-      "url": "https://stackoverflow.com/questions/80024467/dereference-operator-in-c-not-working-on-empty-memory-address",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": -3,
-      "comments": 1,
-      "author": null,
-      "published_at": "2026-12-24T01:01:02Z",
-      "tags": [
-        "c++"
-      ]
-    },
-    {
       "title": "Announcing Rust 1.101.0",
       "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
       "discussion_url": null,
@@ -1470,20 +1488,6 @@
       "author": "The Rust Release Team",
       "published_at": "2026-12-24T00:00:00Z",
       "tags": []
-    },
-    {
-      "title": "Rail 8 kamal - Moved a rails app to different directory and lost git and the ability to deploy",
-      "url": "https://stackoverflow.com/questions/80024460/rail-8-kamal-moved-a-rails-app-to-different-directory-and-lost-git-and-the-abi",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": -2,
-      "comments": 0,
-      "author": null,
-      "published_at": "2026-12-23T22:48:50Z",
-      "tags": [
-        "ruby-on-rails",
-        "kamal"
-      ]
     },
     {
       "title": "Ordinary Rust beat hand-tuned CUDA by up to 18% on Nvidia GPUs — but there’s a catch",
@@ -2043,17 +2047,6 @@
       "comments": null,
       "author": null,
       "published_at": "2026-12-22T05:30:00Z",
-      "tags": []
-    },
-    {
-      "title": "Top 10 financial services stories of 2026",
-      "url": "https://www.computerweekly.com/news/366655780/Top-10-financial-services-stories-of-2026",
-      "discussion_url": null,
-      "source": "Computer Weekly",
-      "score": null,
-      "comments": null,
-      "author": null,
-      "published_at": "2026-12-22T04:30:00Z",
       "tags": []
     },
     {
@@ -3889,17 +3882,6 @@
       "comments": null,
       "author": "hello@smashingmagazine.com (Cosima Mielke)",
       "published_at": "2026-11-30T10:00:00Z",
-      "tags": []
-    },
-    {
-      "title": "Announcing Rust 1.100.1",
-      "url": "https://blog.rust-lang.org/2026/11/27/Rust-1.100.1/",
-      "discussion_url": null,
-      "source": "Rust Blog",
-      "score": null,
-      "comments": null,
-      "author": "The Rust Release Team",
-      "published_at": "2026-11-27T00:00:00Z",
       "tags": []
     }
   ]
