@@ -1,47 +1,43 @@
 {
-  "generated_at": "2026-12-31T04:52:26Z",
+  "generated_at": "2026-12-31T19:27:47Z",
   "source": "Feeds RSS/Atom selecionados + Hacker News (filtrado)",
-  "count": 273,
+  "count": 268,
   "errors": [],
   "trends": [
     {
       "term": "ai",
-      "count": 49
+      "count": 47
     },
     {
       "term": "agents",
-      "count": 16
-    },
-    {
-      "term": "code",
-      "count": 12
+      "count": 14
     },
     {
       "term": "top",
-      "count": 12
+      "count": 11
     },
     {
-      "term": "data",
+      "term": "code",
       "count": 10
     },
     {
-      "term": "stories",
+      "term": "agent",
       "count": 9
     },
     {
-      "term": "meta",
+      "term": "data",
+      "count": 9
+    },
+    {
+      "term": "stories",
       "count": 8
     },
     {
-      "term": "github",
+      "term": "software",
       "count": 7
     },
     {
-      "term": "agent",
-      "count": 7
-    },
-    {
-      "term": "coding",
+      "term": "tech",
       "count": 7
     },
     {
@@ -49,23 +45,643 @@
       "count": 7
     },
     {
+      "term": "github",
+      "count": 7
+    },
+    {
+      "term": "meta",
+      "count": 7
+    },
+    {
+      "term": "coding",
+      "count": 7
+    },
+    {
       "term": "docker",
       "count": 7
     },
     {
-      "term": "go",
-      "count": 6
-    },
-    {
       "term": "google",
-      "count": 6
-    },
-    {
-      "term": "css",
       "count": 6
     }
   ],
   "items": [
+    {
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "discussion_url": null,
+      "source": "TechCrunch",
+      "score": null,
+      "comments": null,
+      "author": "Lauren Forristal",
+      "published_at": "2026-12-31T18:30:00Z",
+      "tags": [
+        "AI",
+        "Microsoft",
+        "OpenAI",
+        "evergreens"
+      ]
+    },
+    {
+      "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+      "url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
+      "discussion_url": null,
+      "source": "TechCrunch",
+      "score": null,
+      "comments": null,
+      "author": "Connie Loizos",
+      "published_at": "2026-12-31T18:13:23Z",
+      "tags": [
+        "Biotech & Health",
+        "elizabeth holmes",
+        "In Brief"
+      ]
+    },
+    {
+      "title": "OpenAI engineer says AI helps fix dozens of bugs a week — “I’m working harder than ever”",
+      "url": "https://thenewstack.io/brendan-gregg-performance-prompts/",
+      "discussion_url": null,
+      "source": "The New Stack",
+      "score": null,
+      "comments": null,
+      "author": "Amanda Caswell",
+      "published_at": "2026-12-31T18:05:29Z",
+      "tags": [
+        "AI Agents",
+        "AI Engineering",
+        "Observability"
+      ]
+    },
+    {
+      "title": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
+      "url": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764",
+      "discussion_url": null,
+      "source": "The Register",
+      "score": null,
+      "comments": null,
+      "author": "Brandon Vigliarolo",
+      "published_at": "2026-12-31T17:17:01Z",
+      "tags": [
+        "security"
+      ]
+    },
+    {
+      "title": "Rebuilding PayPal's Chargehound in One Week with a Coordinated Multi-Agent Workflow",
+      "url": "https://www.infoq.com/news/2026/12/paypal-multi-agent-workflow/",
+      "discussion_url": null,
+      "source": "InfoQ",
+      "score": null,
+      "comments": null,
+      "author": "Sergio De Simone",
+      "published_at": "2026-12-31T17:00:00Z",
+      "tags": [
+        "Paypal",
+        "Agentic AI Architecture",
+        "AI Harness",
+        "Development"
+      ]
+    },
+    {
+      "title": "ManxOS steps onto the stage to honor the Isle of Man",
+      "url": "https://www.theregister.com/os-platforms/2026/12/31/manxos-steps-onto-the-stage-to-honor-the-isle-of-man/5318738",
+      "discussion_url": null,
+      "source": "The Register",
+      "score": null,
+      "comments": null,
+      "author": "Liam Proven",
+      "published_at": "2026-12-31T16:30:00Z",
+      "tags": [
+        "os platforms"
+      ]
+    },
+    {
+      "title": "Is implementing a Matrix Container Tagged Union as a Return Value Logical?",
+      "url": "https://stackoverflow.com/questions/80025500/is-implementing-a-matrix-container-tagged-union-as-a-return-value-logical",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": 1,
+      "comments": 1,
+      "author": null,
+      "published_at": "2026-12-31T16:11:13Z",
+      "tags": [
+        "advice",
+        "c"
+      ]
+    },
+    {
+      "title": "The next wave of fusion power startups promise to do it cheaper and faster",
+      "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+      "discussion_url": null,
+      "source": "TechCrunch",
+      "score": null,
+      "comments": null,
+      "author": "Tim De Chant",
+      "published_at": "2026-12-31T16:10:00Z",
+      "tags": [
+        "Climate",
+        "Analysis",
+        "fusion power"
+      ]
+    },
+    {
+      "title": "ScreenShot tool for Agent AI",
+      "url": "https://stackoverflow.com/questions/80025499/screenshot-tool-for-agent-ai",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": -9,
+      "comments": 0,
+      "author": null,
+      "published_at": "2026-12-31T16:08:04Z",
+      "tags": [
+        "best-practices",
+        "python"
+      ]
+    },
+    {
+      "title": "Making my chatbot for my IDE to reason naturally",
+      "url": "https://stackoverflow.com/questions/80025498/making-my-chatbot-for-my-ide-to-reason-naturally",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": -7,
+      "comments": 0,
+      "author": null,
+      "published_at": "2026-12-31T16:00:37Z",
+      "tags": [
+        "chatbot"
+      ]
+    },
+    {
+      "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+      "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+      "discussion_url": null,
+      "source": "TechCrunch",
+      "score": null,
+      "comments": null,
+      "author": "Jagmeet Singh",
+      "published_at": "2026-12-31T16:00:00Z",
+      "tags": [
+        "Startups",
+        "TC"
+      ]
+    },
+    {
+      "title": "Apache redirect a request to two different places",
+      "url": "https://stackoverflow.com/questions/80025497/apache-redirect-a-request-to-two-different-places",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": 1,
+      "comments": 0,
+      "author": null,
+      "published_at": "2026-12-31T15:56:09Z",
+      "tags": [
+        "php",
+        "apache"
+      ]
+    },
+    {
+      "title": "FTSE 100 ends the year 10% up despite war and rising interest rates",
+      "url": "https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates",
+      "discussion_url": null,
+      "source": "The Guardian Tech",
+      "score": null,
+      "comments": null,
+      "author": "Graeme Wearden",
+      "published_at": "2026-12-31T15:45:21Z",
+      "tags": [
+        "FTSE",
+        "Shares",
+        "UK news",
+        "Business"
+      ]
+    },
+    {
+      "title": "JS problem for web application that checks emails",
+      "url": "https://stackoverflow.com/questions/80025494/js-problem-for-web-application-that-checks-emails",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": -5,
+      "comments": 0,
+      "author": null,
+      "published_at": "2026-12-31T15:01:37Z",
+      "tags": [
+        "javascript",
+        "html",
+        "css"
+      ]
+    },
+    {
+      "title": "Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses",
+      "url": "https://www.infoq.com/news/2026/12/google-harbor-atif-v20/",
+      "discussion_url": null,
+      "source": "InfoQ",
+      "score": null,
+      "comments": null,
+      "author": "Hien Luu",
+      "published_at": "2026-12-31T15:00:00Z",
+      "tags": [
+        "Agents",
+        "Agentic AI Architecture",
+        "AI, ML & Data Engineering",
+        "news"
+      ]
+    },
+    {
+      "title": "Niri 26.12 Released",
+      "url": "https://lwn.net/Articles/1117144/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51133629",
+      "source": "Hacker News",
+      "score": 124,
+      "comments": 66,
+      "author": "ndr",
+      "published_at": "2026-12-31T14:58:42Z",
+      "tags": [
+        "lwn.net"
+      ]
+    },
+    {
+      "title": "Ladybird browser flies onto Windows",
+      "url": "https://www.theregister.com/software/2026/12/31/ladybird-browser-flies-onto-windows/5318719",
+      "discussion_url": null,
+      "source": "The Register",
+      "score": null,
+      "comments": null,
+      "author": "Richard Speed",
+      "published_at": "2026-12-31T14:09:47Z",
+      "tags": [
+        "software"
+      ]
+    },
+    {
+      "title": "Security updates for Thursday",
+      "url": "https://lwn.net/Articles/1117143/",
+      "discussion_url": null,
+      "source": "LWN",
+      "score": null,
+      "comments": null,
+      "author": "jzb",
+      "published_at": "2026-12-31T14:03:58Z",
+      "tags": []
+    },
+    {
+      "title": "Pushing 50, Voyager 1 returns to science operations",
+      "url": "https://www.theregister.com/science/2026/12/31/pushing-50-voyager-1-returns-to-science-operations/5318713",
+      "discussion_url": null,
+      "source": "The Register",
+      "score": null,
+      "comments": null,
+      "author": "Richard Speed",
+      "published_at": "2026-12-31T14:02:31Z",
+      "tags": [
+        "science"
+      ]
+    },
+    {
+      "title": "Hardware vs Software Driver Issue Ubuntu OS",
+      "url": "https://stackoverflow.com/questions/80025488/hardware-vs-software-driver-issue-ubuntu-os",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": -2,
+      "comments": 0,
+      "author": null,
+      "published_at": "2026-12-31T13:52:08Z",
+      "tags": [
+        "ubuntu"
+      ]
+    },
+    {
+      "title": "Acorn A3000 finds new life in a modern desktop companion",
+      "url": "https://www.theregister.com/offbeat/2026/12/31/acorn-a3000-finds-new-life-in-a-modern-desktop-companion/5318707",
+      "discussion_url": null,
+      "source": "The Register",
+      "score": null,
+      "comments": null,
+      "author": "Richard Speed",
+      "published_at": "2026-12-31T13:44:59Z",
+      "tags": [
+        "offbeat"
+      ]
+    },
+    {
+      "title": "Thunderbird MIME handler errors due to not finding binary",
+      "url": "https://stackoverflow.com/questions/80025484/thunderbird-mime-handler-errors-due-to-not-finding-binary",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": -1,
+      "comments": 0,
+      "author": null,
+      "published_at": "2026-12-31T13:13:30Z",
+      "tags": [
+        "ubuntu",
+        "mime",
+        "thunderbird"
+      ]
+    },
+    {
+      "title": "How to structure an in-house native RASP SDK for Flutter (Android C++ / iOS Swift) from scratch?",
+      "url": "https://stackoverflow.com/questions/80025483/how-to-structure-an-in-house-native-rasp-sdk-for-flutter-android-c-ios-swif",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": -1,
+      "comments": 0,
+      "author": null,
+      "published_at": "2026-12-31T13:06:05Z",
+      "tags": [
+        "android",
+        "ios",
+        "flutter",
+        "mobile-security"
+      ]
+    },
+    {
+      "title": "How to handle high-volume asynchronous processing in Spring Boot without overwhelming the database?",
+      "url": "https://stackoverflow.com/questions/80025482/how-to-handle-high-volume-asynchronous-processing-in-spring-boot-without-overwhe",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": 1,
+      "comments": 1,
+      "author": null,
+      "published_at": "2026-12-31T13:05:40Z",
+      "tags": [
+        "java",
+        "spring",
+        "database",
+        "spring-boot"
+      ]
+    },
+    {
+      "title": "Ruby 4.1.0 addresses the RAMpocalypse",
+      "url": "https://www.theregister.com/devops/2026/12/31/ruby-410-addresses-the-rampocalypse/5318658",
+      "discussion_url": null,
+      "source": "The Register",
+      "score": null,
+      "comments": null,
+      "author": "Joab Jackson",
+      "published_at": "2026-12-31T12:30:00Z",
+      "tags": [
+        "devops"
+      ]
+    },
+    {
+      "title": "Running mosquitto-broker (MQTT Broker) in podman container",
+      "url": "https://stackoverflow.com/questions/80025478/running-mosquitto-broker-mqtt-broker-in-podman-container",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": 0,
+      "comments": 0,
+      "author": null,
+      "published_at": "2026-12-31T12:22:57Z",
+      "tags": [
+        "ubuntu",
+        "containers",
+        "mqtt",
+        "mosquitto"
+      ]
+    },
+    {
+      "title": "Native window drawing another window frame into itself when resized over RDP",
+      "url": "https://stackoverflow.com/questions/80025476/native-window-drawing-another-window-frame-into-itself-when-resized-over-rdp",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": 3,
+      "comments": 0,
+      "author": null,
+      "published_at": "2026-12-31T12:06:52Z",
+      "tags": [
+        "c",
+        "windows",
+        "winapi",
+        "gdi"
+      ]
+    },
+    {
+      "title": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
+      "url": "https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai",
+      "discussion_url": null,
+      "source": "The Guardian Tech",
+      "score": null,
+      "comments": null,
+      "author": "Adam Popescu in Patagonia, Chile",
+      "published_at": "2026-12-31T12:00:50Z",
+      "tags": [
+        "Rewilding",
+        "Argentina",
+        "Chile",
+        "AI (artificial intelligence)"
+      ]
+    },
+    {
+      "title": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
+      "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+      "discussion_url": null,
+      "source": "The Guardian Tech",
+      "score": null,
+      "comments": null,
+      "author": "Johana Bhuiyan",
+      "published_at": "2026-12-31T12:00:49Z",
+      "tags": [
+        "Technology",
+        "Google",
+        "AI (artificial intelligence)",
+        "Alphabet"
+      ]
+    },
+    {
+      "title": "TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops",
+      "url": "https://www.infoq.com/news/2026/12/testmu-ai-embody/",
+      "discussion_url": null,
+      "source": "InfoQ",
+      "score": null,
+      "comments": null,
+      "author": "Craig Risi",
+      "published_at": "2026-12-31T12:00:00Z",
+      "tags": [
+        "Software Testing",
+        "AI Coding",
+        "Integration Testing",
+        "Automated testing"
+      ]
+    },
+    {
+      "title": "How Artificial Intelligence Changes the Work of Software Engineers",
+      "url": "https://www.infoq.com/news/2026/12/AI-work-software-engineer/",
+      "discussion_url": null,
+      "source": "InfoQ",
+      "score": null,
+      "comments": null,
+      "author": "Ben Linders",
+      "published_at": "2026-12-31T11:53:00Z",
+      "tags": [
+        "Software Engineering",
+        "Agents",
+        "Collaboration",
+        "Agile Conferences"
+      ]
+    },
+    {
+      "title": "Microsoft Windows woefully behind the times at keeping time",
+      "url": "https://www.theregister.com/offbeat/2026/12/31/microsoft-windows-woefully-behind-the-times-at-keeping-time/5313847",
+      "discussion_url": null,
+      "source": "The Register",
+      "score": null,
+      "comments": null,
+      "author": "Joab Jackson",
+      "published_at": "2026-12-31T11:33:00Z",
+      "tags": [
+        "offbeat"
+      ]
+    },
+    {
+      "title": "ESP32P4 MIPI communication with AML060T011A display",
+      "url": "https://stackoverflow.com/questions/80025466/esp32p4-mipi-communication-with-aml060t011a-display",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": -1,
+      "comments": 0,
+      "author": null,
+      "published_at": "2026-12-31T10:56:34Z",
+      "tags": [
+        "esp32"
+      ]
+    },
+    {
+      "title": "Combining a tumbling average with a conditional quality count",
+      "url": "https://stackoverflow.com/questions/80025462/combining-a-tumbling-average-with-a-conditional-quality-count",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": -4,
+      "comments": 0,
+      "author": null,
+      "published_at": "2026-12-31T10:16:26Z",
+      "tags": [
+        "apache-iotdb",
+        "tablemodel"
+      ]
+    },
+    {
+      "title": "How can I find duplicate objects in a large JavaScript array based on multiple properties?",
+      "url": "https://stackoverflow.com/questions/80025458/how-can-i-find-duplicate-objects-in-a-large-javascript-array-based-on-multiple-p",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": -1,
+      "comments": 5,
+      "author": null,
+      "published_at": "2026-12-31T10:02:31Z",
+      "tags": [
+        "javascript",
+        "arrays",
+        "performance"
+      ]
+    },
+    {
+      "title": "Blocked GPS, arrests and cancelled dives: how the Russia-Ukraine war is interfering with scientific work at sea",
+      "url": "https://www.theguardian.com/environment/2026/dec/31/russia-scientists-baltic-sea-chemical-munitions-gps-interference",
+      "discussion_url": null,
+      "source": "The Guardian Tech",
+      "score": null,
+      "comments": null,
+      "author": "Tadeusz Michrowski",
+      "published_at": "2026-12-31T10:00:48Z",
+      "tags": [
+        "Russia",
+        "Denmark",
+        "GPS",
+        "Environment"
+      ]
+    },
+    {
+      "title": "How Copenhagen charts a path forward for clean shipping",
+      "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+      "discussion_url": null,
+      "source": "MIT Technology Review",
+      "score": null,
+      "comments": null,
+      "author": "Amy Nordrum",
+      "published_at": "2026-12-31T10:00:00Z",
+      "tags": [
+        "Climate change and energy",
+        "App"
+      ]
+    },
+    {
+      "title": "Why does adding \\n to cout make the output visible before a segmentation fault?",
+      "url": "https://stackoverflow.com/questions/80025456/why-does-adding-n-to-cout-make-the-output-visible-before-a-segmentation-fault",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": 1,
+      "comments": 2,
+      "author": null,
+      "published_at": "2026-12-31T09:39:39Z",
+      "tags": [
+        "c++"
+      ]
+    },
+    {
+      "title": "Airbus wings it to French cloud, but leaves plenty of baggage at AWS",
+      "url": "https://www.theregister.com/paas-and-iaas/2026/12/31/airbus-wings-it-to-french-cloud-but-leaves-plenty-of-baggage-at-aws/5316442",
+      "discussion_url": null,
+      "source": "The Register",
+      "score": null,
+      "comments": null,
+      "author": "Paul Kunert",
+      "published_at": "2026-12-31T09:15:00Z",
+      "tags": [
+        "paas and iaas"
+      ]
+    },
+    {
+      "title": "Article: Building a Self-Service Performance Testing Platform",
+      "url": "https://www.infoq.com/articles/performance-testing-platform-self-service/",
+      "discussion_url": null,
+      "source": "InfoQ",
+      "score": null,
+      "comments": null,
+      "author": "Raisa Lipatova",
+      "published_at": "2026-12-31T09:00:00Z",
+      "tags": [
+        "Load Testing",
+        "Automated testing",
+        "Performance & Scalability",
+        "Artificial Intelligence"
+      ]
+    },
+    {
+      "title": "Phishers created fake video conference to fool CEO into giving up his password",
+      "url": "https://www.theregister.com/security/2026/12/31/phishers-created-fake-video-conference-to-fool-ceo-into-giving-up-his-password/5318643",
+      "discussion_url": null,
+      "source": "The Register",
+      "score": null,
+      "comments": null,
+      "author": "Avram Piltch",
+      "published_at": "2026-12-31T08:30:00Z",
+      "tags": [
+        "security"
+      ]
+    },
+    {
+      "title": "Group privileges and compound SQL (compiled) statement",
+      "url": "https://stackoverflow.com/questions/80025449/group-privileges-and-compound-sql-compiled-statement",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": 0,
+      "comments": 0,
+      "author": null,
+      "published_at": "2026-12-31T08:07:11Z",
+      "tags": [
+        "db2",
+        "privileges"
+      ]
+    },
+    {
+      "title": "Artificial intelligence prominent in 2027 New Year Honours",
+      "url": "https://www.computerweekly.com/news/366656125/Artificial-intelligence-prominent-in-2027-New-Year-Honours",
+      "discussion_url": null,
+      "source": "Computer Weekly",
+      "score": null,
+      "comments": null,
+      "author": null,
+      "published_at": "2026-12-31T08:00:00Z",
+      "tags": []
+    },
     {
       "title": "Trump signs legislation to ban Chinese cars from US market",
       "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
@@ -74,7 +690,115 @@
       "score": null,
       "comments": null,
       "author": null,
-      "published_at": "2026-12-31T04:30:42Z",
+      "published_at": "2026-12-31T07:20:23Z",
+      "tags": []
+    },
+    {
+      "title": "Symantec Uncovers Mooncrack, a Credential-Stealing Campaign against LiteLLM Gateways and MCP Servers",
+      "url": "https://www.infoq.com/news/2026/12/mooncrack-credential-stealing/",
+      "discussion_url": null,
+      "source": "InfoQ",
+      "score": null,
+      "comments": null,
+      "author": "Olimpiu Pop",
+      "published_at": "2026-12-31T07:07:00Z",
+      "tags": [
+        "Credential Stealing",
+        "Threat detection",
+        "DevOps",
+        "news"
+      ]
+    },
+    {
+      "title": "Nuxt 4.7 Ships with Experimental Nitro v3 Support, WebMCP for AI Agents, and Major Performance Gains",
+      "url": "https://www.infoq.com/news/2026/12/nuxt-4-7-mcp/",
+      "discussion_url": null,
+      "source": "InfoQ",
+      "score": null,
+      "comments": null,
+      "author": "Daniel Curtis",
+      "published_at": "2026-12-31T07:06:00Z",
+      "tags": [
+        "WebMCP",
+        "TypeScript",
+        "Vue.js",
+        "JavaScript"
+      ]
+    },
+    {
+      "title": "How to detect the original client IP address in Django when multiple systems access the application through the same NAT/Apache server?",
+      "url": "https://stackoverflow.com/questions/80025425/how-to-detect-the-original-client-ip-address-in-django-when-multiple-systems-acc",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": 1,
+      "comments": 1,
+      "author": null,
+      "published_at": "2026-12-31T05:14:05Z",
+      "tags": [
+        "django",
+        "apache",
+        "http",
+        "session"
+      ]
+    },
+    {
+      "title": "‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday",
+      "url": "https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman",
+      "discussion_url": null,
+      "source": "The Guardian Tech",
+      "score": null,
+      "comments": null,
+      "author": "Catherine Shoard",
+      "published_at": "2026-12-31T05:00:44Z",
+      "tags": [
+        "Biopics",
+        "Andrew Garfield",
+        "Luca Guadagnino",
+        "Film"
+      ]
+    },
+    {
+      "title": "National Crime Agency officers scoop 2027 New Year Honours",
+      "url": "https://www.computerweekly.com/news/366656167/National-Crime-Agency-officers-scoop-2027-New-Year-Honours",
+      "discussion_url": null,
+      "source": "Computer Weekly",
+      "score": null,
+      "comments": null,
+      "author": null,
+      "published_at": "2026-12-31T04:30:00Z",
+      "tags": []
+    },
+    {
+      "title": "Top 10 police technology stories of 2026",
+      "url": "https://www.computerweekly.com/news/366655758/Top-10-police-technology-stories-of-2026",
+      "discussion_url": null,
+      "source": "Computer Weekly",
+      "score": null,
+      "comments": null,
+      "author": null,
+      "published_at": "2026-12-31T04:15:00Z",
+      "tags": []
+    },
+    {
+      "title": "Top 10 investigations, surveillance, privacy and encryption stories of 2026",
+      "url": "https://www.computerweekly.com/news/366655489/Top-10-investigations-surveillance-privacy-and-encryption-stories-of-2026",
+      "discussion_url": null,
+      "source": "Computer Weekly",
+      "score": null,
+      "comments": null,
+      "author": null,
+      "published_at": "2026-12-31T04:00:00Z",
+      "tags": []
+    },
+    {
+      "title": "Top 10 data sovereignty stories of 2026",
+      "url": "https://www.computerweekly.com/news/366655756/Top-10-data-sovereignty-stories-of-2026",
+      "discussion_url": null,
+      "source": "Computer Weekly",
+      "score": null,
+      "comments": null,
+      "author": null,
+      "published_at": "2026-12-31T04:00:00Z",
       "tags": []
     },
     {
@@ -98,7 +822,7 @@
       "url": "https://stackoverflow.com/questions/80025420/app-cannot-be-accessed-when-ufw-docker-allow-dokploy-traefik-is-used",
       "discussion_url": null,
       "source": "Stack Overflow (perguntas)",
-      "score": 0,
+      "score": -3,
       "comments": 0,
       "author": null,
       "published_at": "2026-12-31T02:08:54Z",
@@ -109,7 +833,7 @@
       ]
     },
     {
-      "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
       "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
       "discussion_url": null,
       "source": "BBC Technology",
@@ -139,8 +863,8 @@
       "url": "https://stackoverflow.com/questions/80025416/rails-and-postgresql-uuid-index-failing-controller-tests-intermittently",
       "discussion_url": null,
       "source": "Stack Overflow (perguntas)",
-      "score": 1,
-      "comments": 0,
+      "score": 4,
+      "comments": 2,
       "author": null,
       "published_at": "2026-12-31T00:57:45Z",
       "tags": [
@@ -166,43 +890,12 @@
       ]
     },
     {
-      "title": "LiberNT blue screens in QEMU/KVM at HalAllocateAdapterChannel (STOP 0x1E / 0x7E) with default virt-manager devices",
-      "url": "https://stackoverflow.com/questions/80025412/libernt-blue-screens-in-qemu-kvm-at-halallocateadapterchannel-stop-0x1e-0x7e",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": -3,
-      "comments": 1,
-      "author": null,
-      "published_at": "2026-12-31T00:11:51Z",
-      "tags": [
-        "virtual-machine",
-        "qemu",
-        "kvm",
-        "react-os"
-      ]
-    },
-    {
-      "title": "How to detect when a cube is directly above another cube in Godot?",
-      "url": "https://stackoverflow.com/questions/80025411/how-to-detect-when-a-cube-is-directly-above-another-cube-in-godot",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": 0,
-      "comments": 0,
-      "author": null,
-      "published_at": "2026-12-31T00:11:02Z",
-      "tags": [
-        "godot",
-        "gdscript",
-        "godot4"
-      ]
-    },
-    {
       "title": "How would I go about applying localStorage to this code to keep the theme applied over pages and reloads?",
       "url": "https://stackoverflow.com/questions/80025408/how-would-i-go-about-applying-localstorage-to-this-code-to-keep-the-theme-applie",
       "discussion_url": null,
       "source": "Stack Overflow (perguntas)",
       "score": 3,
-      "comments": 1,
+      "comments": 2,
       "author": null,
       "published_at": "2026-12-31T00:02:52Z",
       "tags": [
@@ -225,32 +918,16 @@
       ]
     },
     {
-      "title": "How to handle/create a browser and Nodejs compatible library which has imported nodejs utilities inside?",
-      "url": "https://stackoverflow.com/questions/80025404/how-to-handle-create-a-browser-and-nodejs-compatible-library-which-has-imported",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": 1,
-      "comments": 0,
-      "author": null,
-      "published_at": "2026-12-30T22:39:37Z",
-      "tags": [
-        "javascript",
-        "node.js",
-        "npm",
-        "package"
-      ]
-    },
-    {
       "title": "WASM Modules Running Out of Memory",
       "url": "https://stackoverflow.com/questions/80025401/wasm-modules-running-out-of-memory",
       "discussion_url": null,
       "source": "Stack Overflow (perguntas)",
       "score": 4,
-      "comments": 0,
+      "comments": 1,
       "author": null,
       "published_at": "2026-12-30T21:59:32Z",
       "tags": [
-        "java",
+        "javascript",
         "bioinformatics",
         "webassembly"
       ]
@@ -260,7 +937,7 @@
       "url": "https://stackoverflow.com/questions/80025394/google-ads-showing-double-conversions",
       "discussion_url": null,
       "source": "Stack Overflow (perguntas)",
-      "score": -3,
+      "score": -6,
       "comments": 0,
       "author": null,
       "published_at": "2026-12-30T21:00:17Z",
@@ -269,7 +946,7 @@
       ]
     },
     {
-      "title": "Read blank field into python/pandas dataframe using read_fwf",
+      "title": "Read blank field into Python/pandas DataFrame using read_fwf",
       "url": "https://stackoverflow.com/questions/80025391/read-blank-field-into-python-pandas-dataframe-using-read-fwf",
       "discussion_url": null,
       "source": "Stack Overflow (perguntas)",
@@ -343,21 +1020,6 @@
       ]
     },
     {
-      "title": "Svelte global CSS issues",
-      "url": "https://stackoverflow.com/questions/80025384/svelte-global-css-issues",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": -1,
-      "comments": 0,
-      "author": null,
-      "published_at": "2026-12-30T19:07:12Z",
-      "tags": [
-        "css",
-        "svelte",
-        "sveltekit"
-      ]
-    },
-    {
       "title": "Is Kalshi stacked against the little guy?",
       "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
       "discussion_url": null,
@@ -373,43 +1035,11 @@
       ]
     },
     {
-      "title": "Google Colab \"GapiError: The domain policy has disabled third-party Drive apps.\" when creating a new notebook",
-      "url": "https://stackoverflow.com/questions/80025381/google-colab-gapierror-the-domain-policy-has-disabled-third-party-drive-apps",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": 0,
-      "comments": 1,
-      "author": null,
-      "published_at": "2026-12-30T18:49:40Z",
-      "tags": [
-        "jupyter-notebook",
-        "google-drive-api",
-        "google-colaboratory",
-        "google-workspace"
-      ]
-    },
-    {
-      "title": "How can I create a single page that can have different images and text without making separate pages?",
-      "url": "https://stackoverflow.com/questions/80025380/how-can-i-create-a-single-page-that-can-have-different-images-and-text-without-m",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": -5,
-      "comments": 0,
-      "author": null,
-      "published_at": "2026-12-30T18:47:40Z",
-      "tags": [
-        "advice",
-        "javascript",
-        "php",
-        "html"
-      ]
-    },
-    {
       "title": "Azure Logic Apps built-in X12 Decode fails at HL segment for HIPAA 837P using BizTalk schema Azure Logic Apps built-in X12 Decode fails at HL for 837P",
       "url": "https://stackoverflow.com/questions/80025377/azure-logic-apps-built-in-x12-decode-fails-at-hl-segment-for-hipaa-837p-using-bi",
       "discussion_url": null,
       "source": "Stack Overflow (perguntas)",
-      "score": -2,
+      "score": -4,
       "comments": 0,
       "author": null,
       "published_at": "2026-12-30T18:17:03Z",
@@ -430,53 +1060,6 @@
       "author": null,
       "published_at": "2026-12-30T18:02:06Z",
       "tags": []
-    },
-    {
-      "title": "Why does togglePopover() immediately reopen a popover=\"auto\" when clicking the toggle button?",
-      "url": "https://stackoverflow.com/questions/80025376/why-does-togglepopover-immediately-reopen-a-popover-auto-when-clicking-the-t",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": 2,
-      "comments": 1,
-      "author": null,
-      "published_at": "2026-12-30T17:49:43Z",
-      "tags": [
-        "javascript",
-        "html",
-        "dom-events",
-        "popover"
-      ]
-    },
-    {
-      "title": "Is it technically possible to retrieve and download anime episodes from streaming websites such as AniWorld?",
-      "url": "https://stackoverflow.com/questions/80025372/is-it-technically-possible-to-retrieve-and-download-anime-episodes-from-streamin",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": -4,
-      "comments": 0,
-      "author": null,
-      "published_at": "2026-12-30T17:24:25Z",
-      "tags": [
-        "android",
-        "flutter",
-        "dart",
-        "ffmpeg"
-      ]
-    },
-    {
-      "title": "As vibe coder did you have a significant success?",
-      "url": "https://stackoverflow.com/questions/80025371/as-vibe-coder-did-you-have-a-significant-success",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": -11,
-      "comments": 0,
-      "author": null,
-      "published_at": "2026-12-30T17:19:30Z",
-      "tags": [
-        "artificial-intelligence",
-        "project",
-        "claude-code"
-      ]
     },
     {
       "title": "A developer offered Telegram a cut of his revenue to use its AI. Three weeks later, Telegram changed the license.",
@@ -510,7 +1093,7 @@
       ]
     },
     {
-      "title": "Uber Migrates its Huge Data Lake to the Cloud Without Halting Production",
+      "title": "Uber Migrates its Huge Data Lake to the Cloud without Halting Production",
       "url": "https://www.infoq.com/news/2026/12/uber-data-lake-migration/",
       "discussion_url": null,
       "source": "InfoQ",
@@ -519,24 +1102,10 @@
       "author": "Sergio De Simone",
       "published_at": "2026-12-30T17:00:00Z",
       "tags": [
+        "Cloud Migration",
         "Uber",
         "Hadoop",
-        "Cloud Migration",
         "Google Cloud Platform"
-      ]
-    },
-    {
-      "title": "uv + pyproject.toml with no module",
-      "url": "https://stackoverflow.com/questions/80025369/uv-pyproject-toml-with-no-module",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": 2,
-      "comments": 1,
-      "author": null,
-      "published_at": "2026-12-30T16:56:54Z",
-      "tags": [
-        "pyproject.toml",
-        "uv"
       ]
     },
     {
@@ -568,20 +1137,6 @@
       ]
     },
     {
-      "title": "How can I know whether the C standard guarantees something my code relies on?",
-      "url": "https://stackoverflow.com/questions/80025363/how-can-i-know-whether-the-c-standard-guarantees-something-my-code-relies-on",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": -4,
-      "comments": 0,
-      "author": null,
-      "published_at": "2026-12-30T16:18:42Z",
-      "tags": [
-        "advice",
-        "c"
-      ]
-    },
-    {
       "title": "Creating your own luck in the tech industry with swyx",
       "url": "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech",
       "discussion_url": null,
@@ -591,22 +1146,6 @@
       "author": "Gergely Orosz",
       "published_at": "2026-12-30T16:11:37Z",
       "tags": []
-    },
-    {
-      "title": "Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026",
-      "url": "https://www.theguardian.com/technology/2026/dec/30/ai-wrap-2026",
-      "discussion_url": null,
-      "source": "The Guardian Tech",
-      "score": null,
-      "comments": null,
-      "author": "Blake Montgomery US tech editor",
-      "published_at": "2026-12-30T16:00:26Z",
-      "tags": [
-        "AI (artificial intelligence)",
-        "Technology",
-        "Sam Altman",
-        "Elon Musk"
-      ]
     },
     {
       "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
@@ -715,34 +1254,6 @@
       ]
     },
     {
-      "title": "SpaceX unveils plans to sling satellites at the the Moon",
-      "url": "https://www.theregister.com/science/2026/12/30/spacex-unveils-plans-to-sling-satellites-at-the-the-moon/5318627",
-      "discussion_url": null,
-      "source": "The Register",
-      "score": null,
-      "comments": null,
-      "author": "Richard Speed",
-      "published_at": "2026-12-30T15:26:56Z",
-      "tags": [
-        "science"
-      ]
-    },
-    {
-      "title": "best Practices for using AES key for encryption in Java",
-      "url": "https://stackoverflow.com/questions/80025356/best-practices-for-using-aes-key-for-encryption-in-java",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": -5,
-      "comments": 1,
-      "author": null,
-      "published_at": "2026-12-30T15:01:00Z",
-      "tags": [
-        "best-practices",
-        "java",
-        "encryption"
-      ]
-    },
-    {
       "title": "From GTA to gamer brain to retro C64s: our most popular gaming articles of the year",
       "url": "https://www.theguardian.com/games/2026/dec/29/from-gta-to-gamer-brain-to-retro-c64s-our-most-popular-gaming-articles-of-the-year",
       "discussion_url": null,
@@ -807,52 +1318,10 @@
       "author": "Leela Kumili",
       "published_at": "2026-12-30T14:49:00Z",
       "tags": [
-        "Backend For Frontend",
-        "Database",
         "Java",
+        "Query",
+        "Database",
         "Web Development"
-      ]
-    },
-    {
-      "title": "Airport departure board has lost the GPS plot",
-      "url": "https://www.theregister.com/offbeat/2026/12/30/airport-departure-board-has-lost-the-gps-plot/5318595",
-      "discussion_url": null,
-      "source": "The Register",
-      "score": null,
-      "comments": null,
-      "author": "Richard Speed",
-      "published_at": "2026-12-30T14:40:59Z",
-      "tags": [
-        "offbeat"
-      ]
-    },
-    {
-      "title": "International Space Station chills out during the holidays",
-      "url": "https://www.theregister.com/science/2026/12/30/international-space-station-chills-out-during-the-holidays/5318603",
-      "discussion_url": null,
-      "source": "The Register",
-      "score": null,
-      "comments": null,
-      "author": "Richard Speed",
-      "published_at": "2026-12-30T14:36:40Z",
-      "tags": [
-        "science"
-      ]
-    },
-    {
-      "title": "Everything everywhere not all at once: why scientists are working to redefine the second",
-      "url": "https://www.theguardian.com/science/2026/dec/31/everything-everywhere-not-all-at-once-why-scientists-are-working-to-redefine-the-second",
-      "discussion_url": null,
-      "source": "The Guardian Tech",
-      "score": null,
-      "comments": null,
-      "author": "Tory Shepherd",
-      "published_at": "2026-12-30T14:00:26Z",
-      "tags": [
-        "Science",
-        "Research and development",
-        "Australia news",
-        "Technology"
       ]
     },
     {
@@ -910,22 +1379,6 @@
       "tags": []
     },
     {
-      "title": "Can't open image file",
-      "url": "https://stackoverflow.com/questions/80025348/cant-open-image-file",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": 1,
-      "comments": 1,
-      "author": null,
-      "published_at": "2026-12-30T13:45:15Z",
-      "tags": [
-        "c++",
-        "game-development",
-        "game-engine",
-        "stb-image"
-      ]
-    },
-    {
       "title": "Google says Gemini 4 code was stolen. It hasn’t said whether the weights were, too.",
       "url": "https://thenewstack.io/google-gemini-code-theft/",
       "discussion_url": null,
@@ -942,38 +1395,11 @@
       ]
     },
     {
-      "title": "Is it possible to include an element's HTML class in a CSS url() function?",
-      "url": "https://stackoverflow.com/questions/80025345/is-it-possible-to-include-an-elements-html-class-in-a-css-url-function",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": 1,
-      "comments": 1,
-      "author": null,
-      "published_at": "2026-12-30T13:12:51Z",
-      "tags": [
-        "html",
-        "css"
-      ]
-    },
-    {
-      "title": "Less power, less complexity, less latency: Lambda sings praise for CPO switching",
-      "url": "https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365",
-      "discussion_url": null,
-      "source": "The Register",
-      "score": null,
-      "comments": null,
-      "author": "Tobias Mann",
-      "published_at": "2026-12-30T13:11:00Z",
-      "tags": [
-        "networks"
-      ]
-    },
-    {
       "title": "Modifying a struct inside of a struct - {error: invalid type argument of '->' (have 'date_t')}",
       "url": "https://stackoverflow.com/questions/80025338/modifying-a-struct-inside-of-a-struct-error-invalid-type-argument-of-h",
       "discussion_url": null,
       "source": "Stack Overflow (perguntas)",
-      "score": 4,
+      "score": 6,
       "comments": 2,
       "author": null,
       "published_at": "2026-12-30T12:47:51Z",
@@ -999,46 +1425,17 @@
       ]
     },
     {
-      "title": "MariaDB welcomes AI-assisted contributions, but wants humans accountable",
-      "url": "https://www.theregister.com/databases/2026/12/30/mariadb-welcomes-ai-assisted-contributions-but-wants-humans-accountable/5317036",
-      "discussion_url": null,
-      "source": "The Register",
-      "score": null,
-      "comments": null,
-      "author": "Lindsay Clark",
-      "published_at": "2026-12-30T11:59:00Z",
-      "tags": [
-        "databases"
-      ]
-    },
-    {
-      "title": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert",
-      "url": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman",
-      "discussion_url": null,
-      "source": "The Guardian Tech",
-      "score": null,
-      "comments": null,
-      "author": "Robert Booth UK technology editor",
-      "published_at": "2026-12-30T11:46:55Z",
-      "tags": [
-        "AI (artificial intelligence)",
-        "DeepMind",
-        "Microsoft",
-        "Technology"
-      ]
-    },
-    {
-      "title": "StaticFileCache: encoding problem when 404 page is cached",
-      "url": "https://stackoverflow.com/questions/80025313/staticfilecache-encoding-problem-when-404-page-is-cached",
+      "title": "How do I find the index of the matching \"]\" for a specific \"[\", or a matching \"[\" for a specific \"]\"?",
+      "url": "https://stackoverflow.com/questions/80025323/how-do-i-find-the-index-of-the-matching-for-a-specific-or-a-matching",
       "discussion_url": null,
       "source": "Stack Overflow (perguntas)",
       "score": -1,
-      "comments": 1,
+      "comments": 2,
       "author": null,
-      "published_at": "2026-12-30T11:01:14Z",
+      "published_at": "2026-12-30T11:51:10Z",
       "tags": [
-        "typo3",
-        "typo3-extensions"
+        "python",
+        "string"
       ]
     },
     {
@@ -1051,10 +1448,10 @@
       "author": "Giannis Polyzos, Anton Borisov",
       "published_at": "2026-12-30T11:00:00Z",
       "tags": [
-        "Change Data Capture",
+        "Data Lake",
         "Apache Flink",
-        "Streaming",
-        "Apache Kafka"
+        "Transcripts",
+        "Streaming"
       ]
     },
     {
@@ -1067,32 +1464,6 @@
       "author": null,
       "published_at": "2026-12-30T10:47:35Z",
       "tags": []
-    },
-    {
-      "title": "Freenet, a decentralized web alternative, goes 1.0 without flagship privacy guarantee",
-      "url": "https://www.theregister.com/networks/2026/12/30/freenet-a-decentralized-web-alternative-goes-10-without-flagship-privacy-guarantee/5318588",
-      "discussion_url": null,
-      "source": "The Register",
-      "score": null,
-      "comments": null,
-      "author": "Joab Jackson",
-      "published_at": "2026-12-30T10:41:00Z",
-      "tags": [
-        "networks"
-      ]
-    },
-    {
-      "title": "how to use multiple languages in java 21",
-      "url": "https://stackoverflow.com/questions/80025305/how-to-use-multiple-languages-in-java-21",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": -7,
-      "comments": 1,
-      "author": null,
-      "published_at": "2026-12-30T10:13:45Z",
-      "tags": [
-        "java"
-      ]
     },
     {
       "title": "Job titles of the future: Neural implant trainer",
@@ -1140,86 +1511,11 @@
       ]
     },
     {
-      "title": "IdeaVim: \"=\" operator does nothing in IntelliJ IDEA 2026.3",
-      "url": "https://stackoverflow.com/questions/80025297/ideavim-operator-does-nothing-in-intellij-idea-2026-3",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": 0,
-      "comments": 1,
-      "author": null,
-      "published_at": "2026-12-30T09:35:45Z",
-      "tags": [
-        "intellij-idea",
-        "ideavim"
-      ]
-    },
-    {
-      "title": "Many are queued, few are chosen in the scrap for public supercomputer time",
-      "url": "https://www.theregister.com/hpc/2026/12/30/many-are-queued-few-are-chosen-in-the-scrap-for-public-supercomputer-time/5312374",
-      "discussion_url": null,
-      "source": "The Register",
-      "score": null,
-      "comments": null,
-      "author": "Abhishek Jadhav",
-      "published_at": "2026-12-30T09:26:00Z",
-      "tags": [
-        "hpc"
-      ]
-    },
-    {
-      "title": "Article: When Swift Actors Are Not Enough: Preventing Stale Results and Cancellation Races",
-      "url": "https://www.infoq.com/articles/swift-concurrency-stale-results-cancellation-races/",
-      "discussion_url": null,
-      "source": "InfoQ",
-      "score": null,
-      "comments": null,
-      "author": "Abhishek Gang Deb",
-      "published_at": "2026-12-30T09:00:00Z",
-      "tags": [
-        "MacOS",
-        "Mobile",
-        "Swift",
-        "Structured Concurrency"
-      ]
-    },
-    {
-      "title": "AI agents could be tasked with running disinformation drives, experts warn",
-      "url": "https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation",
-      "discussion_url": null,
-      "source": "The Guardian Tech",
-      "score": null,
-      "comments": null,
-      "author": "Dan Milmo Global technology editor",
-      "published_at": "2026-12-30T08:00:16Z",
-      "tags": [
-        "AI (artificial intelligence)",
-        "Chatbots",
-        "Data and computer security",
-        "Computing"
-      ]
-    },
-    {
-      "title": "How ‘insidious’ nostalgia networks hook UK social media users into disinformation and conspiracy theories",
-      "url": "https://www.theguardian.com/media/2026/dec/30/nostalgia-networks-hook-uk-social-media-users-disinformation-conspiracy-theories",
-      "discussion_url": null,
-      "source": "The Guardian Tech",
-      "score": null,
-      "comments": null,
-      "author": "Aisha Down",
-      "published_at": "2026-12-30T08:00:16Z",
-      "tags": [
-        "Social media",
-        "Cyberwar",
-        "Internet",
-        "Digital media"
-      ]
-    },
-    {
       "title": "Simplifying bitwise condition (~(A[i] ^ B)) & B == B for an entire array in C++",
       "url": "https://stackoverflow.com/questions/80025259/simplifying-bitwise-condition-ai-b-b-b-for-an-entire-array-in-c",
       "discussion_url": null,
       "source": "Stack Overflow (perguntas)",
-      "score": 2,
+      "score": 3,
       "comments": 2,
       "author": null,
       "published_at": "2026-12-30T04:19:50Z",
@@ -1274,62 +1570,6 @@
       "tags": []
     },
     {
-      "title": "How to open multiple page sections with one button",
-      "url": "https://stackoverflow.com/questions/80025249/how-to-open-multiple-page-sections-with-one-button",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": 2,
-      "comments": 2,
-      "author": null,
-      "published_at": "2026-12-30T03:45:55Z",
-      "tags": [
-        "javascript",
-        "html"
-      ]
-    },
-    {
-      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-      "discussion_url": null,
-      "source": "TechCrunch",
-      "score": null,
-      "comments": null,
-      "author": "Connie Loizos",
-      "published_at": "2026-12-30T00:02:26Z",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Google cries thief as attacker steals code from two AI models",
-      "url": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581",
-      "discussion_url": null,
-      "source": "The Register",
-      "score": null,
-      "comments": null,
-      "author": "Matt Rosoff",
-      "published_at": "2026-12-29T23:24:30Z",
-      "tags": [
-        "cyber-crime"
-      ]
-    },
-    {
-      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-      "discussion_url": null,
-      "source": "TechCrunch",
-      "score": null,
-      "comments": null,
-      "author": "Kirsten Korosec",
-      "published_at": "2026-12-29T23:23:56Z",
-      "tags": [
-        "AI",
-        "Startups",
-        "Transportation",
-        "Venture"
-      ]
-    },
-    {
       "title": "A single chat request stalled a Node.js health check for 8 seconds — before the AI model was even called",
       "url": "https://thenewstack.io/vercel-sdk-event-loop/",
       "discussion_url": null,
@@ -1356,48 +1596,6 @@
       "tags": []
     },
     {
-      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-      "discussion_url": null,
-      "source": "TechCrunch",
-      "score": null,
-      "comments": null,
-      "author": "Kate Park",
-      "published_at": "2026-12-29T20:15:00Z",
-      "tags": [
-        "AI",
-        "Robotics",
-        "electric vehicles",
-        "Exclusive"
-      ]
-    },
-    {
-      "title": "AI-free Haiku OS seeing lots of AI-related activity",
-      "url": "https://www.theregister.com/os-platforms/2026/12/29/ai-free-haiku-os-seeing-lots-of-ai-related-activity/5318553",
-      "discussion_url": null,
-      "source": "The Register",
-      "score": null,
-      "comments": null,
-      "author": "Liam Proven",
-      "published_at": "2026-12-29T19:58:57Z",
-      "tags": [
-        "os platforms"
-      ]
-    },
-    {
-      "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
-      "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
-      "discussion_url": null,
-      "source": "TechCrunch",
-      "score": null,
-      "comments": null,
-      "author": "Connie Loizos",
-      "published_at": "2026-12-29T19:44:30Z",
-      "tags": [
-        "Venture"
-      ]
-    },
-    {
       "title": "Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations",
       "url": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/",
       "discussion_url": null,
@@ -1407,22 +1605,6 @@
       "author": null,
       "published_at": "2026-12-29T18:30:00Z",
       "tags": []
-    },
-    {
-      "title": "QCon AI New York 2026: The Future of the Engineering Org",
-      "url": "https://www.infoq.com/news/2026/12/future-engineering-org/",
-      "discussion_url": null,
-      "source": "InfoQ",
-      "score": null,
-      "comments": null,
-      "author": "Daniel Dominguez",
-      "published_at": "2026-12-29T18:06:00Z",
-      "tags": [
-        "Software Development",
-        "AI coding agents",
-        "QCon AI 2026",
-        "Agents"
-      ]
     },
     {
       "title": "Should you still roll your own AI SRE?",
@@ -1438,21 +1620,6 @@
         "Podcast",
         "sponsor-chronosphere",
         "Sponsored"
-      ]
-    },
-    {
-      "title": "OpenCode 2.7 changes what AI agents can do even when shell access is blocked",
-      "url": "https://thenewstack.io/opencode-code-mode-api/",
-      "discussion_url": null,
-      "source": "The New Stack",
-      "score": null,
-      "comments": null,
-      "author": "Amanda Caswell",
-      "published_at": "2026-12-29T17:26:10Z",
-      "tags": [
-        "AI Agents",
-        "API Management",
-        "Developer tools"
       ]
     },
     {
@@ -1507,21 +1674,6 @@
       "tags": []
     },
     {
-      "title": "Article: Feeding Enterprise Knowledge Into RAG Systems: From Confluence to Markdown to AI Search",
-      "url": "https://www.infoq.com/articles/feeding-enterprise-knowledge-rag-systems/",
-      "discussion_url": null,
-      "source": "InfoQ",
-      "score": null,
-      "comments": null,
-      "author": "Gabor Koos",
-      "published_at": "2026-12-29T11:00:00Z",
-      "tags": [
-        "Retrieval-Augmented Generation",
-        "AI, ML & Data Engineering",
-        "article"
-      ]
-    },
-    {
       "title": "Manual Vs. Automated Accessibility Testing: Where Each One Failed Me",
       "url": "https://www.smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/",
       "discussion_url": null,
@@ -1573,22 +1725,6 @@
       "tags": []
     },
     {
-      "title": "Lightpanda 1.0: Zig-Based Headless Browser Targets AI Agents and Scalable Automation",
-      "url": "https://www.infoq.com/news/2026/12/lightpanda-1-zig-browser/",
-      "discussion_url": null,
-      "source": "InfoQ",
-      "score": null,
-      "comments": null,
-      "author": "Daniel Curtis",
-      "published_at": "2026-12-29T06:03:00Z",
-      "tags": [
-        "Chrome",
-        "JavaScript",
-        "Web Browser",
-        "Web Development"
-      ]
-    },
-    {
       "title": "What about Bob? The coding agent with governance baked in",
       "url": "https://stackoverflow.blog/2026/12/29/what-about-bob-the-coding-agent-with-governance-baked-in/",
       "discussion_url": null,
@@ -1603,61 +1739,6 @@
         "se-stackoverflow",
         "ai"
       ]
-    },
-    {
-      "title": "Cisco targets secure AI infrastructure and agentic operations as GCC adoption accelerates",
-      "url": "https://www.computerweekly.com/news/366656136/Cisco-targets-secure-AI-infrastructure-and-agentic-operations-as-GCC-adoption-accelerates",
-      "discussion_url": null,
-      "source": "Computer Weekly",
-      "score": null,
-      "comments": null,
-      "author": null,
-      "published_at": "2026-12-29T04:45:00Z",
-      "tags": []
-    },
-    {
-      "title": "Top 10 IT careers and skills stories of 2026",
-      "url": "https://www.computerweekly.com/news/366655797/Top-10-IT-careers-and-skills-stories-of-2026",
-      "discussion_url": null,
-      "source": "Computer Weekly",
-      "score": null,
-      "comments": null,
-      "author": null,
-      "published_at": "2026-12-29T04:00:00Z",
-      "tags": []
-    },
-    {
-      "title": "Top 10 technology ethics stories of 2026",
-      "url": "https://www.computerweekly.com/news/366655747/Top-10-technology-ethics-stories-of-2026",
-      "discussion_url": null,
-      "source": "Computer Weekly",
-      "score": null,
-      "comments": null,
-      "author": null,
-      "published_at": "2026-12-29T04:00:00Z",
-      "tags": []
-    },
-    {
-      "title": "Top 10 European IT stories of 2026",
-      "url": "https://www.computerweekly.com/news/366655785/Top-10-European-IT-stories-of-2026",
-      "discussion_url": null,
-      "source": "Computer Weekly",
-      "score": null,
-      "comments": null,
-      "author": null,
-      "published_at": "2026-12-29T04:00:00Z",
-      "tags": []
-    },
-    {
-      "title": "Top 10 Data Dive stories of 2026",
-      "url": "https://www.computerweekly.com/news/366655707/Top-10-Data-Dive-stories-of-2026",
-      "discussion_url": null,
-      "source": "Computer Weekly",
-      "score": null,
-      "comments": null,
-      "author": null,
-      "published_at": "2026-12-29T04:00:00Z",
-      "tags": []
     },
     {
       "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
@@ -1680,22 +1761,6 @@
       "author": "corbet",
       "published_at": "2026-12-28T20:09:02Z",
       "tags": []
-    },
-    {
-      "title": "Java News Roundup: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey",
-      "url": "https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026/",
-      "discussion_url": null,
-      "source": "InfoQ",
-      "score": null,
-      "comments": null,
-      "author": "Michael Redlich",
-      "published_at": "2026-12-28T19:00:00Z",
-      "tags": [
-        "Multik",
-        "Eclipse Jersey",
-        "Jakarta EE",
-        "jHive"
-      ]
     },
     {
       "title": "InstallAware X19 Ships With Agentic CLI for AI Generated Installers",
@@ -1827,33 +1892,6 @@
       ]
     },
     {
-      "title": "Security updates for Monday",
-      "url": "https://lwn.net/Articles/1116733/",
-      "discussion_url": null,
-      "source": "LWN",
-      "score": null,
-      "comments": null,
-      "author": "jzb",
-      "published_at": "2026-12-28T14:12:43Z",
-      "tags": []
-    },
-    {
-      "title": "Grab Redesigns Shared Merchant Data Service to Contain Cascading Failures",
-      "url": "https://www.infoq.com/news/2026/12/grab-merchant-data-resilience/",
-      "discussion_url": null,
-      "source": "InfoQ",
-      "score": null,
-      "comments": null,
-      "author": "Leela Kumili",
-      "published_at": "2026-12-28T14:08:00Z",
-      "tags": [
-        "Redis",
-        "Database",
-        "Reliability",
-        "Microservices"
-      ]
-    },
-    {
       "title": "2026 was the year that AI changed security forever",
       "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
       "discussion_url": null,
@@ -1867,22 +1905,6 @@
         "Biz & IT",
         "Security",
         "exploits"
-      ]
-    },
-    {
-      "title": "Uber Automates Production Failover Testing to Strengthen Service Resilience",
-      "url": "https://www.infoq.com/news/2026/12/uber-failover-testing/",
-      "discussion_url": null,
-      "source": "InfoQ",
-      "score": null,
-      "comments": null,
-      "author": "Craig Risi",
-      "published_at": "2026-12-28T12:00:00Z",
-      "tags": [
-        "Uber",
-        "Load Testing",
-        "Software Testing",
-        "Testing"
       ]
     },
     {
@@ -1944,17 +1966,6 @@
       "comments": null,
       "author": null,
       "published_at": "2026-12-26T00:15:05Z",
-      "tags": []
-    },
-    {
-      "title": "Ruby 4.1 released",
-      "url": "https://lwn.net/Articles/1116502/",
-      "discussion_url": null,
-      "source": "LWN",
-      "score": null,
-      "comments": null,
-      "author": "jzb",
-      "published_at": "2026-12-25T17:25:31Z",
       "tags": []
     },
     {
@@ -2073,22 +2084,6 @@
         "Developers",
         "Inference",
         "Infrastructure"
-      ]
-    },
-    {
-      "title": "The problem with crop-based jet fuel",
-      "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
-      "discussion_url": null,
-      "source": "MIT Technology Review",
-      "score": null,
-      "comments": null,
-      "author": "Casey Crownhart",
-      "published_at": "2026-12-23T17:00:00Z",
-      "tags": [
-        "Climate change and energy",
-        "App",
-        "Summary",
-        "The Spark"
       ]
     },
     {
@@ -3781,76 +3776,6 @@
       "comments": null,
       "author": null,
       "published_at": "2026-12-02T08:00:00Z",
-      "tags": []
-    },
-    {
-      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
-      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
-      "discussion_url": null,
-      "source": "Ars Technica",
-      "score": null,
-      "comments": null,
-      "author": "Dan Goodin",
-      "published_at": "2026-12-01T19:17:08Z",
-      "tags": [
-        "AI",
-        "Biz & IT",
-        "Features",
-        "Security"
-      ]
-    },
-    {
-      "title": "Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention",
-      "url": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/",
-      "discussion_url": null,
-      "source": "Kubernetes Blog",
-      "score": null,
-      "comments": null,
-      "author": null,
-      "published_at": "2026-12-01T18:00:00Z",
-      "tags": []
-    },
-    {
-      "title": "AWS builds for more ambitious agents",
-      "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
-      "discussion_url": null,
-      "source": "AWS News Blog",
-      "score": null,
-      "comments": null,
-      "author": "Matt Wood",
-      "published_at": "2026-12-01T17:52:24Z",
-      "tags": [
-        "Amazon Bedrock",
-        "Amazon Bedrock AgentCore",
-        "Amazon SageMaker AI",
-        "Artificial Intelligence"
-      ]
-    },
-    {
-      "title": "AWS is making a higher standard of security possible",
-      "url": "https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/",
-      "discussion_url": null,
-      "source": "AWS News Blog",
-      "score": null,
-      "comments": null,
-      "author": "Matt Wood",
-      "published_at": "2026-12-01T16:32:44Z",
-      "tags": [
-        "Announcements",
-        "Artificial Intelligence",
-        "AWS Certificate Manager",
-        "AWS Identity and Access Management (IAM)"
-      ]
-    },
-    {
-      "title": "Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes",
-      "url": "https://www.smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
-      "discussion_url": null,
-      "source": "Smashing Magazine",
-      "score": null,
-      "comments": null,
-      "author": "hello@smashingmagazine.com (Naima Nasrullah)",
-      "published_at": "2026-12-01T10:00:00Z",
       "tags": []
     }
   ]
