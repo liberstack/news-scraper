@@ -1,27 +1,60 @@
 # DevNews
 
-Atualizado em 2027-01-01T05:10:26Z (UTC) · 269 notícias
+Atualizado em 2027-01-01T19:23:56Z (UTC) · 258 notícias
 
 ## Tendências
 
-- ai: 47 notícias
-- agents: 13 notícias
-- code: 11 notícias
+- ai: 43 notícias
+- agents: 12 notícias
+- data: 10 notícias
+- agent: 10 notícias
+- code: 10 notícias
 - top: 10 notícias
-- agent: 9 notícias
-- data: 9 notícias
 - stories: 8 notícias
-- software: 7 notícias
-- tech: 7 notícias
+- file: 7 notícias
+- chrome: 7 notícias
 - building: 7 notícias
 - github: 7 notícias
-- meta: 7 notícias
 - docker: 7 notícias
-- coding: 6 notícias
-- node.js: 6 notícias
+- security: 6 notícias
+- software: 6 notícias
+- tech: 6 notícias
 
 ## 01/01/2027
 
+- [How to Send Multiple File Inputs (PHP) into a MySQL database?](<https://stackoverflow.com/questions/80025614/how-to-send-multiple-file-inputs-php-into-a-mysql-database>) (Stack Overflow (perguntas))
+- [HTML form not sending data](<https://stackoverflow.com/questions/80025613/html-form-not-sending-data>) (Stack Overflow (perguntas))
+- [A researcher typed “hi” into OpenAI’s Codex — and seven private credentials left his computer](<https://thenewstack.io/openai-codex-analytics-bug/>) (The New Stack)
+- [How to regain control of your feed if you’re sticking with social media](<https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/>) (TechCrunch)
+- [SPACs are back, and robot makers are lining up to use them](<https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/>) (TechCrunch)
+- [Segmentation fault of unknown origin in C, most likely struct pointer](<https://stackoverflow.com/questions/80025605/segmentation-fault-of-unknown-origin-in-c-most-likely-struct-pointer>) (Stack Overflow (perguntas))
+- [WSL2 fails to install Ubuntu with ERROR_INVALID_DATA during CreateVm/HCS on Windows 11](<https://stackoverflow.com/questions/80025603/wsl2-fails-to-install-ubuntu-with-error-invalid-data-during-createvm-hcs-on-wind>) (Stack Overflow (perguntas))
+- [Meet Blood, an agent-first programming language coders actually enjoy](<https://www.theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776>) (The Register)
+- [How do I get the correct LINENO in a BASH trap when handling arithmetic errors?](<https://stackoverflow.com/questions/80025599/how-do-i-get-the-correct-lineno-in-a-bash-trap-when-handling-arithmetic-errors>) (Stack Overflow (perguntas))
+- [How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality](<https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition>) (The Guardian Tech)
+- [Inside the lobbying war over the US AI laws](<https://www.theguardian.com/technology/2027/jan/01/ai-job-lobbyists>) (The Guardian Tech)
+- [No Dumb Questions: What is an MCP server and why do I care?](<https://stackoverflow.blog/2027/01/01/no-dumb-questions-mcp/>) (Stack Overflow Blog)
+- [Value combinations of generators inside generator](<https://stackoverflow.com/questions/80025596/value-combinations-of-generators-inside-generator>) (Stack Overflow (perguntas))
+- [What should printf("%a", 123456.7) produce?](<https://stackoverflow.com/questions/80025592/what-should-printfa-123456-7-produce>) (Stack Overflow (perguntas))
+- [China proposes law to curb runaway AI models, raising hope of US safety pact](<https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact>) (The Guardian Tech)
+- [Security updates for Friday](<https://lwn.net/Articles/1117214/>) (LWN)
+- [When measuring sorting algorithm operations in JavaScript, should a swap count as one operation or two writes?](<https://stackoverflow.com/questions/80025591/when-measuring-sorting-algorithm-operations-in-javascript-should-a-swap-count-a>) (Stack Overflow (perguntas))
+- [Black Box: The Chatbots | The Line | Episode 5](<https://www.theguardian.com/technology/video/2027/jan/01/black-box-the-chatbots-the-line-episode-5>) (The Guardian Tech)
+- [Ballet without barriers: how smart fashion is evolving for dancers in wheelchairs](<https://www.theguardian.com/stage/2027/jan/01/ballet-without-barriers-smart-fashion-evolving-wheelchair-dancers>) (The Guardian Tech)
+- [Can one configure Android Studio/IntelliJ to handle closing XML brackets '>' vs. '/>' differently?](<https://stackoverflow.com/questions/80025579/can-one-configure-android-studio-intellij-to-handle-closing-xml-brackets-vs>) (Stack Overflow (perguntas))
+- [Secondhand electronics marketplaces boomed in 2026 as device prices soared](<https://www.theguardian.com/technology/2027/jan/01/used-smartphones-secondhand-electronics>) (The Guardian Tech)
+- [How to create an implementation of the HTTP protocol from scratch](<https://stackoverflow.com/questions/80025568/how-to-create-an-implementation-of-the-http-protocol-from-scratch>) (Stack Overflow (perguntas))
+- [How to make the right connection of my circuit](<https://stackoverflow.com/questions/80025567/how-to-make-the-right-connection-of-my-circuit>) (Stack Overflow (perguntas))
+- [Find a parameter value from a simple key=value config file in the Linux shell](<https://stackoverflow.com/questions/80025564/find-a-parameter-value-from-a-simple-key-value-config-file-in-the-linux-shell>) (Stack Overflow (perguntas))
+- [How do I rotate an image multiple times on hover?](<https://stackoverflow.com/questions/80025563/how-do-i-rotate-an-image-multiple-times-on-hover>) (Stack Overflow (perguntas))
+- [The rise of the alt AI accelerators](<https://www.theregister.com/hpc/2027/01/01/the-rise-of-the-alt-ai-accelerators/5313280>) (The Register)
+- [The iPhone is turning 20: share your memories](<https://www.theguardian.com/technology/2027/jan/01/the-iphone-is-turning-20-share-your-memories>) (The Guardian Tech)
+- [LeaderboardCoup Campaign Hijacks skills.sh Rankings with 10,000 Malicious Agent Skills](<https://www.infoq.com/news/2027/01/malicious-skills-infostealer/>) (InfoQ)
+- [Backdrop blur rendering seems to be faster on Chrome than on Firefox in mobile](<https://stackoverflow.com/questions/80025554/backdrop-blur-rendering-seems-to-be-faster-on-chrome-than-on-firefox-in-mobile>) (Stack Overflow (perguntas))
+- [Table schema for instances of three-level composite objects](<https://stackoverflow.com/questions/80025549/table-schema-for-instances-of-three-level-composite-objects>) (Stack Overflow (perguntas))
+- [Risks for economy and environment if datacentre rollout bungled, MP warns](<https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins>) (The Guardian Tech)
+- [Engineering coffee orders over GraphQL](<https://stackoverflow.blog/2027/01/01/engineering-coffee-orders-over-graphql/>) (Stack Overflow Blog)
+- [Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027](<https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy>) (The Guardian Tech)
 - [Linux Mint and Deepin both turn 27 amid distro release flurry](<https://www.theregister.com/os-platforms/2027/01/01/linux-mint-and-deepin-both-turn-27-amid-distro-release-flurry/5318731>) (The Register)
 - [Updated my Linux now phpmyadmin requires HTTPS](<https://stackoverflow.com/questions/80025538/updated-my-linux-now-phpmyadmin-requires-https>) (Stack Overflow (perguntas))
 - [The government squeezes in one more startup stake before 2027](<https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/>) (TechCrunch)
@@ -38,6 +71,7 @@ Atualizado em 2027-01-01T05:10:26Z (UTC) · 269 notícias
 - [The AI graveyard: a running list of projects and startups that didn’t make it](<https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/>) (TechCrunch)
 - [Kubernetes v1.38: Reporting Node Drain Progress](<https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions/>) (Kubernetes Blog)
 - [Elizabeth Holmes heads into 2027 still fighting her conviction](<https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/>) (TechCrunch)
+- [End of the payphone? BT to scrap charges at all 10,000 UK phone boxes](<https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes>) (The Guardian Tech)
 - [OpenAI engineer says AI helps fix dozens of bugs a week — “I’m working harder than ever”](<https://thenewstack.io/brendan-gregg-performance-prompts/>) (The New Stack)
 - [NSA names the crypto algos AI has weakened, ruins NYE plans everywhere](<https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764>) (The Register)
 - [Rebuilding PayPal's Chargehound in One Week with a Coordinated Multi-Agent Workflow](<https://www.infoq.com/news/2026/12/paypal-multi-agent-workflow/>) (InfoQ)
@@ -45,94 +79,61 @@ Atualizado em 2027-01-01T05:10:26Z (UTC) · 269 notícias
 - [Is implementing a Matrix Container Tagged Union as a Return Value Logical?](<https://stackoverflow.com/questions/80025500/is-implementing-a-matrix-container-tagged-union-as-a-return-value-logical>) (Stack Overflow (perguntas))
 - [The next wave of fusion power startups promises to do it cheaper and faster](<https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/>) (TechCrunch)
 - [ScreenShot tool for Agent AI](<https://stackoverflow.com/questions/80025499/screenshot-tool-for-agent-ai>) (Stack Overflow (perguntas))
-- [Making my chatbot for my IDE to reason naturally](<https://stackoverflow.com/questions/80025498/making-my-chatbot-for-my-ide-to-reason-naturally>) (Stack Overflow (perguntas))
 - [Nearly 190 new unicorns were minted in 2026 — here they are](<https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/>) (TechCrunch)
-- [Apache redirect a request to two different places](<https://stackoverflow.com/questions/80025497/apache-redirect-a-request-to-two-different-places>) (Stack Overflow (perguntas))
-- [FTSE 100 ends the year 10% up despite war and rising interest rates](<https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates>) (The Guardian Tech)
-- [JS problem for web application that checks emails](<https://stackoverflow.com/questions/80025494/js-problem-for-web-application-that-checks-emails>) (Stack Overflow (perguntas))
 - [Why demand for code is infinite: How AI creates more developer jobs](<https://stackoverflow.blog/2026/12/31/why-demand-for-code-is-infinite-how-ai-creates-more-developer-jobs/>) (Stack Overflow Blog)
 - [Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses](<https://www.infoq.com/news/2026/12/google-harbor-atif-v20/>) (InfoQ)
 - [Niri 26.12 released](<https://lwn.net/Articles/1117144/>) (LWN)
 - [Ladybird browser flies onto Windows](<https://www.theregister.com/software/2026/12/31/ladybird-browser-flies-onto-windows/5318719>) (The Register)
 - [Security updates for Thursday](<https://lwn.net/Articles/1117143/>) (LWN)
 - [Pushing 50, Voyager 1 returns to science operations](<https://www.theregister.com/science/2026/12/31/pushing-50-voyager-1-returns-to-science-operations/5318713>) (The Register)
-- [Hardware vs Software Driver Issue Ubuntu OS](<https://stackoverflow.com/questions/80025488/hardware-vs-software-driver-issue-ubuntu-os>) (Stack Overflow (perguntas))
 - [Acorn A3000 finds new life in a modern desktop companion](<https://www.theregister.com/offbeat/2026/12/31/acorn-a3000-finds-new-life-in-a-modern-desktop-companion/5318707>) (The Register)
-- [Thunderbird MIME handler errors due to not finding binary](<https://stackoverflow.com/questions/80025484/thunderbird-mime-handler-errors-due-to-not-finding-binary>) (Stack Overflow (perguntas))
-- [How to structure an in-house native RASP SDK for Flutter (Android C++ / iOS Swift) from scratch?](<https://stackoverflow.com/questions/80025483/how-to-structure-an-in-house-native-rasp-sdk-for-flutter-android-c-ios-swif>) (Stack Overflow (perguntas))
 - [How to handle high-volume asynchronous processing in Spring Boot without overwhelming the database?](<https://stackoverflow.com/questions/80025482/how-to-handle-high-volume-asynchronous-processing-in-spring-boot-without-overwhe>) (Stack Overflow (perguntas))
 - [Ruby 4.1.0 addresses the RAMpocalypse](<https://www.theregister.com/devops/2026/12/31/ruby-410-addresses-the-rampocalypse/5318658>) (The Register)
-- [Running mosquitto-broker (MQTT Broker) in podman container](<https://stackoverflow.com/questions/80025478/running-mosquitto-broker-mqtt-broker-in-podman-container>) (Stack Overflow (perguntas))
-- [Native window drawing another window frame into itself when resized over RDP](<https://stackoverflow.com/questions/80025476/native-window-drawing-another-window-frame-into-itself-when-resized-over-rdp>) (Stack Overflow (perguntas))
-- [She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?](<https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai>) (The Guardian Tech)
-- [Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation](<https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent>) (The Guardian Tech)
 - [TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops](<https://www.infoq.com/news/2026/12/testmu-ai-embody/>) (InfoQ)
 - [How Artificial Intelligence Changes the Work of Software Engineers](<https://www.infoq.com/news/2026/12/AI-work-software-engineer/>) (InfoQ)
-- [Microsoft Windows woefully behind the times at keeping time](<https://www.theregister.com/offbeat/2026/12/31/microsoft-windows-woefully-behind-the-times-at-keeping-time/5313847>) (The Register)
-- [ESP32P4 MIPI communication with AML060T011A display](<https://stackoverflow.com/questions/80025466/esp32p4-mipi-communication-with-aml060t011a-display>) (Stack Overflow (perguntas))
-- [Combining a tumbling average with a conditional quality count](<https://stackoverflow.com/questions/80025462/combining-a-tumbling-average-with-a-conditional-quality-count>) (Stack Overflow (perguntas))
 - [How can I find duplicate objects in a large JavaScript array based on multiple properties?](<https://stackoverflow.com/questions/80025458/how-can-i-find-duplicate-objects-in-a-large-javascript-array-based-on-multiple-p>) (Stack Overflow (perguntas))
-- [Blocked GPS, arrests and cancelled dives: how the Russia-Ukraine war is interfering with scientific work at sea](<https://www.theguardian.com/environment/2026/dec/31/russia-scientists-baltic-sea-chemical-munitions-gps-interference>) (The Guardian Tech)
-- [How Copenhagen charts a path forward for clean shipping](<https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/>) (MIT Technology Review)
 - [Why does adding \\n to cout make the output visible before a segmentation fault?](<https://stackoverflow.com/questions/80025456/why-does-adding-n-to-cout-make-the-output-visible-before-a-segmentation-fault>) (Stack Overflow (perguntas))
-- [Airbus wings it to French cloud, but leaves plenty of baggage at AWS](<https://www.theregister.com/paas-and-iaas/2026/12/31/airbus-wings-it-to-french-cloud-but-leaves-plenty-of-baggage-at-aws/5316442>) (The Register)
 - [Article: Building a Self-Service Performance Testing Platform](<https://www.infoq.com/articles/performance-testing-platform-self-service/>) (InfoQ)
-- [Group privileges and compound SQL (compiled) statement](<https://stackoverflow.com/questions/80025449/group-privileges-and-compound-sql-compiled-statement>) (Stack Overflow (perguntas))
+- [New Year, New Horizons (January 2027 Wallpapers Edition)](<https://www.smashingmagazine.com/2026/12/desktop-wallpaper-calendars-january-2027/>) (Smashing Magazine)
 - [Artificial intelligence prominent in 2027 New Year Honours](<https://www.computerweekly.com/news/366656125/Artificial-intelligence-prominent-in-2027-New-Year-Honours>) (Computer Weekly)
 - [Trump signs legislation to ban Chinese cars from US market](<https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss>) (BBC Technology)
 - [Symantec Uncovers Mooncrack, a Credential-Stealing Campaign against LiteLLM Gateways and MCP Servers](<https://www.infoq.com/news/2026/12/mooncrack-credential-stealing/>) (InfoQ)
 - [Nuxt 4.7 Ships with Experimental Nitro v3 Support, WebMCP for AI Agents, and Major Performance Gains](<https://www.infoq.com/news/2026/12/nuxt-4-7-mcp/>) (InfoQ)
-- [How to detect the original client IP address in Django when multiple systems access the application through the same NAT/Apache server?](<https://stackoverflow.com/questions/80025425/how-to-detect-the-original-client-ip-address-in-django-when-multiple-systems-acc>) (Stack Overflow (perguntas))
-- [‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday](<https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman>) (The Guardian Tech)
 - [National Crime Agency officers scoop 2027 New Year Honours](<https://www.computerweekly.com/news/366656167/National-Crime-Agency-officers-scoop-2027-New-Year-Honours>) (Computer Weekly)
 - [Top 10 police technology stories of 2026](<https://www.computerweekly.com/news/366655758/Top-10-police-technology-stories-of-2026>) (Computer Weekly)
 - [Top 10 investigations, surveillance, privacy and encryption stories of 2026](<https://www.computerweekly.com/news/366655489/Top-10-investigations-surveillance-privacy-and-encryption-stories-of-2026>) (Computer Weekly)
 - [Top 10 data sovereignty stories of 2026](<https://www.computerweekly.com/news/366655756/Top-10-data-sovereignty-stories-of-2026>) (Computer Weekly)
-- [Monkey see, monkey tee: how internet memes become merch ‘within minutes’](<https://www.theguardian.com/fashion/2026/dec/31/how-internet-memes-become-merch-within-minutes-punch-the-monkey-neil-the-seal>) (The Guardian Tech)
-- [App cannot be accessed when ufw-docker allow dokploy-traefik is used](<https://stackoverflow.com/questions/80025420/app-cannot-be-accessed-when-ufw-docker-allow-dokploy-traefik-is-used>) (Stack Overflow (perguntas))
 - [Woolworths says cyber-attack cost the Australian supermarket giant $647m](<https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss>) (BBC Technology)
-- [Unable to remove references to avx code on CMakeLists](<https://stackoverflow.com/questions/80025418/unable-to-remove-references-to-avx-code-on-cmakelists>) (Stack Overflow (perguntas))
 - [Rails and PostgreSQL UUID index failing controller tests intermittently](<https://stackoverflow.com/questions/80025416/rails-and-postgresql-uuid-index-failing-controller-tests-intermittently>) (Stack Overflow (perguntas))
 - [244,000 stars, just 28 commits: GitHub’s 10 hottest projects of 2026 are all about AI agents](<https://thenewstack.io/github-stars-ai-agents/>) (The New Stack)
 - [How would I go about applying localStorage to this code to keep the theme applied over pages and reloads?](<https://stackoverflow.com/questions/80025408/how-would-i-go-about-applying-localstorage-to-this-code-to-keep-the-theme-applie>) (Stack Overflow (perguntas))
 
 ## 30/12/2026
 
-- [Displaying a Temporal.Duration in 'h hours, m minutes, s.sss seconds' format](<https://stackoverflow.com/questions/80025406/displaying-a-temporal-duration-in-h-hours-m-minutes-s-sss-seconds-format>) (Stack Overflow (perguntas))
-- [Read blank field into Python/pandas DataFrame using read_fwf](<https://stackoverflow.com/questions/80025391/read-blank-field-into-python-pandas-dataframe-using-read-fwf>) (Stack Overflow (perguntas))
 - [ByteDance patched a critical AI agent flaw six months ago. The fix never reached npm.](<https://thenewstack.io/bytedance-ui-tars-npm-vulnerability/>) (The New Stack)
-- [Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur](<https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments>) (The Guardian Tech)
 - [Is Kalshi stacked against the little guy?](<https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/>) (TechCrunch)
 - [Snapchat owner agrees to pay up to $500m in US child safety settlement](<https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss>) (BBC Technology)
+- [Why does togglePopover() immediately reopen a popover="auto" when clicking the toggle button?](<https://stackoverflow.com/questions/80025376/why-does-togglepopover-immediately-reopen-a-popover-auto-when-clicking-the-t>) (Stack Overflow (perguntas))
 - [A developer offered Telegram a cut of his revenue to use its AI. Three weeks later, Telegram changed the license.](<https://thenewstack.io/telegram-tinyasr-apache-license/>) (The New Stack)
 - [The worst hacks, breaches, and cyberattacks of 2026](<https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/>) (TechCrunch)
 - [Uber Migrates its Huge Data Lake to the Cloud without Halting Production](<https://www.infoq.com/news/2026/12/uber-data-lake-migration/>) (InfoQ)
-- [Geothermal promises to start reshaping the grid in 2027](<https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/>) (TechCrunch)
 - [The ‘No Claude’ license hit 25,000 GitHub stars in 10 days, but no longer names Anthropic](<https://thenewstack.io/no-claude-license-mitnc/>) (The New Stack)
 - [Creating your own luck in the tech industry with swyx](<https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech>) (The Pragmatic Engineer)
 - [Coding agents, automation, and Git under the hood: Top blog posts of 2026](<https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/>) (GitHub Blog)
 - [In 2027, more AI will run on your laptop](<https://thenewstack.io/ai-models-predictions-2027/>) (The New Stack)
 - [6 Best Tools to Pair with Claude Code](<https://www.docker.com/blog/best-tools-claude-code/>) (Docker Blog)
-- [Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare](<https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/>) (TechCrunch)
 - [Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio](<https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss>) (BBC Technology)
 - [Why the most successful software factories in 2027 will be dim](<https://thenewstack.io/dim-software-factories-2027/>) (The New Stack)
-- [From GTA to gamer brain to retro C64s: our most popular gaming articles of the year](<https://www.theguardian.com/games/2026/dec/29/from-gta-to-gamer-brain-to-retro-c64s-our-most-popular-gaming-articles-of-the-year>) (The Guardian Tech)
 - [Building shared coding guidelines for AI (and people too)](<https://stackoverflow.blog/2026/12/30/coding-guidelines-for-ai-agents-and-people-too/>) (Stack Overflow Blog)
 - [\[$\] Paperless-ngx: a document-management system](<https://lwn.net/Articles/1107829/>) (LWN)
-- [Agoda Simplifies Complex Filter State Management with RSQL in URLs](<https://www.infoq.com/news/2026/12/agoda-rsql-filter-state/>) (InfoQ)
-- [Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing](<https://www.theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing>) (The Guardian Tech)
 - [Three stable kernels for Wednesday](<https://lwn.net/Articles/1117028/>) (LWN)
 - [Top Tech 2027](<https://spectrum.ieee.org/special-reports/top-tech-2027/>) (IEEE Spectrum)
 - [Security updates for Wednesday](<https://lwn.net/Articles/1117027/>) (LWN)
+- [Can't open image file](<https://stackoverflow.com/questions/80025348/cant-open-image-file>) (Stack Overflow (perguntas))
 - [Google says Gemini 4 code was stolen. It hasn’t said whether the weights were, too.](<https://thenewstack.io/google-gemini-code-theft/>) (The New Stack)
 - [Modifying a struct inside of a struct - {error: invalid type argument of '->' (have 'date_t')}](<https://stackoverflow.com/questions/80025338/modifying-a-struct-inside-of-a-struct-error-invalid-type-argument-of-h>) (Stack Overflow (perguntas))
-- [Gigs, AI and the hellish job hunt in today’s San Francisco](<https://www.theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco>) (The Guardian Tech)
 - [How do I find the index of the matching "\]" for a specific "\[", or a matching "\[" for a specific "\]"?](<https://stackoverflow.com/questions/80025323/how-do-i-find-the-index-of-the-matching-for-a-specific-or-a-matching>) (Stack Overflow (perguntas))
 - [Google says cutting-edge AI code stolen in Christmas hack](<https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss>) (BBC Technology)
-- [Job titles of the future: Neural implant trainer](<https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/>) (MIT Technology Review)
-- [Here are the climate highs and lows of 2026](<https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/>) (MIT Technology Review)
-- [Roundtables: Unveiling the 10 Breakthrough Technologies of 2027](<https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/>) (MIT Technology Review)
-- [Simplifying bitwise condition (~(A\[i\] ^ B)) & B == B for an entire array in C++](<https://stackoverflow.com/questions/80025259/simplifying-bitwise-condition-ai-b-b-b-for-an-entire-array-in-c>) (Stack Overflow (perguntas))
 - [Top 10 women in tech and diversity in tech stories of 2026](<https://www.computerweekly.com/news/366655764/Top-10-women-in-tech-and-diversity-in-tech-stories-of-2026>) (Computer Weekly)
 - [Top 10 information management stories of 2026](<https://www.computerweekly.com/news/366655864/Top-10-information-management-stories-of-2026>) (Computer Weekly)
 - [Top 10 datacentre stories of 2026](<https://www.computerweekly.com/news/366655689/Top-10-datacentre-stories-of-2026>) (Computer Weekly)
@@ -140,7 +141,6 @@ Atualizado em 2027-01-01T05:10:26Z (UTC) · 269 notícias
 
 ## 29/12/2026
 
-- [A single chat request stalled a Node.js health check for 8 seconds — before the AI model was even called](<https://thenewstack.io/vercel-sdk-event-loop/>) (The New Stack)
 - [Tech Life](<https://www.bbc.co.uk/sounds/play/w3ct8jz2?at_medium=RSS&at_campaign=rss>) (BBC Technology)
 - [Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations](<https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/>) (Kubernetes Blog)
 - [Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong](<https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/>) (GitHub Blog)
@@ -148,8 +148,6 @@ Atualizado em 2027-01-01T05:10:26Z (UTC) · 269 notícias
 - [\[$\] In-place memory conversion for confidential VMs](<https://lwn.net/Articles/1113887/>) (LWN)
 - [Security updates for Tuesday](<https://lwn.net/Articles/1116900/>) (LWN)
 - [Manual Vs. Automated Accessibility Testing: Where Each One Failed Me](<https://www.smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/>) (Smashing Magazine)
-- [How will we know when we’ve found life beyond Earth?](<https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/>) (MIT Technology Review)
-- [Four predictions for cybersecurity in 2027](<https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/>) (MIT Technology Review)
 - [2027 is the year UK firms take control of AI](<https://www.computerweekly.com/opinion/2027-is-the-year-UK-firms-take-control-of-AI>) (Computer Weekly)
 - [What about Bob? The coding agent with governance baked in](<https://stackoverflow.blog/2026/12/29/what-about-bob-the-coding-agent-with-governance-baked-in/>) (Stack Overflow Blog)
 - [VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027](<https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss>) (BBC Technology)
@@ -163,12 +161,9 @@ Atualizado em 2027-01-01T05:10:26Z (UTC) · 269 notícias
 - [\[$\] File descriptors with strings attached](<https://lwn.net/Articles/1114754/>) (LWN)
 - [Re-architecting GitHub’s DNS: Building a simpler, more resilient stack](<https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/>) (GitHub Blog)
 - [AI Is Not Your Engineering Manager: Who Governs the Decisions AI Makes?](<https://sdtimes.com/agentic-ai/ai-is-not-your-engineering-manager-who-governs-the-decisions-ai-makes/>) (SD Times)
-- [OpenSSH 10.7 released](<https://lwn.net/Articles/1116736/>) (LWN)
 - [Brain-Like Computing Is Coming to Consumers in 2027](<https://spectrum.ieee.org/neuromorphic-gadgets>) (IEEE Spectrum)
 - [Is that allowed? Authentication and authorization in Model Context Protocol](<https://stackoverflow.blog/2026/12/28/is-that-allowed-authentication-and-authorization-in-model-context-protocol/>) (Stack Overflow Blog)
 - [2026 was the year that AI changed security forever](<https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/>) (Ars Technica)
-- [This invisible light could make indoor air safer](<https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/>) (MIT Technology Review)
-- [What’s next in space for 2027](<https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/>) (MIT Technology Review)
 - [Singapore becomes first country to charge Megaspeed in Nvidia chip scandal](<https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss>) (BBC Technology)
 - [Indian courts have more than 50 million pending cases - can AI help?](<https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss>) (BBC Technology)
 
@@ -179,20 +174,16 @@ Atualizado em 2027-01-01T05:10:26Z (UTC) · 269 notícias
 ## 25/12/2026
 
 - [AI is becoming a second brain at the expense of your first one](<https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/>) (Stack Overflow Blog)
-- [Tiny trackers are unlocking the lives of insects](<https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/>) (MIT Technology Review)
 - [A Markdown file isn’t a guardrail](<https://stackoverflow.blog/2026/12/25/a-markdown-file-isn-t-a-guardrail/>) (Stack Overflow Blog)
 
 ## 24/12/2026
 
 - [Agents on a leash: Agentic AI remains mostly single-agent and monitored at work](<https://stackoverflow.blog/2026/12/24/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/>) (Stack Overflow Blog)
-- [AI is giving people an extreme case of future shock](<https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/>) (MIT Technology Review)
 - [Announcing Rust 1.101.0](<https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/>) (Rust Blog)
 
 ## 23/12/2026
 
-- [“It builds” is not “it's trustworthy”](<https://stackoverflow.blog/2026/12/23/it-builds-is-not-it-s-trustworthy/>) (Stack Overflow Blog)
 - [Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation](<https://blog.cloudflare.com/tepd-disaggregation/>) (Cloudflare Blog)
-- [Mind the gap: Closing the AI trust gap for developers](<https://stackoverflow.blog/2026/12/23/closing-the-developer-ai-trust-gap/>) (Stack Overflow Blog)
 - [The Pragmatic Engineer in 2026](<https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026>) (The Pragmatic Engineer)
 - [Can Microfluidics Solve the Biggest Data Center Cooling Challenges?](<https://spectrum.ieee.org/ai-data-center-microfluidics-cooling>) (IEEE Spectrum)
 
@@ -365,7 +356,8 @@ Atualizado em 2027-01-01T05:10:26Z (UTC) · 269 notícias
 - [NSA advises immediate transition to quantum-safe crypto. What you should know.](<https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/>) (Ars Technica)
 - [The Pulse: new gig offers devs $150-$250p/h to train AI models](<https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150>) (The Pragmatic Engineer)
 
-## 02/12/2026
+---
 
-- [AWS helps agents do more with your data](<https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/>) (AWS News Blog)
-- [Shopify shares lessons from shipping WebMCP at scale](<https://developer.chrome.com/blog/ai-shopify-webmcp-origin-trial?hl=en>) (Chrome Developers)
+Fontes que falharam:
+
+- MIT Technology Review: <https://www.technologyreview.com/feed/>
