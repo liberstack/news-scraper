@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T19:23:56Z",
+  "generated_at": "2027-01-02T04:42:00Z",
   "source": "Feeds RSS/Atom selecionados + Hacker News (filtrado)",
   "count": 258,
   "errors": [
@@ -23,24 +23,20 @@
       "count": 10
     },
     {
-      "term": "agent",
-      "count": 10
-    },
-    {
-      "term": "code",
-      "count": 10
-    },
-    {
       "term": "top",
       "count": 10
     },
     {
-      "term": "stories",
-      "count": 8
+      "term": "agent",
+      "count": 9
     },
     {
-      "term": "file",
-      "count": 7
+      "term": "code",
+      "count": 9
+    },
+    {
+      "term": "stories",
+      "count": 8
     },
     {
       "term": "chrome",
@@ -59,6 +55,10 @@
       "count": 7
     },
     {
+      "term": "file",
+      "count": 6
+    },
+    {
       "term": "security",
       "count": 6
     },
@@ -72,6 +72,166 @@
     }
   ],
   "items": [
+    {
+      "title": "Qt6 AppImage (OpenCloud Desktop) ignores dark theme on Xfce",
+      "url": "https://stackoverflow.com/questions/80025663/qt6-appimage-opencloud-desktop-ignores-dark-theme-on-xfce",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": 0,
+      "comments": 1,
+      "author": null,
+      "published_at": "2027-01-02T04:06:17Z",
+      "tags": [
+        "qt",
+        "themes",
+        "xfce",
+        "appimage"
+      ]
+    },
+    {
+      "title": "Recursion error in builtin python module copy?",
+      "url": "https://stackoverflow.com/questions/80025662/recursion-error-in-builtin-python-module-copy",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": 0,
+      "comments": 0,
+      "author": null,
+      "published_at": "2027-01-02T03:58:31Z",
+      "tags": [
+        "python",
+        "recursion"
+      ]
+    },
+    {
+      "title": "What's the point of non_block socket in database design? How to use it?",
+      "url": "https://stackoverflow.com/questions/80025653/whats-the-point-of-non-block-socket-in-database-design-how-to-use-it",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": 0,
+      "comments": 0,
+      "author": null,
+      "published_at": "2027-01-02T01:17:00Z",
+      "tags": [
+        "advice",
+        "c",
+        "linux",
+        "database-design"
+      ]
+    },
+    {
+      "title": "How to truncate text based off screen size?",
+      "url": "https://stackoverflow.com/questions/80025650/how-to-truncate-text-based-off-screen-size",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": 0,
+      "comments": 1,
+      "author": null,
+      "published_at": "2027-01-02T00:56:43Z",
+      "tags": [
+        "flutter",
+        "dart"
+      ]
+    },
+    {
+      "title": "Parsing pattern for C++ with multiple object subtypes",
+      "url": "https://stackoverflow.com/questions/80025646/parsing-pattern-for-c-with-multiple-object-subtypes",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": 0,
+      "comments": 0,
+      "author": null,
+      "published_at": "2027-01-02T00:37:55Z",
+      "tags": [
+        "best-practices",
+        "c++",
+        "embedded"
+      ]
+    },
+    {
+      "title": "Python has stopped writing .pyc files",
+      "url": "https://stackoverflow.com/questions/80025643/python-has-stopped-writing-pyc-files",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": -3,
+      "comments": 0,
+      "author": null,
+      "published_at": "2027-01-02T00:05:40Z",
+      "tags": [
+        "python",
+        "pycharm"
+      ]
+    },
+    {
+      "title": "Comparing two solutions of Group Anagrams problem",
+      "url": "https://stackoverflow.com/questions/80025642/comparing-two-solutions-of-group-anagrams-problem",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": -3,
+      "comments": 0,
+      "author": null,
+      "published_at": "2027-01-02T00:04:49Z",
+      "tags": [
+        "best-practices",
+        "python",
+        "time-complexity",
+        "space-complexity"
+      ]
+    },
+    {
+      "title": "Can an interrupted APIs Explorer call be verified without rerunning it?",
+      "url": "https://stackoverflow.com/questions/80025638/can-an-interrupted-apis-explorer-call-be-verified-without-rerunning-it",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": 0,
+      "comments": 0,
+      "author": null,
+      "published_at": "2027-01-01T23:24:25Z",
+      "tags": [
+        "google-apis-explorer"
+      ]
+    },
+    {
+      "title": "Is it possible to have .calls == 1 and .context == 2 in Jest mock functions?",
+      "url": "https://stackoverflow.com/questions/80025628/is-it-possible-to-have-calls-1-and-context-2-in-jest-mock-functions",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": 1,
+      "comments": 1,
+      "author": null,
+      "published_at": "2027-01-01T20:56:59Z",
+      "tags": [
+        "jestjs"
+      ]
+    },
+    {
+      "title": "Displaying Unicode characters equally in consola, Java",
+      "url": "https://stackoverflow.com/questions/80025620/displaying-unicode-characters-equally-in-consola-java",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": -4,
+      "comments": 0,
+      "author": null,
+      "published_at": "2027-01-01T19:55:52Z",
+      "tags": [
+        "java",
+        "eclipse"
+      ]
+    },
+    {
+      "title": "How to style all summary tags by opening only one details tag?",
+      "url": "https://stackoverflow.com/questions/80025618/how-to-style-all-summary-tags-by-opening-only-one-details-tag",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": 2,
+      "comments": 1,
+      "author": null,
+      "published_at": "2027-01-01T19:45:25Z",
+      "tags": [
+        "javascript",
+        "html",
+        "css"
+      ]
+    },
     {
       "title": "How to Send Multiple File Inputs (PHP) into a MySQL database?",
       "url": "https://stackoverflow.com/questions/80025614/how-to-send-multiple-file-inputs-php-into-a-mysql-database",
@@ -93,7 +253,7 @@
       "url": "https://stackoverflow.com/questions/80025613/html-form-not-sending-data",
       "discussion_url": null,
       "source": "Stack Overflow (perguntas)",
-      "score": -1,
+      "score": -6,
       "comments": 0,
       "author": null,
       "published_at": "2027-01-01T18:47:02Z",
@@ -154,8 +314,8 @@
       "url": "https://stackoverflow.com/questions/80025605/segmentation-fault-of-unknown-origin-in-c-most-likely-struct-pointer",
       "discussion_url": null,
       "source": "Stack Overflow (perguntas)",
-      "score": 0,
-      "comments": 0,
+      "score": 3,
+      "comments": 2,
       "author": null,
       "published_at": "2027-01-01T16:49:46Z",
       "tags": [
@@ -170,7 +330,7 @@
       "url": "https://stackoverflow.com/questions/80025603/wsl2-fails-to-install-ubuntu-with-error-invalid-data-during-createvm-hcs-on-wind",
       "discussion_url": null,
       "source": "Stack Overflow (perguntas)",
-      "score": -5,
+      "score": -7,
       "comments": 0,
       "author": null,
       "published_at": "2027-01-01T16:40:14Z",
@@ -198,7 +358,7 @@
       "url": "https://stackoverflow.com/questions/80025599/how-do-i-get-the-correct-lineno-in-a-bash-trap-when-handling-arithmetic-errors",
       "discussion_url": null,
       "source": "Stack Overflow (perguntas)",
-      "score": 2,
+      "score": 3,
       "comments": 1,
       "author": null,
       "published_at": "2027-01-01T15:46:05Z",
@@ -259,7 +419,7 @@
       "url": "https://stackoverflow.com/questions/80025596/value-combinations-of-generators-inside-generator",
       "discussion_url": null,
       "source": "Stack Overflow (perguntas)",
-      "score": -2,
+      "score": -4,
       "comments": 1,
       "author": null,
       "published_at": "2027-01-01T14:57:22Z",
@@ -274,7 +434,7 @@
       "url": "https://stackoverflow.com/questions/80025592/what-should-printfa-123456-7-produce",
       "discussion_url": null,
       "source": "Stack Overflow (perguntas)",
-      "score": -3,
+      "score": -7,
       "comments": 3,
       "author": null,
       "published_at": "2027-01-01T14:15:22Z",
@@ -318,12 +478,11 @@
       "discussion_url": null,
       "source": "Stack Overflow (perguntas)",
       "score": 0,
-      "comments": 0,
+      "comments": 1,
       "author": null,
       "published_at": "2027-01-01T14:05:28Z",
       "tags": [
         "javascript",
-        "algorithm",
         "performance",
         "sorting"
       ]
@@ -365,13 +524,29 @@
       "url": "https://stackoverflow.com/questions/80025579/can-one-configure-android-studio-intellij-to-handle-closing-xml-brackets-vs",
       "discussion_url": null,
       "source": "Stack Overflow (perguntas)",
-      "score": 0,
+      "score": 1,
       "comments": 2,
       "author": null,
       "published_at": "2027-01-01T12:20:44Z",
       "tags": [
         "android-studio",
         "intellij-idea"
+      ]
+    },
+    {
+      "title": "US school group that educates children using AI prepares to open London branch",
+      "url": "https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
+      "discussion_url": null,
+      "source": "The Guardian Tech",
+      "score": null,
+      "comments": null,
+      "author": "Richard Adams and Ena Saracevic",
+      "published_at": "2027-01-01T12:00:19Z",
+      "tags": [
+        "Schools",
+        "Private schools",
+        "AI (artificial intelligence)",
+        "London"
       ]
     },
     {
@@ -515,8 +690,8 @@
       "url": "https://stackoverflow.com/questions/80025549/table-schema-for-instances-of-three-level-composite-objects",
       "discussion_url": null,
       "source": "Stack Overflow (perguntas)",
-      "score": 0,
-      "comments": 0,
+      "score": -1,
+      "comments": 1,
       "author": null,
       "published_at": "2027-01-01T06:08:10Z",
       "tags": [
@@ -587,19 +762,6 @@
       ]
     },
     {
-      "title": "Updated my Linux now phpmyadmin requires HTTPS",
-      "url": "https://stackoverflow.com/questions/80025538/updated-my-linux-now-phpmyadmin-requires-https",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": -4,
-      "comments": 0,
-      "author": null,
-      "published_at": "2027-01-01T02:46:16Z",
-      "tags": [
-        "phpmyadmin"
-      ]
-    },
-    {
       "title": "The government squeezes in one more startup stake before 2027",
       "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
       "discussion_url": null,
@@ -610,22 +772,6 @@
       "published_at": "2027-01-01T00:27:13Z",
       "tags": [
         "Government & Policy"
-      ]
-    },
-    {
-      "title": "Trying to block Youtube videos made AFTER a certain date with Ublockorigin",
-      "url": "https://stackoverflow.com/questions/80025536/trying-to-block-youtube-videos-made-after-a-certain-date-with-ublockorigin",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": -7,
-      "comments": 0,
-      "author": null,
-      "published_at": "2026-12-31T23:07:26Z",
-      "tags": [
-        "firefox",
-        "youtube",
-        "firefox-addon",
-        "ublock-origin"
       ]
     },
     {
@@ -757,22 +903,6 @@
       ]
     },
     {
-      "title": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
-      "url": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
-      "discussion_url": null,
-      "source": "The Guardian Tech",
-      "score": null,
-      "comments": null,
-      "author": "Nadeem Badshah",
-      "published_at": "2026-12-31T18:09:38Z",
-      "tags": [
-        "BT",
-        "Telecoms",
-        "Technology",
-        "Telecommunications industry"
-      ]
-    },
-    {
       "title": "OpenAI engineer says AI helps fix dozens of bugs a week — “I’m working harder than ever”",
       "url": "https://thenewstack.io/brendan-gregg-performance-prompts/",
       "discussion_url": null,
@@ -830,20 +960,6 @@
       ]
     },
     {
-      "title": "Is implementing a Matrix Container Tagged Union as a Return Value Logical?",
-      "url": "https://stackoverflow.com/questions/80025500/is-implementing-a-matrix-container-tagged-union-as-a-return-value-logical",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": 3,
-      "comments": 1,
-      "author": null,
-      "published_at": "2026-12-31T16:11:13Z",
-      "tags": [
-        "advice",
-        "c"
-      ]
-    },
-    {
       "title": "The next wave of fusion power startups promises to do it cheaper and faster",
       "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
       "discussion_url": null,
@@ -856,20 +972,6 @@
         "Climate",
         "Analysis",
         "fusion power"
-      ]
-    },
-    {
-      "title": "ScreenShot tool for Agent AI",
-      "url": "https://stackoverflow.com/questions/80025499/screenshot-tool-for-agent-ai",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": -11,
-      "comments": 0,
-      "author": null,
-      "published_at": "2026-12-31T16:08:04Z",
-      "tags": [
-        "best-practices",
-        "python"
       ]
     },
     {
@@ -980,22 +1082,6 @@
       ]
     },
     {
-      "title": "How to handle high-volume asynchronous processing in Spring Boot without overwhelming the database?",
-      "url": "https://stackoverflow.com/questions/80025482/how-to-handle-high-volume-asynchronous-processing-in-spring-boot-without-overwhe",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": 1,
-      "comments": 1,
-      "author": null,
-      "published_at": "2026-12-31T13:05:40Z",
-      "tags": [
-        "java",
-        "spring",
-        "database",
-        "spring-boot"
-      ]
-    },
-    {
       "title": "Ruby 4.1.0 addresses the RAMpocalypse",
       "url": "https://www.theregister.com/devops/2026/12/31/ruby-410-addresses-the-rampocalypse/5318658",
       "discussion_url": null,
@@ -1038,21 +1124,6 @@
         "Customers & Requirements",
         "Agents",
         "Agile Conferences"
-      ]
-    },
-    {
-      "title": "How can I find duplicate objects in a large JavaScript array based on multiple properties?",
-      "url": "https://stackoverflow.com/questions/80025458/how-can-i-find-duplicate-objects-in-a-large-javascript-array-based-on-multiple-p",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": 0,
-      "comments": 5,
-      "author": null,
-      "published_at": "2026-12-31T10:02:31Z",
-      "tags": [
-        "javascript",
-        "arrays",
-        "performance"
       ]
     },
     {
@@ -1207,21 +1278,6 @@
       "tags": []
     },
     {
-      "title": "Rails and PostgreSQL UUID index failing controller tests intermittently",
-      "url": "https://stackoverflow.com/questions/80025416/rails-and-postgresql-uuid-index-failing-controller-tests-intermittently",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": 4,
-      "comments": 2,
-      "author": null,
-      "published_at": "2026-12-31T00:57:45Z",
-      "tags": [
-        "ruby-on-rails",
-        "postgresql",
-        "uuid"
-      ]
-    },
-    {
       "title": "244,000 stars, just 28 commits: GitHub’s 10 hottest projects of 2026 are all about AI agents",
       "url": "https://thenewstack.io/github-stars-ai-agents/",
       "discussion_url": null,
@@ -1235,20 +1291,6 @@
         "AI Agents",
         "Developer tools",
         "Open Source"
-      ]
-    },
-    {
-      "title": "How would I go about applying localStorage to this code to keep the theme applied over pages and reloads?",
-      "url": "https://stackoverflow.com/questions/80025408/how-would-i-go-about-applying-localstorage-to-this-code-to-keep-the-theme-applie",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": 2,
-      "comments": 2,
-      "author": null,
-      "published_at": "2026-12-31T00:02:52Z",
-      "tags": [
-        "javascript",
-        "local-storage"
       ]
     },
     {
@@ -1289,22 +1331,6 @@
       "author": null,
       "published_at": "2026-12-30T18:02:06Z",
       "tags": []
-    },
-    {
-      "title": "Why does togglePopover() immediately reopen a popover=\"auto\" when clicking the toggle button?",
-      "url": "https://stackoverflow.com/questions/80025376/why-does-togglepopover-immediately-reopen-a-popover-auto-when-clicking-the-t",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": 3,
-      "comments": 2,
-      "author": null,
-      "published_at": "2026-12-30T17:49:43Z",
-      "tags": [
-        "javascript",
-        "html",
-        "dom-events",
-        "popover"
-      ]
     },
     {
       "title": "A developer offered Telegram a cut of his revenue to use its AI. Three weeks later, Telegram changed the license.",
@@ -1517,22 +1543,6 @@
       "tags": []
     },
     {
-      "title": "Can't open image file",
-      "url": "https://stackoverflow.com/questions/80025348/cant-open-image-file",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": 0,
-      "comments": 2,
-      "author": null,
-      "published_at": "2026-12-30T13:45:15Z",
-      "tags": [
-        "c++",
-        "game-development",
-        "game-engine",
-        "stb-image"
-      ]
-    },
-    {
       "title": "Google says Gemini 4 code was stolen. It hasn’t said whether the weights were, too.",
       "url": "https://thenewstack.io/google-gemini-code-theft/",
       "discussion_url": null,
@@ -1559,21 +1569,8 @@
       "published_at": "2026-12-30T12:47:51Z",
       "tags": [
         "c",
-        "pointers"
-      ]
-    },
-    {
-      "title": "How do I find the index of the matching \"]\" for a specific \"[\", or a matching \"[\" for a specific \"]\"?",
-      "url": "https://stackoverflow.com/questions/80025323/how-do-i-find-the-index-of-the-matching-for-a-specific-or-a-matching",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": -1,
-      "comments": 2,
-      "author": null,
-      "published_at": "2026-12-30T11:51:10Z",
-      "tags": [
-        "python",
-        "string"
+        "pointers",
+        "struct"
       ]
     },
     {
